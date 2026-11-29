@@ -15,7 +15,7 @@ Alle Angaben des GEDCOM-L-Addendums kommen vor (eindeutige Kennungen, Rufnamen, 
 Den Baum gibt es in GEDCOM 5.5.1 und zusätzlich in **GEDCOM 7.0** (als GEDZIP und als einzelne Datei).
 
 **Woher die Datei kommt:** Erzeugt haben sie Python-Skripte (in [werkzeuge/](werkzeuge/)), weder webtrees noch ein
-Texteditor. Darum steht im Kopf `1 SOUR Python-Skripte` mit `2 VERS 1.10`, dazu `1 SUBM` und unter `GEDC` die
+Texteditor. Darum steht im Kopf `1 SOUR Python-Skripte` mit `2 VERS 1.11`, dazu `1 SUBM` und unter `GEDC` die
 Angabe des GEDCOM-L-Addendums (R2 vom 1.12.2020).
 
 Das **Hochzeitsbild 1924** (`media/hochzeit-1924.jpg`, Familie F8) ist ein Gruppenbild mit 23 Gesichtern: 21 Personen aus dem Baum,
@@ -31,12 +31,12 @@ kaum, und die Jüngeren sind privat). Urkunden, Kirchenbuch- und Registerauszüg
 Lizenz: [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.de) – frei verwendbar, auch für
 Screenshots und Vorführungen.
 
-**Version:** 1.10 vom 28.11.2026, [`versionen/falkenrath-1.10.ged`](versionen/falkenrath-1.10.ged) – neu sind DNA-Einträge in der Schreibweise des webtrees-Moduls dna4webtrees (Tests, Haplogruppen, Treffer mit `RESN`) und drei absichtlich falsche Einträge, siehe [DNA](#dna). Aus 1.9 stammen die ausgedachten DNA-Daten für Jonas Falkenrath (I1) in der Schreibweise von Gramps: fünf Treffer mit Verwandten und die Y-DNA zweier Männer derselben Linie. Aus 1.8 stammt Wei Li (I493), 2019 aus China eingewandert, verheiratet mit Julia Schnehage (F155). Sein Geburtsdatum stammt aus dem chinesischen Mondkalender: in 5.5.1 `DATE INT 12 SEP 2000 (庚辰年八月十五)`, in 7.0 `DATE 12 SEP 2000` mit `PHRASE 庚辰年八月十五`. Frühere Zwischenstände sind nicht mehr veröffentlicht.
+**Version:** 1.11 vom 29.11.2026, [`versionen/falkenrath-1.11.ged`](versionen/falkenrath-1.11.ged) – neu sind Y-STR-Werte für die vier Männer der Falkenrath-Linie und eine mtDNA-Mutationsliste für Lena Falkenrath, siehe [DNA](#dna). Aus 1.10 stammen DNA-Einträge in der Schreibweise des webtrees-Moduls dna4webtrees (Tests, Haplogruppen, Treffer mit `RESN`) und drei absichtlich falsche Einträge. Aus 1.9 stammen die ausgedachten DNA-Daten für Jonas Falkenrath (I1) in der Schreibweise von Gramps: fünf Treffer mit Verwandten und die Y-DNA zweier Männer derselben Linie. Aus 1.8 stammt Wei Li (I493), 2019 aus China eingewandert, verheiratet mit Julia Schnehage (F155). Sein Geburtsdatum stammt aus dem chinesischen Mondkalender: in 5.5.1 `DATE INT 12 SEP 2000 (庚辰年八月十五)`, in 7.0 `DATE 12 SEP 2000` mit `PHRASE 庚辰年八月十五`. Frühere Zwischenstände sind nicht mehr veröffentlicht.
 
-**Herunterladen:** [nur die GEDCOM-Datei](https://github.com/thobgg/falkenrath-demo-tree/raw/main/versionen/falkenrath-1.10.ged) (470 KB) ·
-[GEDCOM 5.5.1 mit allen Bildern als Zip](https://github.com/thobgg/falkenrath-demo-tree/releases/latest/download/falkenrath-1.10.zip) (7 MB, `falkenrath-1.10.ged` und Bilder im selben Ordner) ·
-[GEDCOM 7.0 als GEDZIP](https://github.com/thobgg/falkenrath-demo-tree/releases/latest/download/falkenrath-1.10.gdz) (7 MB, `gedcom.ged` in GEDCOM 7.0 plus Bilder) ·
-[GEDCOM 7.0 einzeln](https://github.com/thobgg/falkenrath-demo-tree/releases/latest/download/falkenrath-1.10-gedcom7.ged) (540 KB) ·
+**Herunterladen:** [nur die GEDCOM-Datei](https://github.com/thobgg/falkenrath-demo-tree/raw/main/versionen/falkenrath-1.11.ged) (470 KB) ·
+[GEDCOM 5.5.1 mit allen Bildern als Zip](https://github.com/thobgg/falkenrath-demo-tree/releases/latest/download/falkenrath-1.11.zip) (7 MB, `falkenrath-1.11.ged` und Bilder im selben Ordner) ·
+[GEDCOM 7.0 als GEDZIP](https://github.com/thobgg/falkenrath-demo-tree/releases/latest/download/falkenrath-1.11.gdz) (7 MB, `gedcom.ged` in GEDCOM 7.0 plus Bilder) ·
+[GEDCOM 7.0 einzeln](https://github.com/thobgg/falkenrath-demo-tree/releases/latest/download/falkenrath-1.11-gedcom7.ged) (540 KB) ·
 [Release](https://github.com/thobgg/falkenrath-demo-tree/releases/latest)
 
 ## Die Dynastie Falkenrath 😉
@@ -300,6 +300,31 @@ Seit 1.10 stehen daneben Einträge in der Form, die das webtrees-Modul dna4webtr
 | I16 Hannelore Oberlin († 2014) | Treffer mit I35 Mathilde Oberlin († 2020), 2655,1 cM, 44 Segmente | privacy | Schwestern, Wert im üblichen Bereich |
 | I93 Michael Falkenrath | Treffer mit I1 Jonas in der Schreibweise von Gramps, 194,9 cM, 8 Segmente, eines auf dem X | keine | Cousin zweiten Grades, Wert im üblichen Bereich; **Fehler:** Segment auf dem X ohne gemeinsamen X-Vorfahren |
 
+Seit 1.11 ([`werkzeuge/dna3.py`](werkzeuge/dna3.py)) haben die vier Männer der Falkenrath-Linie Y-STR-Werte (37 Marker
+in der Reihenfolge von FamilyTreeDNA) und Lena eine mtDNA-Mutationsliste, beides in der Form von dna4webtrees ab 0.22.0:
+
+```
+1 FACT DYS393=13, DYS390=24, DYS19=14, DYS391=11, DYS385=11-14, …
+2 CONC …, CDY=36-38, DYS442=12, DYS438=12
+2 TYPE Y-DNA STR
+2 DATE MAY 2023
+2 AGNC FamilyTreeDNA
+2 RESN confidential
+1 FACT 73G 263G 315.1C 750G 1438G 3010A 4769G 6365C 8860G 15326G 16162G 16209C 16311C 16519C
+2 TYPE mtDNA
+2 DATE FEB 2024
+2 AGNC FamilyTreeDNA
+2 RESN confidential
+```
+
+| Person | Eintrag | Ein Programm sollte zeigen |
+|---|---|---|
+| I8 Bernd Falkenrath | Y-STR, 37 Marker | Vergleich mit I1, I93 und I27 |
+| I1 Jonas Falkenrath | Y-STR, ein Marker anders als bei I8 | genetische Distanz 1 zu I8: Treffer (Grenze bei 37 Markern: 4) |
+| I93 Michael Falkenrath | Y-STR, drei Marker anders | genetische Distanz 3 zu I8: Treffer |
+| I27 Robert Falkenrath | Y-STR einer ganz anderen Linie | **Fehler:** genetische Distanz 48 zu I8 auf derselben Männerlinie, passend zu I-DF29 |
+| I5 Lena Falkenrath | mtDNA-Mutationsliste (Unterschiede zur rCRS) | ergibt H1a1 wie ihre eingetragene Haplogruppe; 16311C erklärt die Gruppe nicht |
+
 Die Haplogruppen gibt es wirklich (YFull YTree 14.07, MTree 1.02). In der 7.0-Fassung steht `RESN` in Großbuchstaben
 und `_ASSO` mit `RELA DNA` als `ASSO` mit `ROLE OTHER` und `PHRASE DNA`.
 
@@ -331,6 +356,6 @@ angehängten Fehlerfällen, je Prüfregel von gedaudit/wtWin einer. Welche Kennu
 ## In webtrees laden
 
 1. *Verwaltung → Stammbäume verwalten → Stammbaum anlegen*, z. B. `falkenrath`.
-2. `falkenrath-1.10.ged` importieren.
+2. `falkenrath-1.11.ged` importieren.
 3. Dem Baum einen **eigenen Medienordner** geben (*Einstellungen → Medienordner*, z. B. `media/falkenrath/`)
    und die Dateien aus `media/` dorthin hochladen (*Verwaltung → Medien → Mediendateien hochladen*).

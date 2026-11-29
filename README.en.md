@@ -15,7 +15,7 @@ Every item of the GEDCOM-L addendum occurs (unique identifiers, call names, high
 The tree comes in GEDCOM 5.5.1 and also in **GEDCOM 7.0** (as GEDZIP and as a single file).
 
 **Where the file comes from:** it is produced by Python scripts (in [werkzeuge/](werkzeuge/)), neither by webtrees nor
-by hand. Hence the header `1 SOUR Python-Skripte` with `2 VERS 1.10`, plus `1 SUBM` and the GEDCOM-L addendum
+by hand. Hence the header `1 SOUR Python-Skripte` with `2 VERS 1.11`, plus `1 SUBM` and the GEDCOM-L addendum
 (R2 of 2020-12-01) under `GEDC`.
 
 The **wedding photo of 1924** (`media/hochzeit-1924.jpg`, family F8) is a group photo with 23 faces: 21 people from the tree,
@@ -29,10 +29,10 @@ nobody before 1860, and nobody born after 1920. Certificates, church book and re
 
 **License:** [CC0 1.0](LICENSE). Free to use for anything, including screenshots, demos and test suites.
 
-**Download:** [GEDCOM file only](https://github.com/thobgg/falkenrath-demo-tree/raw/main/versionen/falkenrath-1.10.ged) (470 KB) ·
-[GEDCOM 5.5.1 with all images as zip](https://github.com/thobgg/falkenrath-demo-tree/releases/latest/download/falkenrath-1.10.zip) (7 MB, `falkenrath-1.10.ged` and images in one folder) ·
-[GEDCOM 7.0 as GEDZIP](https://github.com/thobgg/falkenrath-demo-tree/releases/latest/download/falkenrath-1.10.gdz) (7 MB, `gedcom.ged` in GEDCOM 7.0 plus images) ·
-[GEDCOM 7.0 single file](https://github.com/thobgg/falkenrath-demo-tree/releases/latest/download/falkenrath-1.10-gedcom7.ged) (540 KB) ·
+**Download:** [GEDCOM file only](https://github.com/thobgg/falkenrath-demo-tree/raw/main/versionen/falkenrath-1.11.ged) (470 KB) ·
+[GEDCOM 5.5.1 with all images as zip](https://github.com/thobgg/falkenrath-demo-tree/releases/latest/download/falkenrath-1.11.zip) (7 MB, `falkenrath-1.11.ged` and images in one folder) ·
+[GEDCOM 7.0 as GEDZIP](https://github.com/thobgg/falkenrath-demo-tree/releases/latest/download/falkenrath-1.11.gdz) (7 MB, `gedcom.ged` in GEDCOM 7.0 plus images) ·
+[GEDCOM 7.0 single file](https://github.com/thobgg/falkenrath-demo-tree/releases/latest/download/falkenrath-1.11-gedcom7.ged) (540 KB) ·
 [release](https://github.com/thobgg/falkenrath-demo-tree/releases/latest)
 
 ## The Falkenrath dynasty 😉
@@ -78,7 +78,7 @@ unknown people.
 
 ## Download
 
-- The current version is 1.10: [`versionen/falkenrath-1.10.ged`](versionen/falkenrath-1.10.ged) ([direct download](https://github.com/thobgg/falkenrath-demo-tree/raw/main/versionen/falkenrath-1.10.ged)) with the images in [`media/`](media/).
+- The current version is 1.11: [`versionen/falkenrath-1.11.ged`](versionen/falkenrath-1.11.ged) ([direct download](https://github.com/thobgg/falkenrath-demo-tree/raw/main/versionen/falkenrath-1.11.ged)) with the images in [`media/`](media/).
 - The [release](https://github.com/thobgg/falkenrath-demo-tree/releases/latest) has a ready-made zip with the GEDCOM 5.5.1 file, all images
   in the same folder and this README, and a GEDZIP (`.gdz`) with the data converted to GEDCOM 7.0 (`werkzeuge/gedcom7.py`).
 
@@ -276,6 +276,31 @@ persons are in the tree and dead. The companies exist, the results do not.
 | I16 Hannelore Oberlin (d. 2014) | match with I35 Mathilde Oberlin (d. 2020), 2655.1 cM, 44 segments | privacy | sisters, value within the usual range |
 | I93 Michael Falkenrath | match with I1 Jonas in the Gramps form, 194.9 cM, 8 segments, one on the X | none | second cousin, value within the usual range; **error:** segment on the X without a common X ancestor |
 
+Since 1.11 ([`werkzeuge/dna3.py`](werkzeuge/dna3.py)) the four men of the Falkenrath line have Y-STR values (37 markers
+in the order of FamilyTreeDNA) and Lena has an mtDNA mutation list, both in the form of dna4webtrees 0.22.0 or later:
+
+```
+1 FACT DYS393=13, DYS390=24, DYS19=14, DYS391=11, DYS385=11-14, …
+2 CONC …, CDY=36-38, DYS442=12, DYS438=12
+2 TYPE Y-DNA STR
+2 DATE MAY 2023
+2 AGNC FamilyTreeDNA
+2 RESN confidential
+1 FACT 73G 263G 315.1C 750G 1438G 3010A 4769G 6365C 8860G 15326G 16162G 16209C 16311C 16519C
+2 TYPE mtDNA
+2 DATE FEB 2024
+2 AGNC FamilyTreeDNA
+2 RESN confidential
+```
+
+| Person | Entry | A program should show |
+|---|---|---|
+| I8 Bernd Falkenrath | Y-STR, 37 markers | comparison with I1, I93 and I27 |
+| I1 Jonas Falkenrath | Y-STR, one marker different from I8 | genetic distance 1 to I8: a match (limit at 37 markers: 4) |
+| I93 Michael Falkenrath | Y-STR, three markers different | genetic distance 3 to I8: a match |
+| I27 Robert Falkenrath | Y-STR of a quite different line | **error:** genetic distance 48 to I8 on the same male line, fitting I-DF29 |
+| I5 Lena Falkenrath | mtDNA mutation list (differences from the rCRS) | gives H1a1 like her recorded haplogroup; 16311C is not explained by it |
+
 The haplogroups are real (YFull YTree 14.07, MTree 1.02). In the 7.0 version `RESN` is in upper case and `_ASSO` with
 `RELA DNA` becomes `ASSO` with `ROLE OTHER` and `PHRASE DNA`.
 
@@ -298,12 +323,12 @@ rule. Use them to see whether a program actually finds an error. Made with `werk
 ## Loading into webtrees
 
 1. *Control panel → Manage family trees → Create a family tree*, e.g. `falkenrath`.
-2. Import `falkenrath-1.10.ged`.
+2. Import `falkenrath-1.11.ged`.
 3. Give the tree its own media folder (*Preferences → Media folder*, e.g. `media/falkenrath/`) and upload the files
    from `media/` there (*Control panel → Media → Upload media files*), or copy them into `data/media/falkenrath/`.
 
 ## Version
 
-Current version: 1.10 of 2026-11-28 – new are DNA entries in the form written by the webtrees module dna4webtrees (tests, haplogroups, matches with `RESN`) and three deliberately wrong entries, see [DNA](#dna). Version 1.9 added made-up DNA data for Jonas Falkenrath (I1) in the Gramps form: five matches with relatives and the Y-DNA of two men of the same line. Version 1.8 added Wei Li (I493), who came from China in 2019 and married Julia Schnehage (F155). His date of birth comes from the Chinese lunar calendar: in 5.5.1 `DATE INT 12 SEP 2000 (庚辰年八月十五)`, in 7.0 `DATE 12 SEP 2000` with `PHRASE 庚辰年八月十五`. Earlier intermediate versions are no longer published.
+Current version: 1.11 of 2026-11-29 – new are Y-STR values for the four men of the Falkenrath line and an mtDNA mutation list for Lena Falkenrath, see [DNA](#dna). Version 1.10 added DNA entries in the form written by the webtrees module dna4webtrees (tests, haplogroups, matches with `RESN`) and three deliberately wrong entries. Version 1.9 added made-up DNA data for Jonas Falkenrath (I1) in the Gramps form: five matches with relatives and the Y-DNA of two men of the same line. Version 1.8 added Wei Li (I493), who came from China in 2019 and married Julia Schnehage (F155). His date of birth comes from the Chinese lunar calendar: in 5.5.1 `DATE INT 12 SEP 2000 (庚辰年八月十五)`, in 7.0 `DATE 12 SEP 2000` with `PHRASE 庚辰年八月十五`. Earlier intermediate versions are no longer published.
 
 Issues and suggestions for further test cases are welcome.
