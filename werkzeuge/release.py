@@ -10,6 +10,8 @@ Erzeugt aus versionen/falkenrath-<v>.ged (GEDCOM 5.5.1) und media/:
   falkenrath-<v>.gdz            GEDZIP nach GEDCOM 7.0: gedcom.ged in GEDCOM 7.0 (werkzeuge/gedcom7.py) und die Bilder,
                                 auf die es verweist, auf oberster Ebene
   falkenrath-<v>-gedcom7.ged    dieselbe GEDCOM-7.0-Datei einzeln
+  <name>-<v>.zip                je Fassung in sprachen/ (werkzeuge/ableiten.py), etwa hartley-<v>.zip: die GEDCOM-Datei
+                                und ihre Bilder im selben Ordner; Bilder aus sprachen/<sprache>/media gehen vor
 
 Die früheren Releases enthielten in der .gdz – wie der GEDZIP-Export von webtrees 2.2 – die GEDCOM-5.5.1-Datei;
 nach dem Standard gehört in ein GEDZIP aber GEDCOM 7.
@@ -64,6 +66,20 @@ with zipfile.ZipFile(os.path.join(OUT, f'falkenrath-{version}.gdz'), 'w') as z:
     add(z, 'gedcom.ged', g7)
     for f in sorted(set(refs)):
         add(z, f, os.path.join(BASE, 'media', f))
+
+# abgeleitete Fassungen in anderen Sprachen
+for ordner in sorted(glob.glob(os.path.join(BASE, 'sprachen', '*'))):
+    dateien = glob.glob(os.path.join(ordner, f'*-{version}.ged'))
+    assert len(dateien) == 1, f'{ordner}: keine Datei für Version {version}, erst werkzeuge/ableiten.py laufen lassen'
+    name = os.path.basename(dateien[0])[:-4]
+    with zipfile.ZipFile(os.path.join(OUT, name + '.zip'), 'w') as z:
+        add(z, name + '.ged', dateien[0])
+        for f in sorted(set(re.findall(r'^\d+ FILE (.+\.jpg)$', open(dateien[0], encoding='utf-8').read(), re.M))):
+            eigen = os.path.join(ordner, 'media', f)
+            add(z, f, eigen if os.path.exists(eigen) else os.path.join(BASE, 'media', f))
+        for f in ('README.md', 'README.en.md', 'FOTOS.md', 'LICENSE'):
+            if os.path.exists(os.path.join(BASE, f)):
+                add(z, f, os.path.join(BASE, f))
 
 for f in sorted(os.listdir(OUT)):
     print(f'{os.path.getsize(os.path.join(OUT, f)):>10}  {f}')

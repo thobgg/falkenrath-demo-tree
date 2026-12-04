@@ -328,6 +328,25 @@ in der Reihenfolge von FamilyTreeDNA) und Lena eine mtDNA-Mutationsliste, beides
 Die Haplogruppen gibt es wirklich (YFull YTree 14.07, MTree 1.02). In der 7.0-Fassung steht `RESN` in Großbuchstaben
 und `_ASSO` mit `RELA DNA` als `ASSO` mit `ROLE OTHER` und `PHRASE DNA`.
 
+## Englische Fassung: Familie Hartley
+
+Für Vorführungen und Videos auf Englisch gibt es denselben Baum als Familie Hartley aus Ludlow in Shropshire:
+[`sprachen/en/hartley-1.11.ged`](sprachen/en/hartley-1.11.ged), mit Bildern als
+[hartley-1.11.zip](https://github.com/thobgg/falkenrath-demo-tree/releases/latest/download/hartley-1.11.zip).
+Kennungen, Daten, Verwandtschaften, Porträts und DNA-Einträge sind gleich, Heinrich Falkenrath (I21) heißt dort Henry Hartley.
+Namen, Orte, Berufe, Quellen und Texte sind ersetzt. Die Orte liegen in Shropshire, Herefordshire und Lancashire und tragen Koordinaten.
+
+Die Datei erzeugt `python3 werkzeuge/ableiten.py en` aus der deutschen Fassung; die Zuordnungen stehen in
+[`sprachen/en/tabelle.py`](sprachen/en/tabelle.py). Was anders ist:
+
+- Jede Ehe hat nur eine Heirat. Zeugen und Belege der standesamtlichen Heirat stehen an der kirchlichen Trauung.
+- Die Ortsdatensätze der Höfe (`_LOC`), GOV-Kennung, Postleitzahl und Maidenhead-Locator fehlen.
+- Die gezeichneten Urkunden und Registerauszüge fehlen, sie sind deutsch beschriftet. Es bleiben 130 Bilder.
+- Der amerikanische Zweig in Milwaukee hat zusätzlich Volkszählungen 1900 bis 1950, Passagierlisten, Einbürgerungen und
+  Standesfälle als Belege ([`sprachen/en/zusatz.py`](sprachen/en/zusatz.py)): 12 Quellen, 4 Archive, 32 Einträge `CENS`.
+
+Zum Prüfen von Programmen ist die deutsche Fassung gedacht. Eine GEDCOM-7.0-Fassung von Hartley gibt es nicht.
+
 ## GEDCOM 7.0
 
 Dem Release liegt eine GEDCOM-7.0-Fassung bei, abgeleitet mit [`werkzeuge/gedcom7.py`](werkzeuge/gedcom7.py):
