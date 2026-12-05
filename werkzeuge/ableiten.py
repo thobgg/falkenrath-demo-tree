@@ -15,6 +15,10 @@ Was in der abgeleiteten Fassung fehlt:
 
 Liegt in sprachen/<sprache> eine zusatz.py, kommen ihre Datensätze, Ereignisse und Belege dazu (nur in dieser Fassung).
 
+Stufe 1: Mit BASIS = '<sprache>' in der Tabelle kommen Texte, Quellenmuster und Zusätze, die die Tabelle nicht selbst
+hat, aus der Tabelle dieser Sprache (zum Vorführen, nicht zum Veröffentlichen). HEIRAT_ZUSAMMENLEGEN = False lässt
+standesamtliche und kirchliche Heirat getrennt (Frankreich, Niederlande). PERSONEN ersetzt einzelne Werte je Datensatz.
+
 Das Skript bricht ab, wenn ein Wert keine Übersetzung hat, und nennt alle solchen Werte.
 """
 import glob
@@ -47,6 +51,22 @@ ordner = os.path.join(BASE, 'sprachen', sprache)
 spec = importlib.util.spec_from_file_location('tabelle', os.path.join(ordner, 'tabelle.py'))
 T = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(T)
+
+# Stufe 1: was die Tabelle nicht selbst hat, kommt aus der Tabelle einer anderen Sprache (BASIS = 'en'); Texte und
+# feste Werte werden zusammengeführt, die eigenen gehen vor. Die Platzhalter darin ({n:…}, {o:…}) lösen die eigenen
+# Namen und Orte auf.
+BASIS = getattr(T, 'BASIS', None)
+if BASIS:
+    spec = importlib.util.spec_from_file_location('basis', os.path.join(BASE, 'sprachen', BASIS, 'tabelle.py'))
+    B = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(B)
+    for k in dir(B):
+        if not k.isupper() or k.startswith('_'):
+            continue
+        if not hasattr(T, k):
+            setattr(T, k, getattr(B, k))
+        elif k in ('TEXTE', 'FEST'):
+            setattr(T, k, {**getattr(B, k), **getattr(T, k)})
 
 
 def _version(pfad):
@@ -297,7 +317,7 @@ verweise_entfernen(root)
 # ---------------------------------------------------------------- eine Heirat je Ehe
 
 for r in root.children:
-    if r.tag != 'FAM':
+    if r.tag != 'FAM' or not getattr(T, 'HEIRAT_ZUSAMMENLEGEN', True):
         continue
     heiraten = {m.val('TYPE'): m for m in r.all('MARR')}
     if len(r.all('MARR')) == 2 and set(heiraten) == {'civil', 'religious'}:
@@ -348,7 +368,8 @@ def uebersetze(node, pfad, in_dna=False):
         elif tag == 'OCCU':
             node.value = beruf(wert)
         elif tag == 'RELI':
-            node.value = T.RELIGION[wert] if wert in T.RELIGION else offen('Religion', wert)
+            ziel = T.RELIGION[wert] if wert in T.RELIGION else offen('Religion', wert)
+            node.value = ziel[GESCHLECHT == 'F'] if isinstance(ziel, tuple) else ziel     # (männlich, weiblich)
         elif tag == 'CAUS':
             node.value = T.TODESURSACHEN[wert] if wert in T.TODESURSACHEN else offen('Todesursache', wert)
         elif tag in ('_GODP', '_WITN'):
@@ -405,7 +426,20 @@ for r in root.children:
         for c in r.children:
             if c.tag == 'FILE':
                 c.value = f'{T.DATEI}-{version}.ged'
+    GESCHLECHT = r.val('SEX') if r.tag == 'INDI' else None
     uebersetze(r, [])
+
+# Einzelne Werte je Datensatz nach der Übersetzung ersetzen, etwa eine Todesursache, die in dieser Sprache nicht zum
+# Gefallenen passt: PERSONEN = {'I70': {'DEAT.CAUS': 'Spaanse griep'}}
+saetze = {r.xref.strip('@'): r for r in root.children if r.xref}
+for xref, aenderungen in getattr(T, 'PERSONEN', {}).items():
+    for pfad, wert in aenderungen.items():
+        knoten = saetze[xref]
+        for teil in pfad.split('.'):
+            knoten = knoten.first(teil) if knoten is not None else None
+        if knoten is None:
+            sys.exit(f'PERSONEN: {xref} {pfad} gibt es nicht')
+        knoten.value = wert
 
 if fehlt:
     for art in sorted(fehlt):
@@ -417,13 +451,19 @@ if fehlt:
 # ---------------------------------------------------------------- Zusätze nur in dieser Fassung
 
 zusatz_pfad = os.path.join(ordner, 'zusatz.py')
+if not os.path.exists(zusatz_pfad) and BASIS:
+    zusatz_pfad = os.path.join(BASE, 'sprachen', BASIS, 'zusatz.py')
 zusatz = ''
 if os.path.exists(zusatz_pfad):
     spec = importlib.util.spec_from_file_location('zusatz', zusatz_pfad)
     Z = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(Z)
     saetze = {r.xref.strip('@'): r for r in root.children if r.xref}
-    neue = ged.parse(Z.DATENSAETZE).children
+    milwaukee = T.ORTE.get('Milwaukee, Wisconsin, USA')
+
+    def amerika(text):
+        return text.replace('PLAC Milwaukee, Wisconsin, USA', 'PLAC ' + milwaukee[0]) if milwaukee else text
+    neue = ged.parse(amerika(Z.DATENSAETZE)).children
     for r in neue:
         if r.xref.strip('@') in saetze:
             sys.exit(f'Zusatz: {r.xref} gibt es schon')
@@ -437,7 +477,7 @@ if os.path.exists(zusatz_pfad):
                                                              and int(satz.first('BIRT').val('DATE')[-4:]) > 1925):
             sys.exit(f'Zusatz: {xref} lebt vielleicht noch')
         stelle = next(i for i, c in enumerate(satz.children) if c.tag in ('OBJE', 'FAMC', 'FAMS', '_UID', 'NOTE'))
-        satz.children[stelle:stelle] = [n for b in bloecke for n in ged.parse('0 @X@ X\n' + b).children[0].children]
+        satz.children[stelle:stelle] = [n for b in bloecke for n in ged.parse('0 @X@ X\n' + amerika(b)).children[0].children]
     for xref, tag, beleg_quelle, seite in Z.BELEGE:
         ereignis = saetze[xref].first(tag)
         if ereignis is None or beleg_quelle not in saetze:
@@ -453,7 +493,7 @@ if os.path.exists(zusatz_pfad):
 ziele = {}
 for de, en in T.VORNAMEN.items():
     ziele.setdefault(en, []).append(de)
-doppelt = {en: de for en, de in ziele.items() if len(de) > 1 and en not in T.DOPPELT_ERLAUBT}
+doppelt = {en: de for en, de in ziele.items() if len(de) > 1 and en not in getattr(T, 'DOPPELT_ERLAUBT', set())}
 if doppelt:
     sys.exit(f'Vornamen mit demselben Ziel: {doppelt}')
 ziele = {}

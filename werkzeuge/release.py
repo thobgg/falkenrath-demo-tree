@@ -12,6 +12,7 @@ Erzeugt aus versionen/falkenrath-<v>.ged (GEDCOM 5.5.1) und media/:
   falkenrath-<v>-gedcom7.ged    dieselbe GEDCOM-7.0-Datei einzeln
   <name>-<v>.zip                je Fassung in sprachen/ (werkzeuge/ableiten.py), etwa hartley-<v>.zip: die GEDCOM-Datei
                                 und ihre Bilder im selben Ordner; Bilder aus sprachen/<sprache>/media gehen vor
+                                (nur fertige Fassungen; mit BASIS in der Tabelle übersprungen)
 
 Die früheren Releases enthielten in der .gdz – wie der GEDZIP-Export von webtrees 2.2 – die GEDCOM-5.5.1-Datei;
 nach dem Standard gehört in ein GEDZIP aber GEDCOM 7.
@@ -69,6 +70,10 @@ with zipfile.ZipFile(os.path.join(OUT, f'falkenrath-{version}.gdz'), 'w') as z:
 
 # abgeleitete Fassungen in anderen Sprachen
 for ordner in sorted(glob.glob(os.path.join(BASE, 'sprachen', '*'))):
+    # Fassungen der Stufe 1 (Texte teils aus einer anderen Sprache, BASIS in tabelle.py) kommen nicht ins Release
+    if re.search(r'^BASIS\s*=', open(os.path.join(ordner, 'tabelle.py'), encoding='utf-8').read(), re.M):
+        print(f'übersprungen (Stufe 1): sprachen/{os.path.basename(ordner)}')
+        continue
     dateien = glob.glob(os.path.join(ordner, f'*-{version}.ged'))
     assert len(dateien) == 1, f'{ordner}: keine Datei für Version {version}, erst werkzeuge/ableiten.py laufen lassen'
     name = os.path.basename(dateien[0])[:-4]
