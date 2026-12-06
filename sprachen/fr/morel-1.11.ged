@@ -22667,7 +22667,7 @@
 0 @S1@ SOUR
 1 TITL Lournand, registre paroissial, BMS 1768-1808
 1 ABBR PR Lour Gen 1768-08
-1 AUTH Parish of Lournand
+1 AUTH Paroisse de Lournand
 1 DATA
 2 EVEN BIRT, CHR, MARR, DEAT, BURI
 3 DATE FROM 1768 TO 1808
@@ -22678,7 +22678,7 @@
 1 _UID C1C36C3BB9D5581B87B25C46094A51FCA7D6
 0 @S2@ SOUR
 1 TITL Cluny, état civil, mariages 1874-1946
-1 AUTH Register Office Cluny
+1 AUTH Mairie de Cluny
 1 DATA
 2 EVEN MARR
 3 DATE FROM 1874 TO 1946
@@ -22705,7 +22705,7 @@
 1 _UID 34BA1990CBDD58ADA8F9DC20B810295527EA
 0 @S5@ SOUR
 1 TITL Tournus, registre paroissial, BMS 1763-1793
-1 AUTH Parish of Tournus
+1 AUTH Paroisse de Tournus
 1 DATA
 2 EVEN BIRT, CHR, MARR, DEAT, BURI
 3 DATE FROM 1763 TO 1793
@@ -22719,7 +22719,7 @@
 1 _UID EA3FFE96D4FE5F449037092B9FBE8F657E0E
 0 @S6@ SOUR
 1 TITL Tournus, état civil, décès 1874-1996
-1 AUTH Register Office Tournus
+1 AUTH Mairie de Tournus
 1 DATA
 2 EVEN DEAT
 3 DATE FROM 1874 TO 1996
@@ -22729,7 +22729,7 @@
 1 _UID 2810E6B6B5F4510F888DC69A81BD54391DC8
 0 @S7@ SOUR
 1 TITL Bourbon-Lancy, registre paroissial, BMS 1758-1804
-1 AUTH Parish of Bourbon-Lancy
+1 AUTH Paroisse de Bourbon-Lancy
 1 DATA
 2 EVEN BIRT, CHR, MARR, DEAT, BURI
 3 DATE FROM 1758 TO 1804
@@ -22743,19 +22743,19 @@
 1 _UID C82F133BCED65D82B8B742769F56E93A077D
 0 @S8@ SOUR
 1 TITL Salins-les-Bains, registre paroissial, BMS 1762-1804
-1 AUTH Parish of Salins-les-Bains
+1 AUTH Paroisse de Salins-les-Bains
 1 DATA
 2 EVEN BIRT, CHR, MARR, DEAT, BURI
 3 DATE FROM 1762 TO 1804
 3 PLAC Salins-les-Bains, Franche-Comté, France
-2 AGNC Vicar of Salins-les-Bains
+2 AGNC Presbytère de Salins-les-Bains
 1 REPO @R12@
 2 CALN PR Salins-les-Bains No. 1
 3 MEDI book
 1 _UID C9D8BC9A7446542E9CDCBADF8E1F3C2B587D
 0 @S9@ SOUR
 1 TITL Salins-les-Bains, état civil, décès 1874-1996
-1 AUTH Register Office Salins-les-Bains
+1 AUTH Mairie de Salins-les-Bains
 1 DATA
 2 EVEN DEAT
 3 DATE FROM 1874 TO 1996
@@ -22765,7 +22765,7 @@
 1 _UID CE19082D5A2854FB8DE0E150C414772E08E1
 0 @S10@ SOUR
 1 TITL Lugny, registre paroissial, BMS 1738-1803
-1 AUTH Parish of Lugny
+1 AUTH Paroisse de Lugny
 1 DATA
 2 EVEN BIRT, CHR, MARR, DEAT, BURI
 3 DATE FROM 1738 TO 1803
@@ -22779,19 +22779,19 @@
 1 _UID D50A55191DC159A6AC150AE0BD1AAFB40FAB
 0 @S11@ SOUR
 1 TITL Arbois, registre paroissial, BMS 1747-1801
-1 AUTH Parish of Arbois
+1 AUTH Paroisse d'Arbois
 1 DATA
 2 EVEN BIRT, CHR, MARR, DEAT, BURI
 3 DATE FROM 1747 TO 1801
 3 PLAC Arbois, Franche-Comté, France
-2 AGNC Vicar of Arbois
+2 AGNC Presbytère d'Arbois
 1 REPO @R2@
 2 CALN PR Arbois No. 1
 3 MEDI book
 1 _UID 29F9883815AC5DD6899F93B901C905ED06FD
 0 @S12@ SOUR
 1 TITL Montbéliard, registre paroissial luthérien, baptêmes 1854-1905
-1 AUTH Roman Catholic mission of Montbéliard
+1 AUTH Paroisse luthérienne de Montbéliard
 1 DATA
 2 EVEN BIRT, CHR
 3 DATE FROM 1854 TO 1905
@@ -22804,7 +22804,7 @@
 0 @S13@ SOUR
 1 TITL Cluny, registre paroissial, BMS 1763-1802
 1 ABBR PR Clun Gen 1763-02
-1 AUTH Parish of Cluny
+1 AUTH Paroisse de Cluny
 1 DATA
 2 EVEN BIRT, CHR, MARR, DEAT, BURI
 3 DATE FROM 1763 TO 1802
@@ -22815,7 +22815,7 @@
 1 _UID 0C4C06480EA450D395F980B7FF51FAB84214
 0 @S14@ SOUR
 1 TITL Cluny, état civil, décès 1874-1996
-1 AUTH Register Office Cluny
+1 AUTH Mairie de Cluny
 1 DATA
 2 EVEN DEAT
 3 DATE FROM 1874 TO 1996
@@ -22825,7 +22825,7 @@
 1 _UID EF91617A10CA5463B86FDB70248154449B3A
 0 @S15@ SOUR
 1 TITL Lournand, état civil, décès 1874-1996
-1 AUTH Register Office Lournand
+1 AUTH Mairie de Lournand
 1 DATA
 2 EVEN DEAT
 3 DATE FROM 1874 TO 1996
@@ -22836,7 +22836,7 @@
 0 @S16@ SOUR
 1 TITL Cormatin, registre paroissial, BMS 1761-1789
 1 ABBR PR Corm Gen 1761-89
-1 AUTH Parish of Cormatin
+1 AUTH Paroisse de Cormatin
 1 DATA
 2 EVEN BIRT, CHR, MARR, DEAT, BURI
 3 DATE FROM 1761 TO 1789
@@ -22847,7 +22847,7 @@
 1 _UID 7A969650C6D35368A50BC8BE67F80804EB60
 0 @S17@ SOUR
 1 TITL Paray-le-Monial, registre paroissial, BMS 1758-1795
-1 AUTH Parish of Paray-le-Monial
+1 AUTH Paroisse de Paray-le-Monial
 1 DATA
 2 EVEN BIRT, CHR, MARR, DEAT, BURI
 3 DATE FROM 1758 TO 1795
@@ -22862,7 +22862,7 @@
 0 @S18@ SOUR
 1 TITL Massilly, registre paroissial, BMS 1754-1806
 1 ABBR PR Mass Gen 1754-06
-1 AUTH Parish of Massilly
+1 AUTH Paroisse de Massilly
 1 DATA
 2 EVEN BIRT, CHR, MARR, DEAT, BURI
 3 DATE FROM 1754 TO 1806
@@ -22873,7 +22873,7 @@
 1 _UID 46FD4F581C885595A77C779BDD1DCC59CCDD
 0 @S19@ SOUR
 1 TITL Charolles, registre paroissial, BMS 1741-1793
-1 AUTH Parish of Charolles
+1 AUTH Paroisse de Charolles
 1 DATA
 2 EVEN BIRT, CHR, MARR, DEAT, BURI
 3 DATE FROM 1741 TO 1793
@@ -22887,7 +22887,7 @@
 1 _UID 621B483D33B35691974D396EB6FC8417A782
 0 @S20@ SOUR
 1 TITL Bourbon-Lancy, état civil, décès 1874-1996
-1 AUTH Register Office Bourbon-Lancy
+1 AUTH Mairie de Bourbon-Lancy
 1 DATA
 2 EVEN DEAT
 3 DATE FROM 1874 TO 1996
@@ -22897,7 +22897,7 @@
 1 _UID 999F5A958ECC5B3083AD39553ED0A727A6B7
 0 @S21@ SOUR
 1 TITL Lugny, état civil, décès 1874-1996
-1 AUTH Register Office Lugny
+1 AUTH Mairie de Lugny
 1 DATA
 2 EVEN DEAT
 3 DATE FROM 1874 TO 1996
@@ -22907,7 +22907,7 @@
 1 _UID 61458A5D372458A49D20503F80142217FD2E
 0 @S22@ SOUR
 1 TITL Arbois, état civil, décès 1874-1996
-1 AUTH Register Office Arbois
+1 AUTH Mairie d'Arbois
 1 DATA
 2 EVEN DEAT
 3 DATE FROM 1874 TO 1996
@@ -22917,19 +22917,19 @@
 1 _UID 61F50F765263547A8205C55CE8172691BC45
 0 @S23@ SOUR
 1 TITL Poligny, registre paroissial, BMS 1757-1811
-1 AUTH Parish of Poligny
+1 AUTH Paroisse de Poligny
 1 DATA
 2 EVEN BIRT, CHR, MARR, DEAT, BURI
 3 DATE FROM 1757 TO 1811
 3 PLAC Poligny, Franche-Comté, France
-2 AGNC Vicar of Poligny
+2 AGNC Presbytère de Poligny
 1 REPO @R2@
 2 CALN PR Poligny No. 1
 3 MEDI book
 1 _UID C02843CCEDB65B35B419C56351F63AD77704
 0 @S24@ SOUR
 1 TITL Audincourt, registre paroissial luthérien, baptêmes 1841-1881
-1 AUTH Roman Catholic mission of Audincourt
+1 AUTH Paroisse luthérienne d'Audincourt
 1 DATA
 2 EVEN BIRT, CHR
 3 DATE FROM 1841 TO 1881
@@ -22941,7 +22941,7 @@
 1 _UID 39F24BBEA42E556F96A0D6ACEC23494822C4
 0 @S25@ SOUR
 1 TITL Montbéliard, état civil, décès 1874-1996
-1 AUTH Register Office Montbéliard
+1 AUTH Mairie de Montbéliard
 1 DATA
 2 EVEN DEAT
 3 DATE FROM 1874 TO 1996
@@ -22952,7 +22952,7 @@
 0 @S26@ SOUR
 1 TITL Jalogny, registre paroissial, BMS 1762-1805
 1 ABBR PR Jalo Gen 1762-05
-1 AUTH Parish of Jalogny
+1 AUTH Paroisse de Jalogny
 1 DATA
 2 EVEN BIRT, CHR, MARR, DEAT, BURI
 3 DATE FROM 1762 TO 1805
@@ -22963,7 +22963,7 @@
 1 _UID 5203A9F99F645A7FAE6D6755D6E34150F43C
 0 @S27@ SOUR
 1 TITL Cormatin, état civil, décès 1874-1996
-1 AUTH Register Office Cormatin
+1 AUTH Mairie de Cormatin
 1 DATA
 2 EVEN DEAT
 3 DATE FROM 1874 TO 1996
@@ -22974,7 +22974,7 @@
 0 @S28@ SOUR
 1 TITL Salornay-sur-Guye, registre paroissial, baptêmes 1795-1824
 1 ABBR PR Salo Bap 1795-24
-1 AUTH Parish of Salornay-sur-Guye
+1 AUTH Paroisse de Salornay-sur-Guye
 1 DATA
 2 EVEN BIRT, CHR
 3 DATE FROM 1795 TO 1824
@@ -22985,7 +22985,7 @@
 1 _UID 01F9BF414E4D508C9DB8150187C85873F673
 0 @S29@ SOUR
 1 TITL Autun, registre paroissial, BMS 1793-1813
-1 AUTH Parish of Autun
+1 AUTH Paroisse d'Autun
 1 DATA
 2 EVEN BIRT, CHR, MARR, DEAT, BURI
 3 DATE FROM 1793 TO 1813
@@ -22999,7 +22999,7 @@
 1 _UID ECF76B656CF25AA7842800C14D5D6334C04F
 0 @S30@ SOUR
 1 TITL Paray-le-Monial, état civil, décès 1874-1996
-1 AUTH Register Office Paray-le-Monial
+1 AUTH Mairie de Paray-le-Monial
 1 DATA
 2 EVEN DEAT
 3 DATE FROM 1874 TO 1996
@@ -23009,7 +23009,7 @@
 1 _UID A0ADE853325E5F7EAC0368D71D3A0BDC21BC
 0 @S31@ SOUR
 1 TITL Charolles, état civil, décès 1874-1996
-1 AUTH Register Office Charolles
+1 AUTH Mairie de Charolles
 1 DATA
 2 EVEN DEAT
 3 DATE FROM 1874 TO 1996
@@ -23019,7 +23019,7 @@
 1 _UID C01B304FC39051EA92C7B017B2764C138F59
 0 @S32@ SOUR
 1 TITL Poligny, état civil, décès 1874-1996
-1 AUTH Register Office Poligny
+1 AUTH Mairie de Poligny
 1 DATA
 2 EVEN DEAT
 3 DATE FROM 1874 TO 1996
@@ -23029,7 +23029,7 @@
 1 _UID 01992491ECDD51FCB34002920710C1FCC0F9
 0 @S33@ SOUR
 1 TITL Audincourt, état civil, décès 1874-1996
-1 AUTH Register Office Audincourt
+1 AUTH Mairie d'Audincourt
 1 DATA
 2 EVEN DEAT
 3 DATE FROM 1874 TO 1996
@@ -23039,7 +23039,7 @@
 1 _UID 9C40619F307D5D61B1955B7835F7BBF037BF
 0 @S34@ SOUR
 1 TITL Héricourt, registre paroissial luthérien, baptêmes 1818-1839
-1 AUTH Roman Catholic mission of Héricourt
+1 AUTH Paroisse luthérienne d'Héricourt
 1 DATA
 2 EVEN BIRT, CHR
 3 DATE FROM 1818 TO 1839
@@ -23052,7 +23052,7 @@
 0 @S35@ SOUR
 1 TITL Mazille, registre paroissial, BMS 1759-1792
 1 ABBR PR Mazi Gen 1759-92
-1 AUTH Parish of Mazille
+1 AUTH Paroisse de Mazille
 1 DATA
 2 EVEN BIRT, CHR, MARR, DEAT, BURI
 3 DATE FROM 1759 TO 1792
@@ -23064,7 +23064,7 @@
 0 @S36@ SOUR
 1 TITL Taizé, registre paroissial, BMS 1762-1803
 1 ABBR PR Taiz Gen 1762-03
-1 AUTH Parish of Taizé
+1 AUTH Paroisse de Taizé
 1 DATA
 2 EVEN BIRT, CHR, MARR, DEAT, BURI
 3 DATE FROM 1762 TO 1803
@@ -23076,7 +23076,7 @@
 0 @S37@ SOUR
 1 TITL Lons-le-Saunier, registre paroissial, BMS 1779-1791
 1 ABBR PR Lons Gen 1779-91
-1 AUTH Parish of Lons-le-Saunier
+1 AUTH Paroisse de Lons-le-Saunier
 1 DATA
 2 EVEN BIRT, CHR, MARR, DEAT, BURI
 3 DATE FROM 1779 TO 1791
@@ -23087,7 +23087,7 @@
 1 _UID 32F3C247B67A5561A84C07FC343C464102D0
 0 @S38@ SOUR
 1 TITL Jalogny, état civil, décès 1874-1996
-1 AUTH Register Office Jalogny
+1 AUTH Mairie de Jalogny
 1 DATA
 2 EVEN DEAT
 3 DATE FROM 1874 TO 1996
@@ -23097,7 +23097,7 @@
 1 _UID F79CAA668E2D5EB4B11347B749CCEB6193AE
 0 @S39@ SOUR
 1 TITL Mazille, état civil, naissances 1874-1916
-1 AUTH Register Office Mazille
+1 AUTH Mairie de Mazille
 1 DATA
 2 EVEN BIRT
 3 DATE FROM 1874 TO 1916
@@ -23107,7 +23107,7 @@
 1 _UID 7C102E76E7085271AB75F14C2D4AB574DFA8
 0 @S40@ SOUR
 1 TITL Lyon, état civil, naissances 1917-
-1 AUTH Register Office Lyon
+1 AUTH Mairie de Lyon
 1 DATA
 2 EVEN BIRT
 3 DATE FROM 1917
@@ -23117,7 +23117,7 @@
 1 _UID 045CC1504A7253EBB4D99DE15908C4D8739F
 0 @S41@ SOUR
 1 TITL Dijon, état civil, naissances 1917-
-1 AUTH Register Office Dijon
+1 AUTH Mairie de Dijon
 1 DATA
 2 EVEN BIRT
 3 DATE FROM 1917
@@ -23127,7 +23127,7 @@
 1 _UID EF1F78E9BADC56E0AD473F9BF48C4530FE96
 0 @S42@ SOUR
 1 TITL Paris, état civil, naissances 1917-
-1 AUTH Register Office Paris
+1 AUTH Mairie de Paris
 1 DATA
 2 EVEN BIRT
 3 DATE FROM 1917
@@ -23137,7 +23137,7 @@
 1 _UID 1416AB20E7F850E886895380D531029F9533
 0 @S43@ SOUR
 1 TITL Autun, état civil, naissances 1917-
-1 AUTH Register Office Autun
+1 AUTH Mairie d'Autun
 1 DATA
 2 EVEN BIRT
 3 DATE FROM 1917
@@ -23147,115 +23147,115 @@
 1 _UID BAB3BA3696AC5E9F938B70E403C5A22FA7FD
 0 @S44@ SOUR
 1 TITL Arbois, registre paroissial, baptêmes 1802-1832
-1 AUTH Parish of Arbois
+1 AUTH Paroisse d'Arbois
 1 DATA
 2 EVEN BIRT, CHR
 3 DATE FROM 1802 TO 1832
 3 PLAC Arbois, Franche-Comté, France
-2 AGNC Vicar of Arbois
+2 AGNC Presbytère d'Arbois
 1 REPO @R2@
 2 CALN PR Arbois No. 2
 3 MEDI book
 1 _UID 6F108999E3485904AD0E2CB0096950C1437F
 0 @S45@ SOUR
 1 TITL Arbois, registre paroissial, baptêmes 1833-1856
-1 AUTH Parish of Arbois
+1 AUTH Paroisse d'Arbois
 1 DATA
 2 EVEN BIRT, CHR
 3 DATE FROM 1833 TO 1856
 3 PLAC Arbois, Franche-Comté, France
-2 AGNC Vicar of Arbois
+2 AGNC Presbytère d'Arbois
 1 REPO @R2@
 2 CALN PR Arbois No. 3
 3 MEDI book
 1 _UID 58FC3400CE8E5954AF6CA611DD8C5692B447
 0 @S46@ SOUR
 1 TITL Arbois, registre paroissial, baptêmes 1857-1901
-1 AUTH Parish of Arbois
+1 AUTH Paroisse d'Arbois
 1 DATA
 2 EVEN BIRT, CHR
 3 DATE FROM 1857 TO 1901
 3 PLAC Arbois, Franche-Comté, France
-2 AGNC Vicar of Arbois
+2 AGNC Presbytère d'Arbois
 1 REPO @R2@
 2 CALN PR Arbois No. 4
 3 MEDI book
 1 _UID 422BC59840305289A399C8EC6A11ED077487
 0 @S47@ SOUR
 1 TITL Arbois, registre paroissial, mariages 1802-1828
-1 AUTH Parish of Arbois
+1 AUTH Paroisse d'Arbois
 1 DATA
 2 EVEN MARR
 3 DATE FROM 1802 TO 1828
 3 PLAC Arbois, Franche-Comté, France
-2 AGNC Vicar of Arbois
+2 AGNC Presbytère d'Arbois
 1 REPO @R2@
 2 CALN PR Arbois No. 5
 3 MEDI book
 1 _UID BD3F029A54CC52398C2460174AB4A87B8B76
 0 @S48@ SOUR
 1 TITL Arbois, registre paroissial, mariages 1829-1850
-1 AUTH Parish of Arbois
+1 AUTH Paroisse d'Arbois
 1 DATA
 2 EVEN MARR
 3 DATE FROM 1829 TO 1850
 3 PLAC Arbois, Franche-Comté, France
-2 AGNC Vicar of Arbois
+2 AGNC Presbytère d'Arbois
 1 REPO @R2@
 2 CALN PR Arbois No. 6
 3 MEDI book
 1 _UID 63D070DE98425A57B075325C467448F3B4F1
 0 @S49@ SOUR
 1 TITL Arbois, registre paroissial, mariages 1851-1893
-1 AUTH Parish of Arbois
+1 AUTH Paroisse d'Arbois
 1 DATA
 2 EVEN MARR
 3 DATE FROM 1851 TO 1893
 3 PLAC Arbois, Franche-Comté, France
-2 AGNC Vicar of Arbois
+2 AGNC Presbytère d'Arbois
 1 REPO @R2@
 2 CALN PR Arbois No. 7
 3 MEDI book
 1 _UID EA01B89886FD5FB2A2EDF7A7DA8D822F1470
 0 @S50@ SOUR
 1 TITL Arbois, registre paroissial, sépultures 1802-1824
-1 AUTH Parish of Arbois
+1 AUTH Paroisse d'Arbois
 1 DATA
 2 EVEN DEAT, BURI
 3 DATE FROM 1802 TO 1824
 3 PLAC Arbois, Franche-Comté, France
-2 AGNC Vicar of Arbois
+2 AGNC Presbytère d'Arbois
 1 REPO @R2@
 2 CALN PR Arbois No. 8
 3 MEDI book
 1 _UID 42F673836114519089081B7A3F58A3694D54
 0 @S51@ SOUR
 1 TITL Arbois, registre paroissial, sépultures 1825-1853
-1 AUTH Parish of Arbois
+1 AUTH Paroisse d'Arbois
 1 DATA
 2 EVEN DEAT, BURI
 3 DATE FROM 1825 TO 1853
 3 PLAC Arbois, Franche-Comté, France
-2 AGNC Vicar of Arbois
+2 AGNC Presbytère d'Arbois
 1 REPO @R2@
 2 CALN PR Arbois No. 9
 3 MEDI book
 1 _UID FAE1F1A078B7541F840F8D20029C80D33F1F
 0 @S52@ SOUR
 1 TITL Arbois, registre paroissial, sépultures 1854-1891
-1 AUTH Parish of Arbois
+1 AUTH Paroisse d'Arbois
 1 DATA
 2 EVEN DEAT, BURI
 3 DATE FROM 1854 TO 1891
 3 PLAC Arbois, Franche-Comté, France
-2 AGNC Vicar of Arbois
+2 AGNC Presbytère d'Arbois
 1 REPO @R2@
 2 CALN PR Arbois No. 10
 3 MEDI book
 1 _UID AB17F85D2C545CBC83B258001F706EBAF39A
 0 @S53@ SOUR
 1 TITL Bourbon-Lancy, registre paroissial, baptêmes 1805-1832
-1 AUTH Parish of Bourbon-Lancy
+1 AUTH Paroisse de Bourbon-Lancy
 1 DATA
 2 EVEN BIRT, CHR
 3 DATE FROM 1805 TO 1832
@@ -23269,7 +23269,7 @@
 1 _UID E8F33B84CFAF59F2BE62E025AB8A725C8B01
 0 @S54@ SOUR
 1 TITL Bourbon-Lancy, registre paroissial, baptêmes 1833-1852
-1 AUTH Parish of Bourbon-Lancy
+1 AUTH Paroisse de Bourbon-Lancy
 1 DATA
 2 EVEN BIRT, CHR
 3 DATE FROM 1833 TO 1852
@@ -23283,7 +23283,7 @@
 1 _UID B47977C1DC24528A8CFC47ECDA805AD38389
 0 @S55@ SOUR
 1 TITL Bourbon-Lancy, registre paroissial, baptêmes 1853-1889
-1 AUTH Parish of Bourbon-Lancy
+1 AUTH Paroisse de Bourbon-Lancy
 1 DATA
 2 EVEN BIRT, CHR
 3 DATE FROM 1853 TO 1889
@@ -23297,7 +23297,7 @@
 1 _UID 9BE6EBF3FE97562F84CB53A36BE3CAF7CD71
 0 @S56@ SOUR
 1 TITL Bourbon-Lancy, registre paroissial, mariages 1805-1832
-1 AUTH Parish of Bourbon-Lancy
+1 AUTH Paroisse de Bourbon-Lancy
 1 DATA
 2 EVEN MARR
 3 DATE FROM 1805 TO 1832
@@ -23311,7 +23311,7 @@
 1 _UID A9AAE7C840EE5448B09687C365E049BFA972
 0 @S57@ SOUR
 1 TITL Bourbon-Lancy, registre paroissial, mariages 1833-1861
-1 AUTH Parish of Bourbon-Lancy
+1 AUTH Paroisse de Bourbon-Lancy
 1 DATA
 2 EVEN MARR
 3 DATE FROM 1833 TO 1861
@@ -23325,7 +23325,7 @@
 1 _UID 2B539176628C593A9F06BCF497A33D623408
 0 @S58@ SOUR
 1 TITL Bourbon-Lancy, registre paroissial, sépultures 1805-1830
-1 AUTH Parish of Bourbon-Lancy
+1 AUTH Paroisse de Bourbon-Lancy
 1 DATA
 2 EVEN DEAT, BURI
 3 DATE FROM 1805 TO 1830
@@ -23339,7 +23339,7 @@
 1 _UID AD8368FE372F5E1DA3B958DA829476A03126
 0 @S59@ SOUR
 1 TITL Bourbon-Lancy, registre paroissial, sépultures 1831-1857
-1 AUTH Parish of Bourbon-Lancy
+1 AUTH Paroisse de Bourbon-Lancy
 1 DATA
 2 EVEN DEAT, BURI
 3 DATE FROM 1831 TO 1857
@@ -23353,7 +23353,7 @@
 1 _UID D2F104114F5F5BFA9397A8F83539831DB398
 0 @S60@ SOUR
 1 TITL Bourbon-Lancy, registre paroissial, sépultures 1858-1894
-1 AUTH Parish of Bourbon-Lancy
+1 AUTH Paroisse de Bourbon-Lancy
 1 DATA
 2 EVEN DEAT, BURI
 3 DATE FROM 1858 TO 1894
@@ -23368,7 +23368,7 @@
 0 @S61@ SOUR
 1 TITL Jalogny, registre paroissial, baptêmes 1806-1835
 1 ABBR PR Jalo Bap 1806-35
-1 AUTH Parish of Jalogny
+1 AUTH Paroisse de Jalogny
 1 DATA
 2 EVEN BIRT, CHR
 3 DATE FROM 1806 TO 1835
@@ -23380,7 +23380,7 @@
 0 @S62@ SOUR
 1 TITL Jalogny, registre paroissial, baptêmes 1858-1905
 1 ABBR PR Jalo Bap 1858-05
-1 AUTH Parish of Jalogny
+1 AUTH Paroisse de Jalogny
 1 DATA
 2 EVEN BIRT, CHR
 3 DATE FROM 1858 TO 1905
@@ -23392,7 +23392,7 @@
 0 @S63@ SOUR
 1 TITL Jalogny, registre paroissial, mariages 1806-1836
 1 ABBR PR Jalo Mar 1806-36
-1 AUTH Parish of Jalogny
+1 AUTH Paroisse de Jalogny
 1 DATA
 2 EVEN MARR
 3 DATE FROM 1806 TO 1836
@@ -23404,7 +23404,7 @@
 0 @S64@ SOUR
 1 TITL Jalogny, registre paroissial, mariages 1837-1856
 1 ABBR PR Jalo Mar 1837-56
-1 AUTH Parish of Jalogny
+1 AUTH Paroisse de Jalogny
 1 DATA
 2 EVEN MARR
 3 DATE FROM 1837 TO 1856
@@ -23416,7 +23416,7 @@
 0 @S65@ SOUR
 1 TITL Jalogny, registre paroissial, sépultures 1859-1884
 1 ABBR PR Jalo Bur 1859-84
-1 AUTH Parish of Jalogny
+1 AUTH Paroisse de Jalogny
 1 DATA
 2 EVEN DEAT, BURI
 3 DATE FROM 1859 TO 1884
@@ -23428,7 +23428,7 @@
 0 @S66@ SOUR
 1 TITL Salornay-sur-Guye, registre paroissial, mariages 1795-1816
 1 ABBR PR Salo Mar 1795-16
-1 AUTH Parish of Salornay-sur-Guye
+1 AUTH Paroisse de Salornay-sur-Guye
 1 DATA
 2 EVEN MARR
 3 DATE FROM 1795 TO 1816
@@ -23440,7 +23440,7 @@
 0 @S67@ SOUR
 1 TITL Salornay-sur-Guye, registre paroissial, mariages 1817-1836
 1 ABBR PR Salo Mar 1817-36
-1 AUTH Parish of Salornay-sur-Guye
+1 AUTH Paroisse de Salornay-sur-Guye
 1 DATA
 2 EVEN MARR
 3 DATE FROM 1817 TO 1836
@@ -23452,7 +23452,7 @@
 0 @S68@ SOUR
 1 TITL Salornay-sur-Guye, registre paroissial, sépultures 1823-1850
 1 ABBR PR Salo Bur 1823-50
-1 AUTH Parish of Salornay-sur-Guye
+1 AUTH Paroisse de Salornay-sur-Guye
 1 DATA
 2 EVEN DEAT, BURI
 3 DATE FROM 1823 TO 1850
@@ -23464,7 +23464,7 @@
 0 @S69@ SOUR
 1 TITL Salornay-sur-Guye, registre paroissial, sépultures 1851-1894
 1 ABBR PR Salo Bur 1851-94
-1 AUTH Parish of Salornay-sur-Guye
+1 AUTH Paroisse de Salornay-sur-Guye
 1 DATA
 2 EVEN DEAT, BURI
 3 DATE FROM 1851 TO 1894
@@ -23475,7 +23475,7 @@
 1 _UID 583989F01EC65EB58994F49623A8CDA6E636
 0 @S70@ SOUR
 1 TITL Lugny, registre paroissial, baptêmes 1804-1828
-1 AUTH Parish of Lugny
+1 AUTH Paroisse de Lugny
 1 DATA
 2 EVEN BIRT, CHR
 3 DATE FROM 1804 TO 1828
@@ -23489,7 +23489,7 @@
 1 _UID 37586221439552DFA936614EB2A7B0E597C7
 0 @S71@ SOUR
 1 TITL Lugny, registre paroissial, baptêmes 1829-1852
-1 AUTH Parish of Lugny
+1 AUTH Paroisse de Lugny
 1 DATA
 2 EVEN BIRT, CHR
 3 DATE FROM 1829 TO 1852
@@ -23503,7 +23503,7 @@
 1 _UID E26AF15A0F6C54CB97192DB89F8FB28B31FE
 0 @S72@ SOUR
 1 TITL Lugny, registre paroissial, baptêmes 1853-1886
-1 AUTH Parish of Lugny
+1 AUTH Paroisse de Lugny
 1 DATA
 2 EVEN BIRT, CHR
 3 DATE FROM 1853 TO 1886
@@ -23517,7 +23517,7 @@
 1 _UID B4F9AAD401B95E81BCA2F75AF4BF8621CD2F
 0 @S73@ SOUR
 1 TITL Lugny, registre paroissial, mariages 1804-1829
-1 AUTH Parish of Lugny
+1 AUTH Paroisse de Lugny
 1 DATA
 2 EVEN MARR
 3 DATE FROM 1804 TO 1829
@@ -23531,7 +23531,7 @@
 1 _UID D911B676B8265A598BC7143B62313FF50F5E
 0 @S74@ SOUR
 1 TITL Lugny, registre paroissial, mariages 1830-1856
-1 AUTH Parish of Lugny
+1 AUTH Paroisse de Lugny
 1 DATA
 2 EVEN MARR
 3 DATE FROM 1830 TO 1856
@@ -23545,7 +23545,7 @@
 1 _UID A4A2C8191BD055388C4CC3E4E73073F39BF0
 0 @S75@ SOUR
 1 TITL Lugny, registre paroissial, mariages 1857-1904
-1 AUTH Parish of Lugny
+1 AUTH Paroisse de Lugny
 1 DATA
 2 EVEN MARR
 3 DATE FROM 1857 TO 1904
@@ -23559,7 +23559,7 @@
 1 _UID 186BACC5706454C2887D9CAC48E1D5537C43
 0 @S76@ SOUR
 1 TITL Lugny, registre paroissial, sépultures 1804-1832
-1 AUTH Parish of Lugny
+1 AUTH Paroisse de Lugny
 1 DATA
 2 EVEN DEAT, BURI
 3 DATE FROM 1804 TO 1832
@@ -23573,7 +23573,7 @@
 1 _UID 6E51764B5D335534802611CA8AF8ADBF0820
 0 @S77@ SOUR
 1 TITL Lugny, registre paroissial, sépultures 1833-1857
-1 AUTH Parish of Lugny
+1 AUTH Paroisse de Lugny
 1 DATA
 2 EVEN DEAT, BURI
 3 DATE FROM 1833 TO 1857
@@ -23587,7 +23587,7 @@
 1 _UID 7871321FD3C75D56A04CD5EF9F27437DBD38
 0 @S78@ SOUR
 1 TITL Lugny, registre paroissial, sépultures 1858-1880
-1 AUTH Parish of Lugny
+1 AUTH Paroisse de Lugny
 1 DATA
 2 EVEN DEAT, BURI
 3 DATE FROM 1858 TO 1880
@@ -23602,7 +23602,7 @@
 0 @S79@ SOUR
 1 TITL Cluny, registre paroissial, baptêmes 1803-1834
 1 ABBR PR Clun Bap 1803-34
-1 AUTH Parish of Cluny
+1 AUTH Paroisse de Cluny
 1 DATA
 2 EVEN BIRT, CHR
 3 DATE FROM 1803 TO 1834
@@ -23614,7 +23614,7 @@
 0 @S80@ SOUR
 1 TITL Cluny, registre paroissial, baptêmes 1835-1862
 1 ABBR PR Clun Bap 1835-62
-1 AUTH Parish of Cluny
+1 AUTH Paroisse de Cluny
 1 DATA
 2 EVEN BIRT, CHR
 3 DATE FROM 1835 TO 1862
@@ -23626,7 +23626,7 @@
 0 @S81@ SOUR
 1 TITL Cluny, registre paroissial, baptêmes 1863-1905
 1 ABBR PR Clun Bap 1863-05
-1 AUTH Parish of Cluny
+1 AUTH Paroisse de Cluny
 1 DATA
 2 EVEN BIRT, CHR
 3 DATE FROM 1863 TO 1905
@@ -23638,7 +23638,7 @@
 0 @S82@ SOUR
 1 TITL Cluny, registre paroissial, mariages 1803-1831
 1 ABBR PR Clun Mar 1803-31
-1 AUTH Parish of Cluny
+1 AUTH Paroisse de Cluny
 1 DATA
 2 EVEN MARR
 3 DATE FROM 1803 TO 1831
@@ -23650,7 +23650,7 @@
 0 @S83@ SOUR
 1 TITL Cluny, registre paroissial, mariages 1832-1854
 1 ABBR PR Clun Mar 1832-54
-1 AUTH Parish of Cluny
+1 AUTH Paroisse de Cluny
 1 DATA
 2 EVEN MARR
 3 DATE FROM 1832 TO 1854
@@ -23662,7 +23662,7 @@
 0 @S84@ SOUR
 1 TITL Cluny, registre paroissial, mariages 1855-1934
 1 ABBR PR Clun Mar 1855-34
-1 AUTH Parish of Cluny
+1 AUTH Paroisse de Cluny
 1 DATA
 2 EVEN MARR
 3 DATE FROM 1855 TO 1934
@@ -23674,7 +23674,7 @@
 0 @S85@ SOUR
 1 TITL Cluny, registre paroissial, sépultures 1834-1863
 1 ABBR PR Clun Bur 1834-63
-1 AUTH Parish of Cluny
+1 AUTH Paroisse de Cluny
 1 DATA
 2 EVEN DEAT, BURI
 3 DATE FROM 1834 TO 1863
@@ -23686,7 +23686,7 @@
 0 @S86@ SOUR
 1 TITL Cluny, registre paroissial, sépultures 1864-1895
 1 ABBR PR Clun Bur 1864-95
-1 AUTH Parish of Cluny
+1 AUTH Paroisse de Cluny
 1 DATA
 2 EVEN DEAT, BURI
 3 DATE FROM 1864 TO 1895
@@ -23697,79 +23697,79 @@
 1 _UID BDFF17939A9857F4A8E6E156879F56BBDF12
 0 @S87@ SOUR
 1 TITL Poligny, registre paroissial, baptêmes 1812-1834
-1 AUTH Parish of Poligny
+1 AUTH Paroisse de Poligny
 1 DATA
 2 EVEN BIRT, CHR
 3 DATE FROM 1812 TO 1834
 3 PLAC Poligny, Franche-Comté, France
-2 AGNC Vicar of Poligny
+2 AGNC Presbytère de Poligny
 1 REPO @R2@
 2 CALN PR Poligny No. 2
 3 MEDI book
 1 _UID 49332218142C5C98B64B51DAADAA6406D7CA
 0 @S88@ SOUR
 1 TITL Poligny, registre paroissial, baptêmes 1835-1854
-1 AUTH Parish of Poligny
+1 AUTH Paroisse de Poligny
 1 DATA
 2 EVEN BIRT, CHR
 3 DATE FROM 1835 TO 1854
 3 PLAC Poligny, Franche-Comté, France
-2 AGNC Vicar of Poligny
+2 AGNC Presbytère de Poligny
 1 REPO @R2@
 2 CALN PR Poligny No. 3
 3 MEDI book
 1 _UID BE471EFD88A25E05ADBEE914995A5DFD6252
 0 @S89@ SOUR
 1 TITL Poligny, registre paroissial, baptêmes 1855-1885
-1 AUTH Parish of Poligny
+1 AUTH Paroisse de Poligny
 1 DATA
 2 EVEN BIRT, CHR
 3 DATE FROM 1855 TO 1885
 3 PLAC Poligny, Franche-Comté, France
-2 AGNC Vicar of Poligny
+2 AGNC Presbytère de Poligny
 1 REPO @R2@
 2 CALN PR Poligny No. 4
 3 MEDI book
 1 _UID B69BF7DDBF155005B5575E7159789FEE87C2
 0 @S90@ SOUR
 1 TITL Poligny, registre paroissial, mariages 1834-1855
-1 AUTH Parish of Poligny
+1 AUTH Paroisse de Poligny
 1 DATA
 2 EVEN MARR
 3 DATE FROM 1834 TO 1855
 3 PLAC Poligny, Franche-Comté, France
-2 AGNC Vicar of Poligny
+2 AGNC Presbytère de Poligny
 1 REPO @R2@
 2 CALN PR Poligny No. 6
 3 MEDI book
 1 _UID 09CFEBBEF2395CBEAC96CA34B4615B4CC271
 0 @S91@ SOUR
 1 TITL Poligny, registre paroissial, sépultures 1812-1840
-1 AUTH Parish of Poligny
+1 AUTH Paroisse de Poligny
 1 DATA
 2 EVEN DEAT, BURI
 3 DATE FROM 1812 TO 1840
 3 PLAC Poligny, Franche-Comté, France
-2 AGNC Vicar of Poligny
+2 AGNC Presbytère de Poligny
 1 REPO @R2@
 2 CALN PR Poligny No. 8
 3 MEDI book
 1 _UID 056E887B30345197A7371FC8591C9440D0E1
 0 @S92@ SOUR
 1 TITL Poligny, registre paroissial, sépultures 1841-1862
-1 AUTH Parish of Poligny
+1 AUTH Paroisse de Poligny
 1 DATA
 2 EVEN DEAT, BURI
 3 DATE FROM 1841 TO 1862
 3 PLAC Poligny, Franche-Comté, France
-2 AGNC Vicar of Poligny
+2 AGNC Presbytère de Poligny
 1 REPO @R2@
 2 CALN PR Poligny No. 9
 3 MEDI book
 1 _UID 520C5B73F4085FA0863A7AF2DD9BC250DD38
 0 @S93@ SOUR
 1 TITL Audincourt, registre paroissial luthérien, baptêmes 1793-1819
-1 AUTH Roman Catholic mission of Audincourt
+1 AUTH Paroisse luthérienne d'Audincourt
 1 DATA
 2 EVEN BIRT, CHR
 3 DATE FROM 1793 TO 1819
@@ -23781,7 +23781,7 @@
 1 _UID 07BA1F7E4FB458DCA98E22A0A1C1C203B56E
 0 @S94@ SOUR
 1 TITL Audincourt, registre paroissial luthérien, baptêmes 1820-1840
-1 AUTH Roman Catholic mission of Audincourt
+1 AUTH Paroisse luthérienne d'Audincourt
 1 DATA
 2 EVEN BIRT, CHR
 3 DATE FROM 1820 TO 1840
@@ -23793,7 +23793,7 @@
 1 _UID 311F8CC793005D6DBA4EC11474A3AA63014B
 0 @S95@ SOUR
 1 TITL Audincourt, registre paroissial luthérien, mariages 1839-1890
-1 AUTH Roman Catholic mission of Audincourt
+1 AUTH Paroisse luthérienne d'Audincourt
 1 DATA
 2 EVEN MARR
 3 DATE FROM 1839 TO 1890
@@ -23805,7 +23805,7 @@
 1 _UID E477AB250A905CDE9C8CE11C56DC1775E297
 0 @S96@ SOUR
 1 TITL Audincourt, registre paroissial luthérien, sépultures 1846-1905
-1 AUTH Roman Catholic mission of Audincourt
+1 AUTH Paroisse luthérienne d'Audincourt
 1 DATA
 2 EVEN DEAT, BURI
 3 DATE FROM 1846 TO 1905
@@ -23817,7 +23817,7 @@
 1 _UID 35B283D4DF4D5AF9AAF74B3D8A6D78A2F7B9
 0 @S97@ SOUR
 1 TITL Paray-le-Monial, registre paroissial, baptêmes 1796-1817
-1 AUTH Parish of Paray-le-Monial
+1 AUTH Paroisse de Paray-le-Monial
 1 DATA
 2 EVEN BIRT, CHR
 3 DATE FROM 1796 TO 1817
@@ -23831,7 +23831,7 @@
 1 _UID 56140A06169C51AA9DB00B3D7935AC4E649A
 0 @S98@ SOUR
 1 TITL Paray-le-Monial, registre paroissial, baptêmes 1818-1841
-1 AUTH Parish of Paray-le-Monial
+1 AUTH Paroisse de Paray-le-Monial
 1 DATA
 2 EVEN BIRT, CHR
 3 DATE FROM 1818 TO 1841
@@ -23845,7 +23845,7 @@
 1 _UID EB5AF01FC72A5378A7AA3830509776A1C7F1
 0 @S99@ SOUR
 1 TITL Paray-le-Monial, registre paroissial, baptêmes 1842-1900
-1 AUTH Parish of Paray-le-Monial
+1 AUTH Paroisse de Paray-le-Monial
 1 DATA
 2 EVEN BIRT, CHR
 3 DATE FROM 1842 TO 1900
@@ -23859,7 +23859,7 @@
 1 _UID 88DFDC5E4E0F5E4D8796A58FF6E45E1A4C62
 0 @S100@ SOUR
 1 TITL Paray-le-Monial, registre paroissial, mariages 1796-1821
-1 AUTH Parish of Paray-le-Monial
+1 AUTH Paroisse de Paray-le-Monial
 1 DATA
 2 EVEN MARR
 3 DATE FROM 1796 TO 1821
@@ -23873,7 +23873,7 @@
 1 _UID 31DB0101325E57C79007630F71954C576E87
 0 @S101@ SOUR
 1 TITL Paray-le-Monial, registre paroissial, mariages 1822-1849
-1 AUTH Parish of Paray-le-Monial
+1 AUTH Paroisse de Paray-le-Monial
 1 DATA
 2 EVEN MARR
 3 DATE FROM 1822 TO 1849
@@ -23887,7 +23887,7 @@
 1 _UID 52370C78905A5A1A880E8E7EDF2EC5674688
 0 @S102@ SOUR
 1 TITL Paray-le-Monial, registre paroissial, mariages 1850-1897
-1 AUTH Parish of Paray-le-Monial
+1 AUTH Paroisse de Paray-le-Monial
 1 DATA
 2 EVEN MARR
 3 DATE FROM 1850 TO 1897
@@ -23901,7 +23901,7 @@
 1 _UID 7ADB1A8388B75CF3A6C2F2320E059931E9B6
 0 @S103@ SOUR
 1 TITL Paray-le-Monial, registre paroissial, sépultures 1820-1848
-1 AUTH Parish of Paray-le-Monial
+1 AUTH Paroisse de Paray-le-Monial
 1 DATA
 2 EVEN DEAT, BURI
 3 DATE FROM 1820 TO 1848
@@ -23915,7 +23915,7 @@
 1 _UID C95D05B39A4055CFA5FE3C89FC1B3650E11D
 0 @S104@ SOUR
 1 TITL Paray-le-Monial, registre paroissial, sépultures 1849-1904
-1 AUTH Parish of Paray-le-Monial
+1 AUTH Paroisse de Paray-le-Monial
 1 DATA
 2 EVEN DEAT, BURI
 3 DATE FROM 1849 TO 1904
@@ -23930,7 +23930,7 @@
 0 @S105@ SOUR
 1 TITL Lournand, registre paroissial, baptêmes 1809-1837
 1 ABBR PR Lour Bap 1809-37
-1 AUTH Parish of Lournand
+1 AUTH Paroisse de Lournand
 1 DATA
 2 EVEN BIRT, CHR
 3 DATE FROM 1809 TO 1837
@@ -23942,7 +23942,7 @@
 0 @S106@ SOUR
 1 TITL Lournand, registre paroissial, baptêmes 1838-1857
 1 ABBR PR Lour Bap 1838-57
-1 AUTH Parish of Lournand
+1 AUTH Paroisse de Lournand
 1 DATA
 2 EVEN BIRT, CHR
 3 DATE FROM 1838 TO 1857
@@ -23954,7 +23954,7 @@
 0 @S107@ SOUR
 1 TITL Lournand, registre paroissial, baptêmes 1858-1883
 1 ABBR PR Lour Bap 1858-83
-1 AUTH Parish of Lournand
+1 AUTH Paroisse de Lournand
 1 DATA
 2 EVEN BIRT, CHR
 3 DATE FROM 1858 TO 1883
@@ -23966,7 +23966,7 @@
 0 @S108@ SOUR
 1 TITL Lournand, registre paroissial, mariages 1809-1839
 1 ABBR PR Lour Mar 1809-39
-1 AUTH Parish of Lournand
+1 AUTH Paroisse de Lournand
 1 DATA
 2 EVEN MARR
 3 DATE FROM 1809 TO 1839
@@ -23978,7 +23978,7 @@
 0 @S109@ SOUR
 1 TITL Lournand, registre paroissial, mariages 1840-1868
 1 ABBR PR Lour Mar 1840-68
-1 AUTH Parish of Lournand
+1 AUTH Paroisse de Lournand
 1 DATA
 2 EVEN MARR
 3 DATE FROM 1840 TO 1868
@@ -23990,7 +23990,7 @@
 0 @S110@ SOUR
 1 TITL Lournand, registre paroissial, sépultures 1809-1834
 1 ABBR PR Lour Bur 1809-34
-1 AUTH Parish of Lournand
+1 AUTH Paroisse de Lournand
 1 DATA
 2 EVEN DEAT, BURI
 3 DATE FROM 1809 TO 1834
@@ -24002,7 +24002,7 @@
 0 @S111@ SOUR
 1 TITL Lournand, registre paroissial, sépultures 1835-1856
 1 ABBR PR Lour Bur 1835-56
-1 AUTH Parish of Lournand
+1 AUTH Paroisse de Lournand
 1 DATA
 2 EVEN DEAT, BURI
 3 DATE FROM 1835 TO 1856
@@ -24014,7 +24014,7 @@
 0 @S112@ SOUR
 1 TITL Lournand, registre paroissial, sépultures 1857-1900
 1 ABBR PR Lour Bur 1857-00
-1 AUTH Parish of Lournand
+1 AUTH Paroisse de Lournand
 1 DATA
 2 EVEN DEAT, BURI
 3 DATE FROM 1857 TO 1900
@@ -24025,7 +24025,7 @@
 1 _UID DB22EEF754925A2AA6D25BF56DCE0EA9062D
 0 @S113@ SOUR
 1 TITL Autun, registre paroissial, mariages 1814-1834
-1 AUTH Parish of Autun
+1 AUTH Paroisse d'Autun
 1 DATA
 2 EVEN MARR
 3 DATE FROM 1814 TO 1834
@@ -24039,7 +24039,7 @@
 1 _UID A0BE7AD926D6516CB4A393CA39881D252117
 0 @S114@ SOUR
 1 TITL Autun, registre paroissial, mariages 1835-1861
-1 AUTH Parish of Autun
+1 AUTH Paroisse d'Autun
 1 DATA
 2 EVEN MARR
 3 DATE FROM 1835 TO 1861
@@ -24053,7 +24053,7 @@
 1 _UID 4068ECBB6D415FC0B99C12E21C4AADB22A18
 0 @S115@ SOUR
 1 TITL Autun, registre paroissial, sépultures 1814-1837
-1 AUTH Parish of Autun
+1 AUTH Paroisse d'Autun
 1 DATA
 2 EVEN DEAT, BURI
 3 DATE FROM 1814 TO 1837
@@ -24067,7 +24067,7 @@
 1 _UID AB0B8F525FA559B1BA9A53B5FCDCFD542AE2
 0 @S116@ SOUR
 1 TITL Autun, registre paroissial, sépultures 1838-1863
-1 AUTH Parish of Autun
+1 AUTH Paroisse d'Autun
 1 DATA
 2 EVEN DEAT, BURI
 3 DATE FROM 1838 TO 1863
@@ -24081,7 +24081,7 @@
 1 _UID A3D98D7EFC6451DEB288EE59A9F4EC81A189
 0 @S117@ SOUR
 1 TITL Lyon, registre paroissial, baptêmes 1845-1895
-1 AUTH Parish of Lyon
+1 AUTH Paroisse de Lyon
 1 DATA
 2 EVEN BIRT, CHR
 3 DATE FROM 1845 TO 1895
@@ -24093,7 +24093,7 @@
 0 @S118@ SOUR
 1 TITL Cormatin, registre paroissial, baptêmes 1790-1817
 1 ABBR PR Corm Bap 1790-17
-1 AUTH Parish of Cormatin
+1 AUTH Paroisse de Cormatin
 1 DATA
 2 EVEN BIRT, CHR
 3 DATE FROM 1790 TO 1817
@@ -24105,7 +24105,7 @@
 0 @S119@ SOUR
 1 TITL Cormatin, registre paroissial, baptêmes 1818-1842
 1 ABBR PR Corm Bap 1818-42
-1 AUTH Parish of Cormatin
+1 AUTH Paroisse de Cormatin
 1 DATA
 2 EVEN BIRT, CHR
 3 DATE FROM 1818 TO 1842
@@ -24117,7 +24117,7 @@
 0 @S120@ SOUR
 1 TITL Cormatin, registre paroissial, baptêmes 1843-1882
 1 ABBR PR Corm Bap 1843-82
-1 AUTH Parish of Cormatin
+1 AUTH Paroisse de Cormatin
 1 DATA
 2 EVEN BIRT, CHR
 3 DATE FROM 1843 TO 1882
@@ -24129,7 +24129,7 @@
 0 @S121@ SOUR
 1 TITL Cormatin, registre paroissial, mariages 1844-1882
 1 ABBR PR Corm Mar 1844-82
-1 AUTH Parish of Cormatin
+1 AUTH Paroisse de Cormatin
 1 DATA
 2 EVEN MARR
 3 DATE FROM 1844 TO 1882
@@ -24141,7 +24141,7 @@
 0 @S122@ SOUR
 1 TITL Cormatin, registre paroissial, sépultures 1790-1819
 1 ABBR PR Corm Bur 1790-19
-1 AUTH Parish of Cormatin
+1 AUTH Paroisse de Cormatin
 1 DATA
 2 EVEN DEAT, BURI
 3 DATE FROM 1790 TO 1819
@@ -24153,7 +24153,7 @@
 0 @S123@ SOUR
 1 TITL Cormatin, registre paroissial, sépultures 1820-1844
 1 ABBR PR Corm Bur 1820-44
-1 AUTH Parish of Cormatin
+1 AUTH Paroisse de Cormatin
 1 DATA
 2 EVEN DEAT, BURI
 3 DATE FROM 1820 TO 1844
@@ -24165,7 +24165,7 @@
 0 @S124@ SOUR
 1 TITL Cormatin, registre paroissial, sépultures 1845-1889
 1 ABBR PR Corm Bur 1845-89
-1 AUTH Parish of Cormatin
+1 AUTH Paroisse de Cormatin
 1 DATA
 2 EVEN DEAT, BURI
 3 DATE FROM 1845 TO 1889
@@ -24176,115 +24176,115 @@
 1 _UID 4E1D0AA8C6E3565BA9A2C54BA47CAFA2430E
 0 @S125@ SOUR
 1 TITL Salins-les-Bains, registre paroissial, baptêmes 1805-1830
-1 AUTH Parish of Salins-les-Bains
+1 AUTH Paroisse de Salins-les-Bains
 1 DATA
 2 EVEN BIRT, CHR
 3 DATE FROM 1805 TO 1830
 3 PLAC Salins-les-Bains, Franche-Comté, France
-2 AGNC Vicar of Salins-les-Bains
+2 AGNC Presbytère de Salins-les-Bains
 1 REPO @R12@
 2 CALN PR Salins-les-Bains No. 2
 3 MEDI book
 1 _UID 707FD975119B5CB8A5C3E8444AB8883A55A0
 0 @S126@ SOUR
 1 TITL Salins-les-Bains, registre paroissial, baptêmes 1831-1854
-1 AUTH Parish of Salins-les-Bains
+1 AUTH Paroisse de Salins-les-Bains
 1 DATA
 2 EVEN BIRT, CHR
 3 DATE FROM 1831 TO 1854
 3 PLAC Salins-les-Bains, Franche-Comté, France
-2 AGNC Vicar of Salins-les-Bains
+2 AGNC Presbytère de Salins-les-Bains
 1 REPO @R12@
 2 CALN PR Salins-les-Bains No. 3
 3 MEDI book
 1 _UID 535B75889B3956E78CD0AF797EA1FA79D2D4
 0 @S127@ SOUR
 1 TITL Salins-les-Bains, registre paroissial, baptêmes 1855-1893
-1 AUTH Parish of Salins-les-Bains
+1 AUTH Paroisse de Salins-les-Bains
 1 DATA
 2 EVEN BIRT, CHR
 3 DATE FROM 1855 TO 1893
 3 PLAC Salins-les-Bains, Franche-Comté, France
-2 AGNC Vicar of Salins-les-Bains
+2 AGNC Presbytère de Salins-les-Bains
 1 REPO @R12@
 2 CALN PR Salins-les-Bains No. 4
 3 MEDI book
 1 _UID 8CE8CF27D6B95C5085B41DBA2671BA41470C
 0 @S128@ SOUR
 1 TITL Salins-les-Bains, registre paroissial, mariages 1805-1827
-1 AUTH Parish of Salins-les-Bains
+1 AUTH Paroisse de Salins-les-Bains
 1 DATA
 2 EVEN MARR
 3 DATE FROM 1805 TO 1827
 3 PLAC Salins-les-Bains, Franche-Comté, France
-2 AGNC Vicar of Salins-les-Bains
+2 AGNC Presbytère de Salins-les-Bains
 1 REPO @R12@
 2 CALN PR Salins-les-Bains No. 5
 3 MEDI book
 1 _UID AABA60DD455950F7A97D8B01A769F2629CF4
 0 @S129@ SOUR
 1 TITL Salins-les-Bains, registre paroissial, mariages 1828-1850
-1 AUTH Parish of Salins-les-Bains
+1 AUTH Paroisse de Salins-les-Bains
 1 DATA
 2 EVEN MARR
 3 DATE FROM 1828 TO 1850
 3 PLAC Salins-les-Bains, Franche-Comté, France
-2 AGNC Vicar of Salins-les-Bains
+2 AGNC Presbytère de Salins-les-Bains
 1 REPO @R12@
 2 CALN PR Salins-les-Bains No. 6
 3 MEDI book
 1 _UID AAF5B17692A85B9E843B9A78B57A46EE2D40
 0 @S130@ SOUR
 1 TITL Salins-les-Bains, registre paroissial, mariages 1851-1936
-1 AUTH Parish of Salins-les-Bains
+1 AUTH Paroisse de Salins-les-Bains
 1 DATA
 2 EVEN MARR
 3 DATE FROM 1851 TO 1936
 3 PLAC Salins-les-Bains, Franche-Comté, France
-2 AGNC Vicar of Salins-les-Bains
+2 AGNC Presbytère de Salins-les-Bains
 1 REPO @R12@
 2 CALN PR Salins-les-Bains No. 7
 3 MEDI book
 1 _UID 063A0265AC035CB687637646F6C3176240F2
 0 @S131@ SOUR
 1 TITL Salins-les-Bains, registre paroissial, sépultures 1805-1826
-1 AUTH Parish of Salins-les-Bains
+1 AUTH Paroisse de Salins-les-Bains
 1 DATA
 2 EVEN DEAT, BURI
 3 DATE FROM 1805 TO 1826
 3 PLAC Salins-les-Bains, Franche-Comté, France
-2 AGNC Vicar of Salins-les-Bains
+2 AGNC Presbytère de Salins-les-Bains
 1 REPO @R12@
 2 CALN PR Salins-les-Bains No. 8
 3 MEDI book
 1 _UID FC1A545BAFF65DF18C573B3FEB96CF5EC326
 0 @S132@ SOUR
 1 TITL Salins-les-Bains, registre paroissial, sépultures 1827-1851
-1 AUTH Parish of Salins-les-Bains
+1 AUTH Paroisse de Salins-les-Bains
 1 DATA
 2 EVEN DEAT, BURI
 3 DATE FROM 1827 TO 1851
 3 PLAC Salins-les-Bains, Franche-Comté, France
-2 AGNC Vicar of Salins-les-Bains
+2 AGNC Presbytère de Salins-les-Bains
 1 REPO @R12@
 2 CALN PR Salins-les-Bains No. 9
 3 MEDI book
 1 _UID F5A9905744EF54FFA3E8B2079790177401A3
 0 @S133@ SOUR
 1 TITL Salins-les-Bains, registre paroissial, sépultures 1852-1885
-1 AUTH Parish of Salins-les-Bains
+1 AUTH Paroisse de Salins-les-Bains
 1 DATA
 2 EVEN DEAT, BURI
 3 DATE FROM 1852 TO 1885
 3 PLAC Salins-les-Bains, Franche-Comté, France
-2 AGNC Vicar of Salins-les-Bains
+2 AGNC Presbytère de Salins-les-Bains
 1 REPO @R12@
 2 CALN PR Salins-les-Bains No. 10
 3 MEDI book
 1 _UID 803986F9BDBA5833918FE9F277CDBDD20895
 0 @S134@ SOUR
 1 TITL Montbéliard, registre paroissial luthérien, baptêmes 1808-1827
-1 AUTH Roman Catholic mission of Montbéliard
+1 AUTH Paroisse luthérienne de Montbéliard
 1 DATA
 2 EVEN BIRT, CHR
 3 DATE FROM 1808 TO 1827
@@ -24296,7 +24296,7 @@
 1 _UID DF6176B001D653188D680D33BCE49999AF4B
 0 @S135@ SOUR
 1 TITL Montbéliard, registre paroissial luthérien, baptêmes 1828-1853
-1 AUTH Roman Catholic mission of Montbéliard
+1 AUTH Paroisse luthérienne de Montbéliard
 1 DATA
 2 EVEN BIRT, CHR
 3 DATE FROM 1828 TO 1853
@@ -24308,7 +24308,7 @@
 1 _UID FDDB23FD8B415ACBB93C375AEDD1A4EFC034
 0 @S136@ SOUR
 1 TITL Montbéliard, registre paroissial luthérien, mariages 1833-1854
-1 AUTH Roman Catholic mission of Montbéliard
+1 AUTH Paroisse luthérienne de Montbéliard
 1 DATA
 2 EVEN MARR
 3 DATE FROM 1833 TO 1854
@@ -24320,7 +24320,7 @@
 1 _UID 70935137C2E25950B840DEF5594517FB53C7
 0 @S137@ SOUR
 1 TITL Montbéliard, registre paroissial luthérien, mariages 1855-1886
-1 AUTH Roman Catholic mission of Montbéliard
+1 AUTH Paroisse luthérienne de Montbéliard
 1 DATA
 2 EVEN MARR
 3 DATE FROM 1855 TO 1886
@@ -24332,7 +24332,7 @@
 1 _UID 578B49AD818C5F3A9C692690254AB099F10A
 0 @S138@ SOUR
 1 TITL Montbéliard, registre paroissial luthérien, sépultures 1836-1864
-1 AUTH Roman Catholic mission of Montbéliard
+1 AUTH Paroisse luthérienne de Montbéliard
 1 DATA
 2 EVEN DEAT, BURI
 3 DATE FROM 1836 TO 1864
@@ -24344,7 +24344,7 @@
 1 _UID FD522EAAE48A590CBE17694EDBA396019B57
 0 @S139@ SOUR
 1 TITL Montbéliard, registre paroissial luthérien, sépultures 1865-1900
-1 AUTH Roman Catholic mission of Montbéliard
+1 AUTH Paroisse luthérienne de Montbéliard
 1 DATA
 2 EVEN DEAT, BURI
 3 DATE FROM 1865 TO 1900
@@ -24357,7 +24357,7 @@
 0 @S140@ SOUR
 1 TITL Lons-le-Saunier, registre paroissial, mariages 1792-1811
 1 ABBR PR Lons Mar 1792-11
-1 AUTH Parish of Lons-le-Saunier
+1 AUTH Paroisse de Lons-le-Saunier
 1 DATA
 2 EVEN MARR
 3 DATE FROM 1792 TO 1811
@@ -24368,7 +24368,7 @@
 1 _UID 9DE3DC0F1F3850A59603592F7FE4695BFF4C
 0 @S141@ SOUR
 1 TITL Charolles, registre paroissial, baptêmes 1794-1820
-1 AUTH Parish of Charolles
+1 AUTH Paroisse de Charolles
 1 DATA
 2 EVEN BIRT, CHR
 3 DATE FROM 1794 TO 1820
@@ -24382,7 +24382,7 @@
 1 _UID 7D5DE8CF41D6580B90DD94A289ED1CD313AA
 0 @S142@ SOUR
 1 TITL Charolles, registre paroissial, baptêmes 1821-1842
-1 AUTH Parish of Charolles
+1 AUTH Paroisse de Charolles
 1 DATA
 2 EVEN BIRT, CHR
 3 DATE FROM 1821 TO 1842
@@ -24396,7 +24396,7 @@
 1 _UID 620849F945DE5A229BA5C08DDC44CD36FB5F
 0 @S143@ SOUR
 1 TITL Charolles, registre paroissial, baptêmes 1843-1883
-1 AUTH Parish of Charolles
+1 AUTH Paroisse de Charolles
 1 DATA
 2 EVEN BIRT, CHR
 3 DATE FROM 1843 TO 1883
@@ -24410,7 +24410,7 @@
 1 _UID 0DCAE70220165218BC7B95CDCD1F42E80F99
 0 @S144@ SOUR
 1 TITL Charolles, registre paroissial, mariages 1794-1825
-1 AUTH Parish of Charolles
+1 AUTH Paroisse de Charolles
 1 DATA
 2 EVEN MARR
 3 DATE FROM 1794 TO 1825
@@ -24424,7 +24424,7 @@
 1 _UID BDC467B87FB658CFB32B7B862C1B6A25B102
 0 @S145@ SOUR
 1 TITL Charolles, registre paroissial, mariages 1826-1846
-1 AUTH Parish of Charolles
+1 AUTH Paroisse de Charolles
 1 DATA
 2 EVEN MARR
 3 DATE FROM 1826 TO 1846
@@ -24438,7 +24438,7 @@
 1 _UID 6AC28A20AC075F65BD7865E6EDA3770FE370
 0 @S146@ SOUR
 1 TITL Charolles, registre paroissial, sépultures 1794-1821
-1 AUTH Parish of Charolles
+1 AUTH Paroisse de Charolles
 1 DATA
 2 EVEN DEAT, BURI
 3 DATE FROM 1794 TO 1821
@@ -24452,7 +24452,7 @@
 1 _UID BA43DE2DAD3C5753B96BD3AFA516A02CC84F
 0 @S147@ SOUR
 1 TITL Charolles, registre paroissial, sépultures 1822-1844
-1 AUTH Parish of Charolles
+1 AUTH Paroisse de Charolles
 1 DATA
 2 EVEN DEAT, BURI
 3 DATE FROM 1822 TO 1844
@@ -24466,7 +24466,7 @@
 1 _UID 18B597A187FE5244AB7DC8CA71DF100E4854
 0 @S148@ SOUR
 1 TITL Charolles, registre paroissial, sépultures 1845-1900
-1 AUTH Parish of Charolles
+1 AUTH Paroisse de Charolles
 1 DATA
 2 EVEN DEAT, BURI
 3 DATE FROM 1845 TO 1900
@@ -24480,7 +24480,7 @@
 1 _UID BBE5A493CC7E5AE7BA8EB3CEC88C3C813CCE
 0 @S149@ SOUR
 1 TITL Tournus, registre paroissial, baptêmes 1794-1820
-1 AUTH Parish of Tournus
+1 AUTH Paroisse de Tournus
 1 DATA
 2 EVEN BIRT, CHR
 3 DATE FROM 1794 TO 1820
@@ -24494,7 +24494,7 @@
 1 _UID 555F70252883563C8F3DA1B3D01D0817B201
 0 @S150@ SOUR
 1 TITL Tournus, registre paroissial, baptêmes 1821-1844
-1 AUTH Parish of Tournus
+1 AUTH Paroisse de Tournus
 1 DATA
 2 EVEN BIRT, CHR
 3 DATE FROM 1821 TO 1844
@@ -24508,7 +24508,7 @@
 1 _UID 7DFE34442D6D53D988CD7B79768895F1864D
 0 @S151@ SOUR
 1 TITL Tournus, registre paroissial, baptêmes 1845-1887
-1 AUTH Parish of Tournus
+1 AUTH Paroisse de Tournus
 1 DATA
 2 EVEN BIRT, CHR
 3 DATE FROM 1845 TO 1887
@@ -24522,7 +24522,7 @@
 1 _UID EBA931E6B10D5025BB94D28BC3C79611BB60
 0 @S152@ SOUR
 1 TITL Tournus, registre paroissial, mariages 1794-1823
-1 AUTH Parish of Tournus
+1 AUTH Paroisse de Tournus
 1 DATA
 2 EVEN MARR
 3 DATE FROM 1794 TO 1823
@@ -24536,7 +24536,7 @@
 1 _UID 2B84F1DCE3465564B123EA33AFB0B7D03544
 0 @S153@ SOUR
 1 TITL Tournus, registre paroissial, mariages 1824-1848
-1 AUTH Parish of Tournus
+1 AUTH Paroisse de Tournus
 1 DATA
 2 EVEN MARR
 3 DATE FROM 1824 TO 1848
@@ -24550,7 +24550,7 @@
 1 _UID 3CBA4339E74058489AF58500523B282D2FD8
 0 @S154@ SOUR
 1 TITL Tournus, registre paroissial, mariages 1849-1936
-1 AUTH Parish of Tournus
+1 AUTH Paroisse de Tournus
 1 DATA
 2 EVEN MARR
 3 DATE FROM 1849 TO 1936
@@ -24564,7 +24564,7 @@
 1 _UID E5FB32A4C43D52EA9DCBF5AEB04A799D0E18
 0 @S155@ SOUR
 1 TITL Tournus, registre paroissial, sépultures 1821-1840
-1 AUTH Parish of Tournus
+1 AUTH Paroisse de Tournus
 1 DATA
 2 EVEN DEAT, BURI
 3 DATE FROM 1821 TO 1840
@@ -24578,7 +24578,7 @@
 1 _UID 460E91D9C2745F35BA667C223617706F7264
 0 @S156@ SOUR
 1 TITL Tournus, registre paroissial, sépultures 1841-1881
-1 AUTH Parish of Tournus
+1 AUTH Paroisse de Tournus
 1 DATA
 2 EVEN DEAT, BURI
 3 DATE FROM 1841 TO 1881
@@ -24593,7 +24593,7 @@
 0 @S157@ SOUR
 1 TITL Mazille, registre paroissial, mariages 1793-1814
 1 ABBR PR Mazi Mar 1793-14
-1 AUTH Parish of Mazille
+1 AUTH Paroisse de Mazille
 1 DATA
 2 EVEN MARR
 3 DATE FROM 1793 TO 1814
@@ -24605,7 +24605,7 @@
 0 @S158@ SOUR
 1 TITL Massilly, registre paroissial, baptêmes 1807-1826
 1 ABBR PR Mass Bap 1807-26
-1 AUTH Parish of Massilly
+1 AUTH Paroisse de Massilly
 1 DATA
 2 EVEN BIRT, CHR
 3 DATE FROM 1807 TO 1826
@@ -24617,7 +24617,7 @@
 0 @S159@ SOUR
 1 TITL Massilly, registre paroissial, sépultures 1807-1834
 1 ABBR PR Mass Bur 1807-34
-1 AUTH Parish of Massilly
+1 AUTH Paroisse de Massilly
 1 DATA
 2 EVEN DEAT, BURI
 3 DATE FROM 1807 TO 1834
@@ -24629,7 +24629,7 @@
 0 @S160@ SOUR
 1 TITL Massilly, registre paroissial, sépultures 1835-1863
 1 ABBR PR Mass Bur 1835-63
-1 AUTH Parish of Massilly
+1 AUTH Paroisse de Massilly
 1 DATA
 2 EVEN DEAT, BURI
 3 DATE FROM 1835 TO 1863
@@ -24641,7 +24641,7 @@
 0 @S161@ SOUR
 1 TITL Massilly, registre paroissial, sépultures 1864-1899
 1 ABBR PR Mass Bur 1864-99
-1 AUTH Parish of Massilly
+1 AUTH Paroisse de Massilly
 1 DATA
 2 EVEN DEAT, BURI
 3 DATE FROM 1864 TO 1899
@@ -24652,7 +24652,7 @@
 1 _UID A90B4D8768A65FB3BFD7DA1160A41F9BE7D8
 0 @S162@ SOUR
 1 TITL Arbois, état civil, naissances 1917-
-1 AUTH Register Office Arbois
+1 AUTH Mairie d'Arbois
 1 DATA
 2 EVEN BIRT
 3 DATE FROM 1917
@@ -24662,7 +24662,7 @@
 1 _UID 8B90949A19F15FA6913BEC482B5EBBBB5729
 0 @S163@ SOUR
 1 TITL Bourbon-Lancy, état civil, naissances 1874-1916
-1 AUTH Register Office Bourbon-Lancy
+1 AUTH Mairie de Bourbon-Lancy
 1 DATA
 2 EVEN BIRT
 3 DATE FROM 1874 TO 1916
@@ -24672,7 +24672,7 @@
 1 _UID 176B34258D79594F86AE8952C3B0CF09E303
 0 @S164@ SOUR
 1 TITL Jalogny, état civil, naissances 1874-1916
-1 AUTH Register Office Jalogny
+1 AUTH Mairie de Jalogny
 1 DATA
 2 EVEN BIRT
 3 DATE FROM 1874 TO 1916
@@ -24682,7 +24682,7 @@
 1 _UID 0E5E0EE739535A0FBA7D6C69A9103B4AA08D
 0 @S165@ SOUR
 1 TITL Jalogny, état civil, naissances 1917-
-1 AUTH Register Office Jalogny
+1 AUTH Mairie de Jalogny
 1 DATA
 2 EVEN BIRT
 3 DATE FROM 1917
@@ -24692,7 +24692,7 @@
 1 _UID 6A5D3838C6BF50A6A51FEAE3601364415B1C
 0 @S166@ SOUR
 1 TITL Jalogny, état civil, mariages 1874-1946
-1 AUTH Register Office Jalogny
+1 AUTH Mairie de Jalogny
 1 DATA
 2 EVEN MARR
 3 DATE FROM 1874 TO 1946
@@ -24702,7 +24702,7 @@
 1 _UID 46A069B4FF8559368F29A0FC9B4B42D06291
 0 @S167@ SOUR
 1 TITL Lugny, état civil, naissances 1874-1916
-1 AUTH Register Office Lugny
+1 AUTH Mairie de Lugny
 1 DATA
 2 EVEN BIRT
 3 DATE FROM 1874 TO 1916
@@ -24712,7 +24712,7 @@
 1 _UID F34DAEA3C67157398BE2CCD7CE308C5648BF
 0 @S168@ SOUR
 1 TITL Lugny, état civil, naissances 1917-
-1 AUTH Register Office Lugny
+1 AUTH Mairie de Lugny
 1 DATA
 2 EVEN BIRT
 3 DATE FROM 1917
@@ -24722,7 +24722,7 @@
 1 _UID EF9BF6B83FCA5508A71D405F61B24CCD2D6A
 0 @S169@ SOUR
 1 TITL Lugny, état civil, mariages 1874-1946
-1 AUTH Register Office Lugny
+1 AUTH Mairie de Lugny
 1 DATA
 2 EVEN MARR
 3 DATE FROM 1874 TO 1946
@@ -24732,7 +24732,7 @@
 1 _UID 48177B39AC7E5B468D7A4C5537E319D38CAF
 0 @S170@ SOUR
 1 TITL Lugny, état civil, mariages 1947-
-1 AUTH Register Office Lugny
+1 AUTH Mairie de Lugny
 1 DATA
 2 EVEN MARR
 3 DATE FROM 1947
@@ -24742,7 +24742,7 @@
 1 _UID D8A90F60CD935F4DB2157A9D752F987A908C
 0 @S171@ SOUR
 1 TITL Dijon, état civil, mariages 1947-
-1 AUTH Register Office Dijon
+1 AUTH Mairie de Dijon
 1 DATA
 2 EVEN MARR
 3 DATE FROM 1947
@@ -24752,7 +24752,7 @@
 1 _UID 79973F7CBD975384BAAEABF4BA456E38A285
 0 @S172@ SOUR
 1 TITL Dijon, état civil, décès 1876-1996
-1 AUTH Register Office Dijon
+1 AUTH Mairie de Dijon
 1 DATA
 2 EVEN DEAT
 3 DATE FROM 1876 TO 1996
@@ -24762,7 +24762,7 @@
 1 _UID 87160947BBE05082AFC19B2C384467F36793
 0 @S173@ SOUR
 1 TITL Dijon, état civil, décès 1997-
-1 AUTH Register Office Dijon
+1 AUTH Mairie de Dijon
 1 DATA
 2 EVEN DEAT
 3 DATE FROM 1997
@@ -24772,7 +24772,7 @@
 1 _UID 94B59F8CA93D5C0DB9C3C2EF08BDBDB7291D
 0 @S174@ SOUR
 1 TITL Cluny, état civil, naissances 1874-1916
-1 AUTH Register Office Cluny
+1 AUTH Mairie de Cluny
 1 DATA
 2 EVEN BIRT
 3 DATE FROM 1874 TO 1916
@@ -24782,7 +24782,7 @@
 1 _UID 419758A87D245734B8133B48EC5001EF7E83
 0 @S175@ SOUR
 1 TITL Cluny, état civil, naissances 1917-
-1 AUTH Register Office Cluny
+1 AUTH Mairie de Cluny
 1 DATA
 2 EVEN BIRT
 3 DATE FROM 1917
@@ -24792,7 +24792,7 @@
 1 _UID 379EE4269E56542F8BFB431216D7AC18E28F
 0 @S176@ SOUR
 1 TITL Poligny, état civil, naissances 1917-
-1 AUTH Register Office Poligny
+1 AUTH Mairie de Poligny
 1 DATA
 2 EVEN BIRT
 3 DATE FROM 1917
@@ -24802,7 +24802,7 @@
 1 _UID BBFC84A7E8FF59FD9D9CED21BC21C83D48DA
 0 @S177@ SOUR
 1 TITL Paray-le-Monial, état civil, naissances 1917-
-1 AUTH Register Office Paray-le-Monial
+1 AUTH Mairie de Paray-le-Monial
 1 DATA
 2 EVEN BIRT
 3 DATE FROM 1917
@@ -24812,7 +24812,7 @@
 1 _UID 18316730F28E53E095AE8C7D7569628FAE86
 0 @S178@ SOUR
 1 TITL Lournand, état civil, naissances 1874-1916
-1 AUTH Register Office Lournand
+1 AUTH Mairie de Lournand
 1 DATA
 2 EVEN BIRT
 3 DATE FROM 1874 TO 1916
@@ -24822,7 +24822,7 @@
 1 _UID 9F23AED7E157572CAC398D22DA7EE0AB79DB
 0 @S179@ SOUR
 1 TITL Lournand, état civil, naissances 1917-
-1 AUTH Register Office Lournand
+1 AUTH Mairie de Lournand
 1 DATA
 2 EVEN BIRT
 3 DATE FROM 1917
@@ -24832,7 +24832,7 @@
 1 _UID B395F855F05F55DAA523881C4AC06B574B8B
 0 @S180@ SOUR
 1 TITL Lournand, état civil, mariages 1874-1946
-1 AUTH Register Office Lournand
+1 AUTH Mairie de Lournand
 1 DATA
 2 EVEN MARR
 3 DATE FROM 1874 TO 1946
@@ -24842,7 +24842,7 @@
 1 _UID 44559D577D77538C9D27CCFDCE736E993517
 0 @S181@ SOUR
 1 TITL Lournand, état civil, mariages 1947-
-1 AUTH Register Office Lournand
+1 AUTH Mairie de Lournand
 1 DATA
 2 EVEN MARR
 3 DATE FROM 1947
@@ -24852,7 +24852,7 @@
 1 _UID B4626A7A79ED585EADD45A3C2EE5C81C2424
 0 @S182@ SOUR
 1 TITL Lournand, état civil, décès 1997-
-1 AUTH Register Office Lournand
+1 AUTH Mairie de Lournand
 1 DATA
 2 EVEN DEAT
 3 DATE FROM 1997
@@ -24862,7 +24862,7 @@
 1 _UID 26129248711A5B32A2E3173904C46F306622
 0 @S183@ SOUR
 1 TITL Paris, état civil, mariages 1947-
-1 AUTH Register Office Paris
+1 AUTH Mairie de Paris
 1 DATA
 2 EVEN MARR
 3 DATE FROM 1947
@@ -24872,7 +24872,7 @@
 1 _UID 21BBEBB850E55247A403EBD4BB9F64C435B1
 0 @S184@ SOUR
 1 TITL Paris, état civil, décès 1866-1996
-1 AUTH Register Office Paris
+1 AUTH Mairie de Paris
 1 DATA
 2 EVEN DEAT
 3 DATE FROM 1866 TO 1996
@@ -24882,7 +24882,7 @@
 1 _UID 386993C900595187A508D95736A075BE142B
 0 @S185@ SOUR
 1 TITL Paris, état civil, décès 1997-
-1 AUTH Register Office Paris
+1 AUTH Mairie de Paris
 1 DATA
 2 EVEN DEAT
 3 DATE FROM 1997
@@ -24892,7 +24892,7 @@
 1 _UID C0E0B2F4D18D59839F747E4AFDED7F490DBC
 0 @S186@ SOUR
 1 TITL Lyon, état civil, mariages 1947-
-1 AUTH Register Office Lyon
+1 AUTH Mairie de Lyon
 1 DATA
 2 EVEN MARR
 3 DATE FROM 1947
@@ -24902,7 +24902,7 @@
 1 _UID 09909E0FE860596AA1BF8C9CE61D114A378B
 0 @S187@ SOUR
 1 TITL Lyon, état civil, décès 1874-1996
-1 AUTH Register Office Lyon
+1 AUTH Mairie de Lyon
 1 DATA
 2 EVEN DEAT
 3 DATE FROM 1874 TO 1996
@@ -24912,7 +24912,7 @@
 1 _UID 3B9D722BBA51515884CC9021993BB09A488B
 0 @S188@ SOUR
 1 TITL Lyon, état civil, décès 1997-
-1 AUTH Register Office Lyon
+1 AUTH Mairie de Lyon
 1 DATA
 2 EVEN DEAT
 3 DATE FROM 1997
@@ -24922,7 +24922,7 @@
 1 _UID B610D1276DBF5BC6B97384936CD73037F83E
 0 @S189@ SOUR
 1 TITL Cormatin, état civil, naissances 1874-1916
-1 AUTH Register Office Cormatin
+1 AUTH Mairie de Cormatin
 1 DATA
 2 EVEN BIRT
 3 DATE FROM 1874 TO 1916
@@ -24932,7 +24932,7 @@
 1 _UID 9F38DAD715AC5E5AADC4DECFBC84978E8480
 0 @S190@ SOUR
 1 TITL Cormatin, état civil, naissances 1917-
-1 AUTH Register Office Cormatin
+1 AUTH Mairie de Cormatin
 1 DATA
 2 EVEN BIRT
 3 DATE FROM 1917
@@ -24942,7 +24942,7 @@
 1 _UID 708DA4055C2E5B72973A5AA9A09B3C337B09
 0 @S191@ SOUR
 1 TITL Cormatin, état civil, mariages 1874-1946
-1 AUTH Register Office Cormatin
+1 AUTH Mairie de Cormatin
 1 DATA
 2 EVEN MARR
 3 DATE FROM 1874 TO 1946
@@ -24952,7 +24952,7 @@
 1 _UID 41064F3831A252598129D0218230008B24FA
 0 @S192@ SOUR
 1 TITL Salins-les-Bains, état civil, naissances 1874-1916
-1 AUTH Register Office Salins-les-Bains
+1 AUTH Mairie de Salins-les-Bains
 1 DATA
 2 EVEN BIRT
 3 DATE FROM 1874 TO 1916
@@ -24962,7 +24962,7 @@
 1 _UID E27C3C16F44F5175B499ECB6C3CB9C2F019F
 0 @S193@ SOUR
 1 TITL Salins-les-Bains, état civil, naissances 1917-
-1 AUTH Register Office Salins-les-Bains
+1 AUTH Mairie de Salins-les-Bains
 1 DATA
 2 EVEN BIRT
 3 DATE FROM 1917
@@ -24972,7 +24972,7 @@
 1 _UID F9C003A248E05B7BBE391600A50803415A0B
 0 @S194@ SOUR
 1 TITL Salins-les-Bains, état civil, mariages 1874-1946
-1 AUTH Register Office Salins-les-Bains
+1 AUTH Mairie de Salins-les-Bains
 1 DATA
 2 EVEN MARR
 3 DATE FROM 1874 TO 1946
@@ -24982,7 +24982,7 @@
 1 _UID 4A84C8FBA686555DBFAF3EF50ED415858C8D
 0 @S195@ SOUR
 1 TITL Salins-les-Bains, état civil, mariages 1947-
-1 AUTH Register Office Salins-les-Bains
+1 AUTH Mairie de Salins-les-Bains
 1 DATA
 2 EVEN MARR
 3 DATE FROM 1947
@@ -24992,7 +24992,7 @@
 1 _UID 953041D107155289BCDF2C9982C1315BFD91
 0 @S196@ SOUR
 1 TITL Salins-les-Bains, état civil, décès 1997-
-1 AUTH Register Office Salins-les-Bains
+1 AUTH Mairie de Salins-les-Bains
 1 DATA
 2 EVEN DEAT
 3 DATE FROM 1997
@@ -25002,7 +25002,7 @@
 1 _UID BCB3E35C00DB5095B80999D9C28B843DAFD9
 0 @S197@ SOUR
 1 TITL Tournus, état civil, naissances 1874-1916
-1 AUTH Register Office Tournus
+1 AUTH Mairie de Tournus
 1 DATA
 2 EVEN BIRT
 3 DATE FROM 1874 TO 1916
@@ -25012,7 +25012,7 @@
 1 _UID F611D64F6C5852F3941CD86A513AFF4AFB6D
 0 @S198@ SOUR
 1 TITL Tournus, état civil, naissances 1917-
-1 AUTH Register Office Tournus
+1 AUTH Mairie de Tournus
 1 DATA
 2 EVEN BIRT
 3 DATE FROM 1917
@@ -25022,7 +25022,7 @@
 1 _UID 0BBB35223A5956EFADA355FF6E670F17948B
 0 @S199@ SOUR
 1 TITL Tournus, état civil, mariages 1874-1946
-1 AUTH Register Office Tournus
+1 AUTH Mairie de Tournus
 1 DATA
 2 EVEN MARR
 3 DATE FROM 1874 TO 1946
@@ -25032,7 +25032,7 @@
 1 _UID 96F8FE1E8E0D50A29D88A32ABAA74CA076B4
 0 @S200@ SOUR
 1 TITL Tournus, état civil, mariages 1947-
-1 AUTH Register Office Tournus
+1 AUTH Mairie de Tournus
 1 DATA
 2 EVEN MARR
 3 DATE FROM 1947
@@ -25042,7 +25042,7 @@
 1 _UID 41BCC2469A745C2D8214DD85C98A681665AA
 0 @S201@ SOUR
 1 TITL Tournus, état civil, décès 1997-
-1 AUTH Register Office Tournus
+1 AUTH Mairie de Tournus
 1 DATA
 2 EVEN DEAT
 3 DATE FROM 1997
@@ -25052,7 +25052,7 @@
 1 _UID 752C65BDA88153A8BFE74BAAC7E3006B9721
 0 @S202@ SOUR
 1 TITL Mazille, état civil, naissances 1917-
-1 AUTH Register Office Mazille
+1 AUTH Mairie de Mazille
 1 DATA
 2 EVEN BIRT
 3 DATE FROM 1917
@@ -25071,7 +25071,7 @@
 1 _UID 32A8C75210B5556E8C05D604F2141CA0A832
 0 @S204@ SOUR
 1 TITL Lournand, registre paroissial, confirmations 1830-1900
-1 AUTH Parish of Lournand
+1 AUTH Paroisse de Lournand
 1 REPO @R10@
 2 CALN PR Lournand No. 11
 3 MEDI book
@@ -25085,7 +25085,7 @@
 1 NOTE Privately owned by Didier Morel; may be consulted on request.
 1 _UID 3DEE7CD983DC5AC2A06FA02B0591A74E6080
 0 @R2@ REPO
-1 NAME County Record Office, Salins-les-Bains
+1 NAME Archives diocésaines, Salins-les-Bains
 1 ADDR 8 Church Street
 2 CONT Salins-les-Bains SY1
 2 ADR1 8 Church Street
@@ -25094,7 +25094,7 @@
 2 CTRY England
 1 _UID DE8248BCC2925F6D9B769EE541E85AB8534A
 0 @R3@ REPO
-1 NAME County Record Office, Tournus
+1 NAME Archives diocésaines, Tournus
 1 ADDR 6 Church Street
 2 CONT Tournus HR6
 2 ADR1 6 Church Street
@@ -25104,12 +25104,12 @@
 2 _NAME County Record Office, reading room
 1 _UID 4C4D5C9A0A505A45B6BAF7AB6E08134B6E1E
 0 @R4@ REPO
-1 NAME ParishRegistersOnline (invented online archive)
+1 NAME RegistresEnLigne (archives en ligne fictives)
 1 WWW https://parishregistersonline.example.org
 1 NOTE Digital images of the parish registers of the deanery of Tournus; access with a user account.
 1 _UID 8179B0813F885010BA8BC58DA82E75B6EA96
 0 @R5@ REPO
-1 NAME County Record Office, Cluny
+1 NAME Archives diocésaines, Cluny
 1 ADDR 4 Church Walk
 2 CONT Cluny SY8
 2 ADR1 4 Church Walk
@@ -25121,13 +25121,13 @@
 1 WWW https://recordoffice.ludlow.example.org
 1 _UID 603385F5337B5B709E62161D3FE0A725A4A1
 0 @R6@ REPO
-1 NAME Salornay-sur-Guye parish archive
+1 NAME Archives paroissiales de Salornay-sur-Guye
 1 _UID 22D3438E876C589CA1670E183DE451ADFAD5
 0 @R7@ REPO
-1 NAME Cluny parish archive
+1 NAME Archives paroissiales de Cluny
 1 _UID C6D90153FFDC56B988ED667A58577906607F
 0 @R8@ REPO
-1 NAME Montbéliard Diocesan Archive (invented)
+1 NAME Archives luthériennes de Montbéliard (fictives)
 1 ADDR 12 Winckley Square
 2 CONT Montbéliard PR1
 2 ADR1 12 Winckley Square
@@ -25138,26 +25138,26 @@
 1 WWW https://preston-diocesan-archive.example.org
 1 _UID E5472B4242015AC8B67F9DD8155B1DEC2176
 0 @R9@ REPO
-1 NAME Paray-le-Monial parish archive
+1 NAME Archives paroissiales de Paray-le-Monial
 1 _UID 6A628D9165F058949372FE593C3DD3A5787A
 0 @R10@ REPO
-1 NAME Lournand parish archive
+1 NAME Archives paroissiales de Lournand
 1 NOTE The parish archive is open by appointment only; volumes 1–3 were restored in 1962.
 1 _UID 8BCA64A61D03579E8E5EE190F96E0598D5C5
 0 @R11@ REPO
-1 NAME Lyon parish archive
+1 NAME Archives paroissiales de Lyon
 1 _UID 0A7A6EC314615CC9A0BAF33C92FB51D68C1A
 0 @R12@ REPO
-1 NAME Salins-les-Bains parish archive
+1 NAME Archives paroissiales de Salins-les-Bains
 1 _UID C4B10071D6F75CFBA837F6A998F17EAB3A18
 0 @R13@ REPO
-1 NAME Tournus parish archive
+1 NAME Archives paroissiales de Tournus
 1 _UID 125C8469580D5E1DAA2161AAD4BAAB79C38D
 0 @R14@ REPO
-1 NAME Register Office Arbois
+1 NAME Mairie d'Arbois
 1 _UID 5B0DD941776456328E8325DCA118CEA523D8
 0 @R15@ REPO
-1 NAME Salins-les-Bains District Record Office
+1 NAME Archives départementales, Salins-les-Bains
 1 ADDR Shire Hall
 2 CONT Salins-les-Bains SY1
 2 ADR1 Shire Hall
@@ -25166,7 +25166,7 @@
 2 CTRY England
 1 _UID 55C3AAB658D65F2FBD0F663DAF07F2A2ED33
 0 @R16@ REPO
-1 NAME Tournus District Record Office
+1 NAME Archives départementales, Tournus
 1 ADDR Shire Hall
 2 CONT Tournus HR6
 2 ADR1 Shire Hall
@@ -25175,7 +25175,7 @@
 2 CTRY England
 1 _UID 67FBE122546C54B5BD7C1B11B1D0EAD3D184
 0 @R17@ REPO
-1 NAME Cluny District Record Office
+1 NAME Archives départementales, Cluny
 1 ADDR Shire Hall
 2 CONT Cluny SY8
 2 ADR1 Shire Hall
@@ -25184,16 +25184,16 @@
 2 CTRY England
 1 _UID 0669CEBE7BF75D3B8FCC0544A490CE25D006
 0 @R18@ REPO
-1 NAME Register Office Jalogny
+1 NAME Mairie de Jalogny
 1 _UID 8295B3E720175EB498B03AB51322403CE2C0
 0 @R19@ REPO
-1 NAME Register Office Lugny
+1 NAME Mairie de Lugny
 1 _UID 7F0D67CC08375D0D94E0591D33E74CB46CB9
 0 @R20@ REPO
-1 NAME Register Office Dijon
+1 NAME Mairie de Dijon
 1 _UID EFA7AE87A7675E368363229ED6C9D7FE87F9
 0 @R21@ REPO
-1 NAME Dijon Town Archive
+1 NAME Archives municipales de Dijon
 1 ADDR 1 Market Square
 2 CONT Dijon WV1
 2 ADR1 1 Market Square
@@ -25202,7 +25202,7 @@
 2 CTRY England
 1 _UID F6F746A4BC705D6EA42B7EAB8F2D91647702
 0 @R22@ REPO
-1 NAME Cluny Town Archive
+1 NAME Archives municipales de Cluny
 1 ADDR 7 Broad Street
 2 CONT Cluny SY8
 2 ADR1 7 Broad Street
@@ -25214,13 +25214,13 @@
 1 WWW https://archive.ludlow-town.example.org
 1 _UID AF3B1ED9102B5CDF908EC86824D6077A20CA
 0 @R23@ REPO
-1 NAME Register Office Cluny
+1 NAME Mairie de Cluny
 1 _UID 6028D8CA8C28596584BF157F1700D353B060
 0 @R24@ REPO
-1 NAME Register Office Poligny
+1 NAME Mairie de Poligny
 1 _UID 7BF715F625C15D05A5D00DCC56FEC05F86F6
 0 @R25@ REPO
-1 NAME Montbéliard District Record Office
+1 NAME Archives départementales, Montbéliard
 1 ADDR Shire Hall
 2 CONT Montbéliard PR1
 2 ADR1 Shire Hall
@@ -25229,16 +25229,16 @@
 2 CTRY England
 1 _UID 111B361B46895E7DA49B25D85C3DD4926208
 0 @R26@ REPO
-1 NAME Register Office Paray-le-Monial
+1 NAME Mairie de Paray-le-Monial
 1 _UID 961D8D776098522480F6C62593DA5174B85B
 0 @R27@ REPO
-1 NAME Register Office Lournand
+1 NAME Mairie de Lournand
 1 _UID 529B7E99D7E35B7EBF6155F7D3CD9AAEEBB4
 0 @R28@ REPO
-1 NAME Register Office Paris
+1 NAME Mairie de Paris
 1 _UID EEA81C3DE0825369886FAB28046758DD7743
 0 @R29@ REPO
-1 NAME Paris Civil Registration Archive (invented)
+1 NAME Archives de l'état civil de Paris (fictives)
 1 ADDR 1 Castle Street
 2 CONT Paris M2
 2 ADR1 1 Castle Street
@@ -25247,13 +25247,13 @@
 2 CTRY England
 1 _UID 40861FA682C45F94AC654A4E944E0BAF09CC
 0 @R30@ REPO
-1 NAME Register Office Autun
+1 NAME Mairie d'Autun
 1 _UID 1F2D8F8876DB5ADAB844F1F3BB38DE32CBEF
 0 @R31@ REPO
-1 NAME Register Office Lyon
+1 NAME Mairie de Lyon
 1 _UID ECAEA884FE9B54BA8F6F43716CC181C7943D
 0 @R32@ REPO
-1 NAME Lyon Town Archive
+1 NAME Archives municipales de Lyon
 1 ADDR 1 Market Square
 2 CONT Lyon B1
 2 ADR1 1 Market Square
@@ -25262,10 +25262,10 @@
 2 CTRY England
 1 _UID 0333DD186546547EA5A8A6646FEA771DEC0C
 0 @R33@ REPO
-1 NAME Register Office Cormatin
+1 NAME Mairie de Cormatin
 1 _UID 7AED036A8C405EEA907DD6E0CE327E6B94C9
 0 @R34@ REPO
-1 NAME Salins-les-Bains Town Archive
+1 NAME Archives municipales de Salins-les-Bains
 1 ADDR 1 Market Square
 2 CONT Salins-les-Bains SY1
 2 ADR1 1 Market Square
@@ -25274,10 +25274,10 @@
 2 CTRY England
 1 _UID F57D764FC7595B10B1CA796AEB932C28F23A
 0 @R35@ REPO
-1 NAME Register Office Salins-les-Bains
+1 NAME Mairie de Salins-les-Bains
 1 _UID B6A5676D0A1055488D96A45FAB9EC24B62C2
 0 @R36@ REPO
-1 NAME Montbéliard Town Archive
+1 NAME Archives municipales de Montbéliard
 1 ADDR 1 Market Square
 2 CONT Montbéliard PR1
 2 ADR1 1 Market Square
@@ -25286,7 +25286,7 @@
 2 CTRY England
 1 _UID 465518EECC205A668B3E2FD23E3561E0CB42
 0 @R37@ REPO
-1 NAME Tournus Town Archive
+1 NAME Archives municipales de Tournus
 1 ADDR 1 Market Square
 2 CONT Tournus HR6
 2 ADR1 1 Market Square
@@ -25295,13 +25295,13 @@
 2 CTRY England
 1 _UID 3ED3614840845207828E0C7EC289429C9AC5
 0 @R38@ REPO
-1 NAME Register Office Tournus
+1 NAME Mairie de Tournus
 1 _UID 814567524DB25218978F59D80468174C0EE6
 0 @R39@ REPO
-1 NAME Register Office Mazille
+1 NAME Mairie de Mazille
 1 _UID B1542F6211255089A033E536BAD1DF302DF6
 0 @R40@ REPO
-1 NAME Lournand Local History Society, archive
+1 NAME Société d'histoire locale de Lournand, archives
 1 NOTE Collection of farm chronicles; not yet evaluated (test case "repository without source").
 1 _UID 2D8C6305146F56F1B44BC3F767DB5E125646
 0 @M1@ OBJE
@@ -26161,7 +26161,7 @@
 2 CTRY USA
 1 _UID 28453FD7A35A5C64B811A5EBB3EF42FF7C4E
 0 @R902@ REPO
-1 NAME Milwaukee County court records (invented)
+1 NAME Archives judiciaires du comté de Milwaukee (fictives)
 1 ADDR Milwaukee
 2 CITY Milwaukee
 2 CTRY USA

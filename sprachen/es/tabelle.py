@@ -180,7 +180,7 @@ EHEFRAU_DES = "esposa de {name}, {beruf}"
 BILDTITEL = "{name}, retrato"
 
 FEST = {
-    "Militär": "Militar", "(Pate)": "(padrino)", "(Patin)": "(madrina)",
+    "Militärdienst": "Servicio militar", "Militär": "Militar", "(Pate)": "(padrino)", "(Patin)": "(madrina)",
 }
 # Ereignisse, deren englischer Text nicht zu Spanien passt
 # Quellentitel: Pfarrbücher (libros sacramentales) und Registro Civil (seit 1871)
@@ -189,6 +189,19 @@ STANDESAMT = "Registro Civil de {ort}, {art} {zeit}"
 BUCHART = {"Taufen": "bautismos", "Trauungen": "matrimonios", "Begräbnisse": "defunciones", "Mischbuch": "libro mixto",
            "Konfirmationen": "confirmaciones", "Geburten": "nacimientos", "Heiraten": "matrimonios", "Tode": "defunciones"}
 KONFESSION = {"ev.": "", "kath.": ""}
+
+# Stufe 3: Autoren und Archive (Quellenliste im Film 2)
+STELLEN = {
+    "Ev.-luth. Kirchengemeinde {ort}": "Parroquia de {ort}",
+    "Kath. Pfarrgemeinde {ort}": "Parroquia de {ort}",
+    "Ev.-luth. Pfarramt {ort}": "Despacho parroquial de {ort}",
+    "Standesamt {ort}": "Registro Civil de {ort}",
+    "Kirchenbuchamt {ort}": "Archivo Diocesano, {ort}",
+    "Kreisarchiv {ort}": "Archivo Comarcal de {ort}",
+    "Pfarrarchiv {ort}": "Archivo parroquial de {ort}",
+    "Stadtarchiv {ort}": "Archivo Municipal de {ort}",
+}
+ZUSATZ_TEXTE = {"Milwaukee County court records (invented)": "Archivo judicial del condado de Milwaukee (inventado)"}
 
 TEXTE = {
     "Kriegsdienst im Infanterie-Regiment 77": "Servicio militar en Melilla",
@@ -249,4 +262,9 @@ TEXTE = {
     'Urkundensammlung Familie Falkenrath': 'Documentos de la familia {f:Falkenrath}',
     'verschiedene Standesämter und Pfarrämter': 'Varios registros civiles y parroquias',
     'Stammbuch mit Eintragungen von Heirat, Geburten der Kinder und kirchlicher Trauung.': 'Libro de familia con el matrimonio y los nacimientos de los hijos.',
+    # Stufe 3: Archive
+    'Diözesanarchiv Paderborn (erfunden)': 'Archivo Diocesano de {o:Paderborn} (inventado)',
+    'Personenstandsarchiv Hamburg (erfunden)': 'Archivo del Registro Civil de {o:Hamburg} (inventado)',
+    'KirchenbuchDigital (erfundenes Online-Archiv)': 'LibrosParroquialesEnLinea (archivo en línea inventado)',
+    'Heimatverein Eschede, Archiv': 'Asociación de historia local de {o:Eschede}, archivo',
 }

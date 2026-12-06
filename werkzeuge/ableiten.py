@@ -229,11 +229,19 @@ def signatur(text):
 STELLEN = [(re.compile('^' + re.escape(de).replace(r'\{ort\}', '(.+)') + '$'), en) for de, en in T.STELLEN.items()]
 
 
+def elision(text):
+    """Französisch: de Arbois -> d'Arbois, de Le Havre -> du Havre (nur wenn die Tabelle ELISION = True setzt)."""
+    if not getattr(T, 'ELISION', False):
+        return text
+    text = re.sub(r"\b([Dd]e) Le ", lambda m: m.group(1)[0] + 'u ', text)
+    return re.sub(r"\b([Dd])e (?=[AEIOUYÉÈÊÎaeiouyéèêî]|Hé)", r"\1'", text)
+
+
 def stelle(text):
     for muster, en in STELLEN:
         m = muster.match(text)
         if m and m.group(1) in ORT_KURZ:
-            return en.format(ort=ort_kurz(m.group(1)))
+            return elision(en.format(ort=ort_kurz(m.group(1))))
     return freitext(text)
 
 
@@ -464,6 +472,13 @@ if os.path.exists(zusatz_pfad):
     def amerika(text):
         return text.replace('PLAC Milwaukee, Wisconsin, USA', 'PLAC ' + milwaukee[0]) if milwaukee else text
     neue = ged.parse(amerika(Z.DATENSAETZE)).children
+
+    def zusatz_texte(node):        # ZUSATZ_TEXTE: erfundene Bezeichnungen in den Zusätzen übersetzen
+        node.value = getattr(T, 'ZUSATZ_TEXTE', {}).get(node.value, node.value)
+        for c in node.children:
+            zusatz_texte(c)
+    for r in neue:
+        zusatz_texte(r)
     for r in neue:
         if r.xref.strip('@') in saetze:
             sys.exit(f'Zusatz: {r.xref} gibt es schon')

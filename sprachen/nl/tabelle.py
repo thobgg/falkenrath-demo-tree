@@ -196,6 +196,19 @@ BUCHART = {"Taufen": "dopen", "Trauungen": "trouwen", "Begräbnisse": "begraven"
            "Konfirmationen": "lidmaten", "Geburten": "geboorten", "Heiraten": "huwelijken", "Tode": "overlijden"}
 KONFESSION = {"ev.": "", "kath.": "RK "}
 
+# Stufe 3: Autoren und Archive (Quellenliste im Film 2)
+STELLEN = {
+    "Ev.-luth. Kirchengemeinde {ort}": "Hervormde gemeente {ort}",
+    "Kath. Pfarrgemeinde {ort}": "RK parochie {ort}",
+    "Ev.-luth. Pfarramt {ort}": "Pastorie {ort}",
+    "Standesamt {ort}": "Burgerlijke stand {ort}",
+    "Kirchenbuchamt {ort}": "Kerkelijk bureau {ort}",
+    "Kreisarchiv {ort}": "Streekarchief {ort}",
+    "Pfarrarchiv {ort}": "Kerkarchief {ort}",
+    "Stadtarchiv {ort}": "Stadsarchief {ort}",
+}
+ZUSATZ_TEXTE = {"Milwaukee County court records (invented)": "Gerechtelijk archief Milwaukee County (verzonnen)"}
+
 TEXTE = {
     "Kriegsdienst im Infanterie-Regiment 77": "Dienstplicht tijdens de mobilisatie",
     "Reserve-Infanterie-Regiment 78": "Dienstplicht tijdens de mobilisatie",
@@ -255,4 +268,9 @@ TEXTE = {
     'Urkundensammlung Familie Falkenrath': 'Akten van de familie {f:Falkenrath}',
     'verschiedene Standesämter und Pfarrämter': 'Diverse burgerlijke standen en parochies',
     'Stammbuch mit Eintragungen von Heirat, Geburten der Kinder und kirchlicher Trauung.': 'Trouwboekje met het huwelijk en de geboorten van de kinderen.',
+    # Stufe 3: Archive
+    'Diözesanarchiv Paderborn (erfunden)': 'Bisschoppelijk archief {o:Paderborn} (verzonnen)',
+    'Personenstandsarchiv Hamburg (erfunden)': 'Archief burgerlijke stand {o:Hamburg} (verzonnen)',
+    'KirchenbuchDigital (erfundenes Online-Archiv)': 'KerkboekenOnline (verzonnen online archief)',
+    'Heimatverein Eschede, Archiv': 'Historische vereniging {o:Eschede}, archief',
 }

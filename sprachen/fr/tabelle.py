@@ -192,6 +192,20 @@ BUCHART = {"Taufen": "baptêmes", "Trauungen": "mariages", "Begräbnisse": "sép
            "Konfirmationen": "confirmations", "Geburten": "naissances", "Heiraten": "mariages", "Tode": "décès"}
 KONFESSION = {"ev.": "", "kath.": " luthérien"}
 
+# Stufe 3: Autoren und Archive (Quellenliste im Film 2); "de" vor Vokal wird zu "d'" (ELISION)
+ELISION = True
+STELLEN = {
+    "Ev.-luth. Kirchengemeinde {ort}": "Paroisse de {ort}",
+    "Kath. Pfarrgemeinde {ort}": "Paroisse luthérienne de {ort}",
+    "Ev.-luth. Pfarramt {ort}": "Presbytère de {ort}",
+    "Standesamt {ort}": "Mairie de {ort}",
+    "Kirchenbuchamt {ort}": "Archives diocésaines, {ort}",
+    "Kreisarchiv {ort}": "Archives départementales, {ort}",
+    "Pfarrarchiv {ort}": "Archives paroissiales de {ort}",
+    "Stadtarchiv {ort}": "Archives municipales de {ort}",
+}
+ZUSATZ_TEXTE = {"Milwaukee County court records (invented)": "Archives judiciaires du comté de Milwaukee (fictives)"}
+
 TEXTE = {
     "Kriegsdienst im Infanterie-Regiment 77": "Service dans l'infanterie",
     "Reserve-Infanterie-Regiment 78": "Régiment d'infanterie de réserve",
@@ -251,4 +265,9 @@ TEXTE = {
     'Urkundensammlung Familie Falkenrath': 'Documents de la famille {f:Falkenrath}',
     'verschiedene Standesämter und Pfarrämter': "Divers bureaux d'état civil et paroisses",
     'Stammbuch mit Eintragungen von Heirat, Geburten der Kinder und kirchlicher Trauung.': 'Livret de famille avec le mariage et les naissances des enfants.',
+    # Stufe 3: Archive
+    'Diözesanarchiv Paderborn (erfunden)': 'Archives luthériennes de {o:Paderborn} (fictives)',
+    'Personenstandsarchiv Hamburg (erfunden)': "Archives de l'état civil de {o:Hamburg} (fictives)",
+    'KirchenbuchDigital (erfundenes Online-Archiv)': 'RegistresEnLigne (archives en ligne fictives)',
+    'Heimatverein Eschede, Archiv': "Société d'histoire locale de {o:Eschede}, archives",
 }
