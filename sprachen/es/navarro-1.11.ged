@@ -43,12 +43,12 @@
 4 LONG W3.7035
 2 _ASSO @I10@
 3 RELA godparent
-3 NOTE Father's sister
+3 NOTE Hermana del padre
 2 _GODP Martín Hornero, ingeniero de caminos, Madrid
 2 SOUR @S203@
 3 PAGE Baptism certificate of Jonás Navarro, 1985
 3 QUAY 3
-1 EDUC University of Madrid, MEng 2010
+1 EDUC Universidad Politécnica de Madrid, ingeniero de caminos 2010
 2 PLAC Madrid, Comunidad de Madrid, España
 3 MAP
 4 LATI N40.4168
@@ -530,7 +530,7 @@
 3 MAP
 4 LATI N41.0680
 4 LONG W2.6406
-1 NOTE Remained unmarried and lived in the parental home by the Severn to the end.
+1 NOTE Permaneció soltero y vivió hasta el final en la casa paterna junto al Tajo.
 1 FAMC @F7@
 1 _UID 9768816091A25951BAAAEAF94876F7F7B0C1
 0 @I86@ INDI
@@ -629,7 +629,7 @@
 3 MAP
 4 LATI N39.8559
 4 LONG W4.0243
-1 RESI Workshop and dwelling house in Corve Street
+1 RESI Taller y vivienda junto a la catedral
 2 DATE FROM 1956 TO 2003
 2 PLAC Toledo, Castilla-La Mancha, España
 3 MAP
@@ -646,8 +646,8 @@
 2 SOUR @S203@
 3 PAGE Death certificate of Guillermo Navarro, 2003
 3 QUAY 3
-1 NOTE Took over his father's carpenter's workshop in 1956.
-2 CONT The family says he made every drawer in the house himself.
+1 NOTE En 1956 se hizo cargo de la carpintería de su padre.
+2 CONT En la familia cuentan que hizo él mismo cada cajón de la casa.
 1 FAMC @F8@
 1 FAMS @F5@
 1 FAMS @F6@
@@ -714,7 +714,7 @@
 3 MAP
 4 LATI N39.8559
 4 LONG W4.0243
-1 NOTE Died a few hours after the birth of her son David.
+1 NOTE Murió pocas horas después del nacimiento de su hijo David.
 1 FAMS @F5@
 1 _UID 13CF0D4B11285F78B929A307B7A01AD920ED
 0 @I18@ INDI
@@ -908,7 +908,7 @@
 3 MAP
 4 LATI N41.0680
 4 LONG W2.6406
-1 NOTE Carried on the Crespo bakery under his own name after the death of his father-in-law.
+1 NOTE Tras la muerte de su suegro siguió con la panadería Crespo con su propio nombre.
 1 FAMS @F34@
 1 _UID 0A293DB9B92D54DCA268B0567D2A6062B8AB
 0 @I73@ INDI
@@ -1147,7 +1147,7 @@
 3 RELA godparent
 2 _ASSO @I65@
 3 RELA godparent
-3 NOTE Godfather in absence (living in Milwaukee since 1888); represented at the baptism.
+3 NOTE Padrino ausente (vive en Milwaukee desde 1888); representado en el bautismo.
 3 SOUR @S81@
 4 PAGE Baptism 1897/77
 4 QUAY 3
@@ -1282,7 +1282,7 @@
 4 LATI N39.8559
 4 LONG W4.0243
 2 CAUS accidente
-1 NOTE Killed in action in Sicily. The marriage remained childless.
+1 NOTE Murió en un accidente en Toledo. El matrimonio no tuvo hijos.
 1 FAMS @F9@
 1 _UID B843AB8917415DB8B038EC59935D50ADB6B2
 0 @I25@ INDI
@@ -1331,8 +1331,8 @@
 2 SOUR @S912@
 3 PAGE Death certificate no. 3958 (2008)
 3 QUAY 3
-1 NOTE Emigrated to America in 1952 and first stayed with Vicente Navarro, his father's cousin,
-2 CONT whose family had lived in Milwaukee since 1888.
+1 NOTE Emigró a América en 1952 y se alojó primero en casa de Vicente Navarro, primo de su padre,
+2 CONT cuya familia vivía en Milwaukee desde 1888.
 1 FAMC @F8@
 1 FAMS @F10@
 1 _UID 3E24285985E35492B8B63C42015FD7267A79
@@ -1646,7 +1646,7 @@
 3 MAP
 4 LATI N41.0680
 4 LONG W2.6406
-1 NOTE Killed in an accident in the last weeks of the war.
+1 NOTE Murió en un accidente en abril de 1945.
 1 FAMC @F13@
 1 _UID 2946397B790A5C0BAEA64B56D934C89970AF
 0 @I35@ INDI
@@ -1735,7 +1735,7 @@
 3 MAP
 4 LATI N39.8559
 4 LONG W4.0243
-1 NOTE Unmarried. Kept the family chronicle for decades; much of the information in this family tree comes from it.
+1 NOTE Soltera. Llevó durante décadas la crónica familiar, de la que proceden muchos datos de este árbol.
 1 FAMC @F16@
 1 _UID 2A84B982E0755F2EADB1E76D98D96A72CAEA
 0 @I70@ INDI
@@ -1780,7 +1780,7 @@
 2 SOUR @S4@
 3 PAGE Part 55, The King's (Shropshire Light Infantry), page 27
 3 QUAY 2
-1 NOTE Killed in action two weeks before the Armistice. His brother Enrique never got over the news.
+1 NOTE Murió de gripe dos semanas antes del armisticio. Su hermano Enrique nunca superó la noticia.
 1 FAMC @F15@
 1 _UID F9F6102256F5555D9B827058A5FCF77A1568
 0 @I71@ INDI
@@ -1922,7 +1922,7 @@
 3 MAP
 4 LATI N39.8559
 4 LONG W4.0243
-1 NOTE Took over his father's inn, the "Teme Inn", in 1931.
+1 NOTE En 1931 se hizo cargo de la posada de su padre.
 1 OBJE @M10@
 2 _PRIM Y
 1 OBJE @M135@
@@ -2181,7 +2181,7 @@
 2 SOUR @S906@
 3 PAGE Milwaukee, ED 72-318, sheet 14, line 6
 3 QUAY 3
-1 NOTE Known in the family as "Ernie". Remained unmarried.
+1 NOTE En la familia lo llamaban "Ernie". Permaneció soltero.
 1 OBJE @M14@
 1 FAMC @F26@
 1 _UID E446674835DF57E0B4CA16F7D4C67123DD1F
@@ -2283,7 +2283,7 @@
 3 MAP
 4 LATI N39.8559
 4 LONG W4.0243
-1 NOTE Unmarried. According to the family chronicle, she "brought half of Toledo into the world".
+1 NOTE Soltera. Según la crónica familiar, "trajo al mundo a medio Toledo".
 1 FAMC @F25@
 1 _UID B4DD45F8F7915263A3C0AD47E112DF215571
 0 @I39@ INDI
@@ -2919,8 +2919,8 @@
 2 SOUR @S905@
 3 PAGE Milwaukee, Ward 13, ED 72-281, sheet 3A, line 31
 3 QUAY 3
-1 NOTE Went to America at nineteen and sent for his fiancée in 1891.
-2 CONT His building firm in Milwaukee existed until 1938.
+1 NOTE Se fue a América a los diecinueve años y en 1891 hizo venir a su prometida.
+2 CONT Su empresa constructora en Milwaukee existió hasta 1938.
 1 OBJE @M24@
 1 FAMC @F19@
 1 FAMS @F26@
@@ -3084,7 +3084,7 @@
 2 SOUR @S105@
 3 PAGE Baptism 1834/19
 3 QUAY 3
-1 RESI Moved from Bargas to the town as a journeyman
+1 RESI Se trasladó como oficial de Bargas a la ciudad
 2 DATE 1858
 2 PLAC Toledo, Castilla-La Mancha, España
 3 MAP
@@ -3104,7 +3104,7 @@
 3 MAP
 4 LATI N39.8559
 4 LONG W4.0243
-1 NOTE The entries in the family Bible begin with him.
+1 NOTE Con él comienzan las anotaciones de la Biblia familiar.
 1 OBJE @M26@
 1 FAMC @F21@
 1 FAMS @F19@
@@ -3369,7 +3369,7 @@
 4 LONG W4.0243
 2 SOUR @S86@
 3 PAGE Burial 1864/2
-1 NOTE Drowned in the Teme. Unmarried.
+1 NOTE Se ahogó en el Tajo. Soltero.
 1 FAMC @F21@
 1 _UID AB39BC8959BB5AB49A2C117BF3BC4315A4BD
 0 @I101@ INDI
@@ -3712,7 +3712,7 @@
 2 SOUR @S110@
 3 PAGE Burial 1831/41
 3 QUAY 3
-1 NOTE Earliest known bearer of the name. His wife is not named in the baptism entries of the children.
+1 NOTE El portador más antiguo conocido del apellido. Su mujer no se nombra en las partidas de bautismo de los hijos.
 1 FAMS @F22@
 1 _TODO Find the mother of Juan Enrique and Ana Margarita
 2 DESC The mother of the children of Ignacio Julián Navarro is unknown; check the baptism entries in Bargas.
@@ -4121,7 +4121,7 @@
 3 MAP
 4 LATI N41.0680
 4 LONG W2.6406
-1 NOTE Came from the Cuenca area to Sigüenza as a young girl to work as a domestic servant; baptized a Roman Catholic, married in the Church of England.
+1 NOTE Llegó de joven desde la comarca de Cuenca a Sigüenza para servir como criada.
 1 OBJE @M42@
 1 FAMC @F56@
 1 FAMS @F42@
@@ -4706,7 +4706,7 @@
 3 MAP
 4 LATI N39.9522
 4 LONG W4.8902
-1 NOTE Brother of Catalina Robles née Benítez: Jonás descends from their parents through two lines (pedigree collapse).
+1 NOTE Hermano de Catalina Robles, de soltera Benítez: Jonás desciende de sus padres por dos líneas (implexo).
 1 FAMC @F47@
 1 FAMS @F48@
 1 _UID 969196E74BF2544EBBF54773F6CBF17E1DCB
@@ -5035,13 +5035,13 @@
 3 QUAY 3
 1 OCCU labrador
 1 RELI católico
-1 PROP Farm with 31 acres of arable and meadow
+1 PROP Labranza con 12 hectáreas de cultivo y prado
 2 DATE FROM 1861 TO 1919
 2 PLAC Casa de labor de la Iglesia, El Puente del Arzobispo, Castilla-La Mancha, España
 3 MAP
 4 LATI N39.8012
 4 LONG W5.1727
-2 NOTE Farm bought in 1861.
+2 NOTE Labranza comprada en 1861.
 1 RESI
 2 DATE FROM 1861 TO 1919
 2 PLAC Casa de labor de la Iglesia, El Puente del Arzobispo, Castilla-La Mancha, España
@@ -5234,13 +5234,13 @@
 3 QUAY 3
 1 OCCU molinero
 1 RELI católico
-1 PROP Water mill with dwelling house
+1 PROP Molino de agua con vivienda
 2 DATE FROM 1865 TO 1897
 2 PLAC El Molino, El Puente del Arzobispo, Castilla-La Mancha, España
 3 MAP
 4 LATI N39.8034
 4 LONG W5.1676
-2 NOTE Mill bought in 1865.
+2 NOTE Molino comprado en 1865.
 1 RESI
 2 DATE FROM 1865 TO 1897
 2 PLAC El Molino, El Puente del Arzobispo, Castilla-La Mancha, España
@@ -7426,13 +7426,13 @@
 3 QUAY 3
 1 OCCU herrero
 1 RELI católico
-1 PROP Forge with dwelling house
+1 PROP Herrería con vivienda
 2 DATE FROM 1828 TO 1872
 2 PLAC La Fragua, El Puente del Arzobispo, Castilla-La Mancha, España
 3 MAP
 4 LATI N39.8025
 4 LONG W5.1705
-2 NOTE Forge acquired on marriage.
+2 NOTE Herrería adquirida al casarse.
 1 RESI
 2 DATE FROM 1828 TO 1872
 2 PLAC La Fragua, El Puente del Arzobispo, Castilla-La Mancha, España
@@ -7844,7 +7844,7 @@
 3 MAP
 4 LATI N39.8001
 4 LONG W5.1739
-2 NOTE Woodcutter, tenant.
+2 NOTE Leñador, de alquiler.
 1 DEAT
 2 DATE 9 OCT 1888
 2 PLAC El Puente del Arzobispo, Castilla-La Mancha, España
@@ -10758,7 +10758,7 @@
 3 MAP
 4 LATI N39.8001
 4 LONG W5.1739
-2 NOTE Farm labourer, tenant.
+2 NOTE Jornalero, de alquiler.
 1 DEAT
 2 DATE 20 JUN 1826
 2 PLAC El Puente del Arzobispo, Castilla-La Mancha, España
@@ -10860,13 +10860,13 @@
 3 QUAY 3
 1 OCCU molinero
 1 RELI católico
-1 PROP Water mill with dwelling house
+1 PROP Molino de agua con vivienda
 2 DATE FROM 1790 TO 1842
 2 PLAC El Molino, El Puente del Arzobispo, Castilla-La Mancha, España
 3 MAP
 4 LATI N39.8034
 4 LONG W5.1676
-2 NOTE Miller; took over the mill in 1790.
+2 NOTE Molinero; se hizo cargo del molino en 1790.
 1 RESI
 2 DATE FROM 1790 TO 1842
 2 PLAC El Molino, El Puente del Arzobispo, Castilla-La Mancha, España
@@ -10929,7 +10929,7 @@
 3 MAP
 4 LATI N39.8034
 4 LONG W5.1676
-2 NOTE Widow; carried on the mill with a miller's man.
+2 NOTE Viuda; siguió con el molino con un mozo de molino.
 1 DEAT
 2 DATE 2 SEP 1856
 2 PLAC El Puente del Arzobispo, Castilla-La Mancha, España
@@ -12838,13 +12838,13 @@
 2 SOUR @S72@
 3 PAGE Baptism 1885/12
 1 RELI católica
-1 PROP Farm
+1 PROP Labranza
 2 DATE FROM 1919 TO 1964
 2 PLAC Casa de labor de la Iglesia, El Puente del Arzobispo, Castilla-La Mancha, España
 3 MAP
 4 LATI N39.8012
 4 LONG W5.1727
-2 NOTE Took over the farm after the father's death.
+2 NOTE Se hizo cargo de la labranza tras la muerte de su padre.
 1 RESI
 2 DATE FROM 1919 TO 1964
 2 PLAC Casa de labor de la Iglesia, El Puente del Arzobispo, Castilla-La Mancha, España
@@ -12895,13 +12895,13 @@
 3 PAGE Baptism 1869/9
 1 OCCU herrero
 1 RELI católico
-1 PROP Forge with dwelling house
+1 PROP Herrería con vivienda
 2 DATE FROM 1890 TO 1914
 2 PLAC La Fragua, El Puente del Arzobispo, Castilla-La Mancha, España
 3 MAP
 4 LATI N39.8025
 4 LONG W5.1705
-2 NOTE Reopened the grandfather's forge.
+2 NOTE Volvió a poner en marcha la herrería de su abuelo.
 1 RESI
 2 DATE FROM 1890 TO 1914
 2 PLAC La Fragua, El Puente del Arzobispo, Castilla-La Mancha, España
@@ -16340,14 +16340,14 @@
 3 MAP
 4 LATI N39.8034
 4 LONG W5.1676
-2 NOTE As a child and apprentice at the parents' mill.
+2 NOTE De niño y de aprendiz en el molino de sus padres.
 1 RESI
 2 DATE FROM 1830 TO 1860
 2 PLAC La Fragua, El Puente del Arzobispo, Castilla-La Mancha, España
 3 MAP
 4 LATI N39.8025
 4 LONG W5.1705
-2 NOTE Journeyman in the brother-in-law's forge.
+2 NOTE Oficial en la herrería de su cuñado.
 1 DEAT
 2 DATE 13 SEP 1889
 2 PLAC El Puente del Arzobispo, Castilla-La Mancha, España
@@ -16648,7 +16648,7 @@
 3 MAP
 4 LATI N39.9393
 4 LONG W4.0202
-1 NOTE Stayed in Bargas as the youngest son and took over his father's smallholding.
+1 NOTE Se quedó en Bargas como hijo menor y se hizo cargo de la pequeña labranza de su padre.
 1 SOUR @S81@
 2 PAGE Baptism 1866/37
 2 EVEN CHR
@@ -19913,7 +19913,7 @@
 4 LONG W4.0243
 2 _ASSO @I25@
 3 RELA witness
-1 NOTE First marriage of Guillermo Navarro.
+1 NOTE Primer matrimonio de Guillermo Navarro.
 1 CHIL @I18@
 1 _UID 44F11F142B2A5767987CD449AB1E8EFF0296
 0 @F6@ FAM
@@ -19991,7 +19991,7 @@
 1 OBJE @M135@
 1 SOUR @S203@
 2 PAGE Family record book Navarro – Robles, 1924
-2 NOTE Family record book with entries of the marriage and the births of the children.
+2 NOTE Libro de familia con el matrimonio y los nacimientos de los hijos.
 2 QUAY 3
 1 CHIL @I23@
 1 CHIL @I15@
@@ -20007,7 +20007,7 @@
 3 MAP
 4 LATI N39.8559
 4 LONG W4.0243
-1 NOTE Wartime wedding during home leave.
+1 NOTE Boda durante un permiso del servicio militar.
 1 _UID B9189CD864075BF88AAFE62748D07D8D6B12
 0 @F10@ FAM
 1 HUSB @I25@
@@ -20262,7 +20262,7 @@
 2 DATE 1 OCT 2026
 2 NOTE Enquiry sent to the County Record Office, Toledo.
 1 _STAT UNKNOWN
-2 NOTE The mother of the children is unknown; no marriage is recorded.
+2 NOTE La madre de los hijos es desconocida; no consta ningún matrimonio.
 1 _UID 427E844543035D4FA4064F52BCC5750BC7DB
 0 @F23@ FAM
 1 HUSB @I56@
@@ -20329,7 +20329,7 @@
 2 SOUR @S911@
 3 PAGE Marriages, vol. 38, p. 207
 3 QUAY 3
-1 NOTE Clara followed alone via A Coruña in 1891; they were married at St John's Episcopal Church.
+1 NOTE Clara lo siguió sola en 1891 por A Coruña; se casaron en Milwaukee.
 1 CHIL @I67@
 1 CHIL @I68@
 1 _UID 2F84587592DA553A9FFAAFE2C97EF014F0E3
@@ -22560,7 +22560,7 @@
 3 PAGE Marriage 2022/41
 1 _UID 76C54096FDE15AFC896BFE517A4077A15AE5
 0 @S1@ SOUR
-1 TITL PR Bargas general register 1768-1808
+1 TITL Parroquia de Bargas, libro mixto 1768-1808
 1 ABBR PR Barg Gen 1768-08
 1 AUTH Parish of Bargas
 1 DATA
@@ -22572,7 +22572,7 @@
 3 MEDI book
 1 _UID C1C36C3BB9D5581B87B25C46094A51FCA7D6
 0 @S2@ SOUR
-1 TITL CR Toledo marriages 1874-1946
+1 TITL Registro Civil de Toledo, matrimonios 1874-1946
 1 AUTH Register Office Toledo
 1 DATA
 2 EVEN MARR
@@ -22582,15 +22582,15 @@
 2 CALN Register Office Toledo, M 1874–1946
 1 _UID A21A69654B635D238E2D3B212A528D03DB94
 0 @S3@ SOUR
-1 TITL Navarro family Bible
-1 AUTH Navarro family
-1 PUBL Bible, Oxford: University Press, 1861 (print); entries handwritten
+1 TITL Biblia de la familia Navarro
+1 AUTH Familia Navarro
+1 PUBL Biblia, Madrid, 1861 (impresa); anotaciones manuscritas
 1 DATA
 2 EVEN BIRT, MARR, DEAT, EMIG
 3 DATE FROM 1862 TO 1938
 1 REPO @R1@
-1 TEXT Handwritten entries on the flyleaves, begun in 1862.
-1 NOTE Some entries were added years later; compare the dates with the parish register and the civil register.
+1 TEXT Anotaciones manuscritas en las guardas, comenzadas en 1862.
+1 NOTE Algunas anotaciones se añadieron años después; cotejar las fechas con el libro parroquial y el Registro Civil.
 1 _UID 55DD9A2A91AE5D3484CA91EFBB8633A2AACA
 0 @S4@ SOUR
 1 TITL Soldiers Died in the Great War 1914-1919
@@ -22599,7 +22599,7 @@
 1 NOTE Printed source; deliberately without a repository (test case "source without repository").
 1 _UID 34BA1990CBDD58ADA8F9DC20B810295527EA
 0 @S5@ SOUR
-1 TITL PR Talavera de la Reina general register 1763-1793
+1 TITL Parroquia de Talavera de la Reina, libro mixto 1763-1793
 1 AUTH Parish of Talavera de la Reina
 1 DATA
 2 EVEN BIRT, CHR, MARR, DEAT, BURI
@@ -22613,7 +22613,7 @@
 3 MEDI electronic
 1 _UID EA3FFE96D4FE5F449037092B9FBE8F657E0E
 0 @S6@ SOUR
-1 TITL CR Talavera de la Reina deaths 1874-1996
+1 TITL Registro Civil de Talavera de la Reina, defunciones 1874-1996
 1 AUTH Register Office Talavera de la Reina
 1 DATA
 2 EVEN DEAT
@@ -22623,7 +22623,7 @@
 2 CALN Register Office Talavera de la Reina, D 1874–1996
 1 _UID 2810E6B6B5F4510F888DC69A81BD54391DC8
 0 @S7@ SOUR
-1 TITL PR Oropesa general register 1758-1804
+1 TITL Parroquia de Oropesa, libro mixto 1758-1804
 1 AUTH Parish of Oropesa
 1 DATA
 2 EVEN BIRT, CHR, MARR, DEAT, BURI
@@ -22637,7 +22637,7 @@
 3 MEDI electronic
 1 _UID C82F133BCED65D82B8B742769F56E93A077D
 0 @S8@ SOUR
-1 TITL PR Sigüenza general register 1762-1804
+1 TITL Parroquia de Sigüenza, libro mixto 1762-1804
 1 AUTH Parish of Sigüenza
 1 DATA
 2 EVEN BIRT, CHR, MARR, DEAT, BURI
@@ -22649,7 +22649,7 @@
 3 MEDI book
 1 _UID C9D8BC9A7446542E9CDCBADF8E1F3C2B587D
 0 @S9@ SOUR
-1 TITL CR Sigüenza deaths 1874-1996
+1 TITL Registro Civil de Sigüenza, defunciones 1874-1996
 1 AUTH Register Office Sigüenza
 1 DATA
 2 EVEN DEAT
@@ -22659,7 +22659,7 @@
 2 CALN Register Office Sigüenza, D 1874–1996
 1 _UID CE19082D5A2854FB8DE0E150C414772E08E1
 0 @S10@ SOUR
-1 TITL PR El Puente del Arzobispo general register 1738-1803
+1 TITL Parroquia de El Puente del Arzobispo, libro mixto 1738-1803
 1 AUTH Parish of El Puente del Arzobispo
 1 DATA
 2 EVEN BIRT, CHR, MARR, DEAT, BURI
@@ -22673,7 +22673,7 @@
 3 MEDI electronic
 1 _UID D50A55191DC159A6AC150AE0BD1AAFB40FAB
 0 @S11@ SOUR
-1 TITL PR Imón general register 1747-1801
+1 TITL Parroquia de Imón, libro mixto 1747-1801
 1 AUTH Parish of Imón
 1 DATA
 2 EVEN BIRT, CHR, MARR, DEAT, BURI
@@ -22685,7 +22685,7 @@
 3 MEDI book
 1 _UID 29F9883815AC5DD6899F93B901C905ED06FD
 0 @S12@ SOUR
-1 TITL PR Cuenca RC baptisms 1854-1905
+1 TITL Parroquia de Cuenca, bautismos 1854-1905
 1 AUTH Roman Catholic mission of Cuenca
 1 DATA
 2 EVEN BIRT, CHR
@@ -22697,7 +22697,7 @@
 1 NOTE Original title: Liber baptizatorum; entries in Latin.
 1 _UID D504A3068D545FEE909D5242021FAB4D8A19
 0 @S13@ SOUR
-1 TITL PR Toledo general register 1763-1802
+1 TITL Parroquia de Toledo, libro mixto 1763-1802
 1 ABBR PR Tole Gen 1763-02
 1 AUTH Parish of Toledo
 1 DATA
@@ -22709,7 +22709,7 @@
 3 MEDI book
 1 _UID 0C4C06480EA450D395F980B7FF51FAB84214
 0 @S14@ SOUR
-1 TITL CR Toledo deaths 1874-1996
+1 TITL Registro Civil de Toledo, defunciones 1874-1996
 1 AUTH Register Office Toledo
 1 DATA
 2 EVEN DEAT
@@ -22719,7 +22719,7 @@
 2 CALN Register Office Toledo, D 1874–1996
 1 _UID EF91617A10CA5463B86FDB70248154449B3A
 0 @S15@ SOUR
-1 TITL CR Bargas deaths 1874-1996
+1 TITL Registro Civil de Bargas, defunciones 1874-1996
 1 AUTH Register Office Bargas
 1 DATA
 2 EVEN DEAT
@@ -22729,7 +22729,7 @@
 2 CALN Register Office Bargas, D 1874–1996
 1 _UID A52E8EC44440555B9BDE952764B23E05E781
 0 @S16@ SOUR
-1 TITL PR Sonseca general register 1761-1789
+1 TITL Parroquia de Sonseca, libro mixto 1761-1789
 1 ABBR PR Sons Gen 1761-89
 1 AUTH Parish of Sonseca
 1 DATA
@@ -22741,7 +22741,7 @@
 3 MEDI book
 1 _UID 7A969650C6D35368A50BC8BE67F80804EB60
 0 @S17@ SOUR
-1 TITL PR Guadalupe general register 1758-1795
+1 TITL Parroquia de Guadalupe, libro mixto 1758-1795
 1 AUTH Parish of Guadalupe
 1 DATA
 2 EVEN BIRT, CHR, MARR, DEAT, BURI
@@ -22755,7 +22755,7 @@
 3 MEDI electronic
 1 _UID 834B34B1817D5B00A0E3116847A4C7914B2D
 0 @S18@ SOUR
-1 TITL PR Nambroca general register 1754-1806
+1 TITL Parroquia de Nambroca, libro mixto 1754-1806
 1 ABBR PR Namb Gen 1754-06
 1 AUTH Parish of Nambroca
 1 DATA
@@ -22767,7 +22767,7 @@
 3 MEDI book
 1 _UID 46FD4F581C885595A77C779BDD1DCC59CCDD
 0 @S19@ SOUR
-1 TITL PR Calera y Chozas general register 1741-1793
+1 TITL Parroquia de Calera y Chozas, libro mixto 1741-1793
 1 AUTH Parish of Calera y Chozas
 1 DATA
 2 EVEN BIRT, CHR, MARR, DEAT, BURI
@@ -22781,7 +22781,7 @@
 3 MEDI electronic
 1 _UID 621B483D33B35691974D396EB6FC8417A782
 0 @S20@ SOUR
-1 TITL CR Oropesa deaths 1874-1996
+1 TITL Registro Civil de Oropesa, defunciones 1874-1996
 1 AUTH Register Office Oropesa
 1 DATA
 2 EVEN DEAT
@@ -22791,7 +22791,7 @@
 2 CALN Register Office Oropesa, D 1874–1996
 1 _UID 999F5A958ECC5B3083AD39553ED0A727A6B7
 0 @S21@ SOUR
-1 TITL CR El Puente del Arzobispo deaths 1874-1996
+1 TITL Registro Civil de El Puente del Arzobispo, defunciones 1874-1996
 1 AUTH Register Office El Puente del Arzobispo
 1 DATA
 2 EVEN DEAT
@@ -22801,7 +22801,7 @@
 2 CALN Register Office El Puente del Arzobispo, D 1874–1996
 1 _UID 61458A5D372458A49D20503F80142217FD2E
 0 @S22@ SOUR
-1 TITL CR Imón deaths 1874-1996
+1 TITL Registro Civil de Imón, defunciones 1874-1996
 1 AUTH Register Office Imón
 1 DATA
 2 EVEN DEAT
@@ -22811,7 +22811,7 @@
 2 CALN Register Office Imón, D 1874–1996
 1 _UID 61F50F765263547A8205C55CE8172691BC45
 0 @S23@ SOUR
-1 TITL PR Atienza general register 1757-1811
+1 TITL Parroquia de Atienza, libro mixto 1757-1811
 1 AUTH Parish of Atienza
 1 DATA
 2 EVEN BIRT, CHR, MARR, DEAT, BURI
@@ -22823,7 +22823,7 @@
 3 MEDI book
 1 _UID C02843CCEDB65B35B419C56351F63AD77704
 0 @S24@ SOUR
-1 TITL PR Huete RC baptisms 1841-1881
+1 TITL Parroquia de Huete, bautismos 1841-1881
 1 AUTH Roman Catholic mission of Huete
 1 DATA
 2 EVEN BIRT, CHR
@@ -22835,7 +22835,7 @@
 1 NOTE Original title: Liber baptizatorum; entries in Latin.
 1 _UID 39F24BBEA42E556F96A0D6ACEC23494822C4
 0 @S25@ SOUR
-1 TITL CR Cuenca deaths 1874-1996
+1 TITL Registro Civil de Cuenca, defunciones 1874-1996
 1 AUTH Register Office Cuenca
 1 DATA
 2 EVEN DEAT
@@ -22845,7 +22845,7 @@
 2 CALN Register Office Cuenca, D 1874–1996
 1 _UID 2903623CC3E65E989BA772E9CF09C6832737
 0 @S26@ SOUR
-1 TITL PR Olías del Rey general register 1762-1805
+1 TITL Parroquia de Olías del Rey, libro mixto 1762-1805
 1 ABBR PR Olía Gen 1762-05
 1 AUTH Parish of Olías del Rey
 1 DATA
@@ -22857,7 +22857,7 @@
 3 MEDI book
 1 _UID 5203A9F99F645A7FAE6D6755D6E34150F43C
 0 @S27@ SOUR
-1 TITL CR Sonseca deaths 1874-1996
+1 TITL Registro Civil de Sonseca, defunciones 1874-1996
 1 AUTH Register Office Sonseca
 1 DATA
 2 EVEN DEAT
@@ -22867,7 +22867,7 @@
 2 CALN Register Office Sonseca, D 1874–1996
 1 _UID FFFEA76611CC5836A1054D5C27F32FB0BD50
 0 @S28@ SOUR
-1 TITL PR Mocejón baptisms 1795-1824
+1 TITL Parroquia de Mocejón, bautismos 1795-1824
 1 ABBR PR Moce Bap 1795-24
 1 AUTH Parish of Mocejón
 1 DATA
@@ -22879,7 +22879,7 @@
 3 MEDI book
 1 _UID 01F9BF414E4D508C9DB8150187C85873F673
 0 @S29@ SOUR
-1 TITL PR Illescas general register 1793-1813
+1 TITL Parroquia de Illescas, libro mixto 1793-1813
 1 AUTH Parish of Illescas
 1 DATA
 2 EVEN BIRT, CHR, MARR, DEAT, BURI
@@ -22893,7 +22893,7 @@
 3 MEDI electronic
 1 _UID ECF76B656CF25AA7842800C14D5D6334C04F
 0 @S30@ SOUR
-1 TITL CR Guadalupe deaths 1874-1996
+1 TITL Registro Civil de Guadalupe, defunciones 1874-1996
 1 AUTH Register Office Guadalupe
 1 DATA
 2 EVEN DEAT
@@ -22903,7 +22903,7 @@
 2 CALN Register Office Guadalupe, D 1874–1996
 1 _UID A0ADE853325E5F7EAC0368D71D3A0BDC21BC
 0 @S31@ SOUR
-1 TITL CR Calera y Chozas deaths 1874-1996
+1 TITL Registro Civil de Calera y Chozas, defunciones 1874-1996
 1 AUTH Register Office Calera y Chozas
 1 DATA
 2 EVEN DEAT
@@ -22913,7 +22913,7 @@
 2 CALN Register Office Calera y Chozas, D 1874–1996
 1 _UID C01B304FC39051EA92C7B017B2764C138F59
 0 @S32@ SOUR
-1 TITL CR Atienza deaths 1874-1996
+1 TITL Registro Civil de Atienza, defunciones 1874-1996
 1 AUTH Register Office Atienza
 1 DATA
 2 EVEN DEAT
@@ -22923,7 +22923,7 @@
 2 CALN Register Office Atienza, D 1874–1996
 1 _UID 01992491ECDD51FCB34002920710C1FCC0F9
 0 @S33@ SOUR
-1 TITL CR Huete deaths 1874-1996
+1 TITL Registro Civil de Huete, defunciones 1874-1996
 1 AUTH Register Office Huete
 1 DATA
 2 EVEN DEAT
@@ -22933,7 +22933,7 @@
 2 CALN Register Office Huete, D 1874–1996
 1 _UID 9C40619F307D5D61B1955B7835F7BBF037BF
 0 @S34@ SOUR
-1 TITL PR Tarancón RC baptisms 1818-1839
+1 TITL Parroquia de Tarancón, bautismos 1818-1839
 1 AUTH Roman Catholic mission of Tarancón
 1 DATA
 2 EVEN BIRT, CHR
@@ -22945,7 +22945,7 @@
 1 NOTE Original title: Liber baptizatorum; entries in Latin.
 1 _UID 066515C291E5522AB754AA800B4D008647B5
 0 @S35@ SOUR
-1 TITL PR Burguillos de Toledo general register 1759-1792
+1 TITL Parroquia de Burguillos de Toledo, libro mixto 1759-1792
 1 ABBR PR Burg Gen 1759-92
 1 AUTH Parish of Burguillos de Toledo
 1 DATA
@@ -22957,7 +22957,7 @@
 3 MEDI book
 1 _UID BB55D065FCEE52E9BE84617DB2FDDFFE1659
 0 @S36@ SOUR
-1 TITL PR Polán general register 1762-1803
+1 TITL Parroquia de Polán, libro mixto 1762-1803
 1 ABBR PR Polá Gen 1762-03
 1 AUTH Parish of Polán
 1 DATA
@@ -22969,7 +22969,7 @@
 3 MEDI book
 1 _UID 4585A24FEA40598499D11F06B67D1B872633
 0 @S37@ SOUR
-1 TITL PR Ávila general register 1779-1791
+1 TITL Parroquia de Ávila, libro mixto 1779-1791
 1 ABBR PR Ávil Gen 1779-91
 1 AUTH Parish of Ávila
 1 DATA
@@ -22981,7 +22981,7 @@
 3 MEDI book
 1 _UID 32F3C247B67A5561A84C07FC343C464102D0
 0 @S38@ SOUR
-1 TITL CR Olías del Rey deaths 1874-1996
+1 TITL Registro Civil de Olías del Rey, defunciones 1874-1996
 1 AUTH Register Office Olías del Rey
 1 DATA
 2 EVEN DEAT
@@ -22991,7 +22991,7 @@
 2 CALN Register Office Olías del Rey, D 1874–1996
 1 _UID F79CAA668E2D5EB4B11347B749CCEB6193AE
 0 @S39@ SOUR
-1 TITL CR Burguillos de Toledo births 1874-1916
+1 TITL Registro Civil de Burguillos de Toledo, nacimientos 1874-1916
 1 AUTH Register Office Burguillos de Toledo
 1 DATA
 2 EVEN BIRT
@@ -23001,7 +23001,7 @@
 2 CALN Register Office Burguillos de Toledo, B 1874–1916
 1 _UID 7C102E76E7085271AB75F14C2D4AB574DFA8
 0 @S40@ SOUR
-1 TITL CR Madrid births 1917-
+1 TITL Registro Civil de Madrid, nacimientos 1917-
 1 AUTH Register Office Madrid
 1 DATA
 2 EVEN BIRT
@@ -23011,7 +23011,7 @@
 1 NOTE Register still held by the register office; entries are issued as certified copies only.
 1 _UID 045CC1504A7253EBB4D99DE15908C4D8739F
 0 @S41@ SOUR
-1 TITL CR Valladolid births 1917-
+1 TITL Registro Civil de Valladolid, nacimientos 1917-
 1 AUTH Register Office Valladolid
 1 DATA
 2 EVEN BIRT
@@ -23021,7 +23021,7 @@
 1 NOTE Register still held by the register office; entries are issued as certified copies only.
 1 _UID EF1F78E9BADC56E0AD473F9BF48C4530FE96
 0 @S42@ SOUR
-1 TITL CR Barcelona births 1917-
+1 TITL Registro Civil de Barcelona, nacimientos 1917-
 1 AUTH Register Office Barcelona
 1 DATA
 2 EVEN BIRT
@@ -23031,7 +23031,7 @@
 1 NOTE Register still held by the register office; entries are issued as certified copies only.
 1 _UID 1416AB20E7F850E886895380D531029F9533
 0 @S43@ SOUR
-1 TITL CR Illescas births 1917-
+1 TITL Registro Civil de Illescas, nacimientos 1917-
 1 AUTH Register Office Illescas
 1 DATA
 2 EVEN BIRT
@@ -23041,7 +23041,7 @@
 1 NOTE Register still held by the register office; entries are issued as certified copies only.
 1 _UID BAB3BA3696AC5E9F938B70E403C5A22FA7FD
 0 @S44@ SOUR
-1 TITL PR Imón baptisms 1802-1832
+1 TITL Parroquia de Imón, bautismos 1802-1832
 1 AUTH Parish of Imón
 1 DATA
 2 EVEN BIRT, CHR
@@ -23053,7 +23053,7 @@
 3 MEDI book
 1 _UID 6F108999E3485904AD0E2CB0096950C1437F
 0 @S45@ SOUR
-1 TITL PR Imón baptisms 1833-1856
+1 TITL Parroquia de Imón, bautismos 1833-1856
 1 AUTH Parish of Imón
 1 DATA
 2 EVEN BIRT, CHR
@@ -23065,7 +23065,7 @@
 3 MEDI book
 1 _UID 58FC3400CE8E5954AF6CA611DD8C5692B447
 0 @S46@ SOUR
-1 TITL PR Imón baptisms 1857-1901
+1 TITL Parroquia de Imón, bautismos 1857-1901
 1 AUTH Parish of Imón
 1 DATA
 2 EVEN BIRT, CHR
@@ -23077,7 +23077,7 @@
 3 MEDI book
 1 _UID 422BC59840305289A399C8EC6A11ED077487
 0 @S47@ SOUR
-1 TITL PR Imón marriages 1802-1828
+1 TITL Parroquia de Imón, matrimonios 1802-1828
 1 AUTH Parish of Imón
 1 DATA
 2 EVEN MARR
@@ -23089,7 +23089,7 @@
 3 MEDI book
 1 _UID BD3F029A54CC52398C2460174AB4A87B8B76
 0 @S48@ SOUR
-1 TITL PR Imón marriages 1829-1850
+1 TITL Parroquia de Imón, matrimonios 1829-1850
 1 AUTH Parish of Imón
 1 DATA
 2 EVEN MARR
@@ -23101,7 +23101,7 @@
 3 MEDI book
 1 _UID 63D070DE98425A57B075325C467448F3B4F1
 0 @S49@ SOUR
-1 TITL PR Imón marriages 1851-1893
+1 TITL Parroquia de Imón, matrimonios 1851-1893
 1 AUTH Parish of Imón
 1 DATA
 2 EVEN MARR
@@ -23113,7 +23113,7 @@
 3 MEDI book
 1 _UID EA01B89886FD5FB2A2EDF7A7DA8D822F1470
 0 @S50@ SOUR
-1 TITL PR Imón burials 1802-1824
+1 TITL Parroquia de Imón, defunciones 1802-1824
 1 AUTH Parish of Imón
 1 DATA
 2 EVEN DEAT, BURI
@@ -23125,7 +23125,7 @@
 3 MEDI book
 1 _UID 42F673836114519089081B7A3F58A3694D54
 0 @S51@ SOUR
-1 TITL PR Imón burials 1825-1853
+1 TITL Parroquia de Imón, defunciones 1825-1853
 1 AUTH Parish of Imón
 1 DATA
 2 EVEN DEAT, BURI
@@ -23137,7 +23137,7 @@
 3 MEDI book
 1 _UID FAE1F1A078B7541F840F8D20029C80D33F1F
 0 @S52@ SOUR
-1 TITL PR Imón burials 1854-1891
+1 TITL Parroquia de Imón, defunciones 1854-1891
 1 AUTH Parish of Imón
 1 DATA
 2 EVEN DEAT, BURI
@@ -23149,7 +23149,7 @@
 3 MEDI book
 1 _UID AB17F85D2C545CBC83B258001F706EBAF39A
 0 @S53@ SOUR
-1 TITL PR Oropesa baptisms 1805-1832
+1 TITL Parroquia de Oropesa, bautismos 1805-1832
 1 AUTH Parish of Oropesa
 1 DATA
 2 EVEN BIRT, CHR
@@ -23163,7 +23163,7 @@
 3 MEDI electronic
 1 _UID E8F33B84CFAF59F2BE62E025AB8A725C8B01
 0 @S54@ SOUR
-1 TITL PR Oropesa baptisms 1833-1852
+1 TITL Parroquia de Oropesa, bautismos 1833-1852
 1 AUTH Parish of Oropesa
 1 DATA
 2 EVEN BIRT, CHR
@@ -23177,7 +23177,7 @@
 3 MEDI electronic
 1 _UID B47977C1DC24528A8CFC47ECDA805AD38389
 0 @S55@ SOUR
-1 TITL PR Oropesa baptisms 1853-1889
+1 TITL Parroquia de Oropesa, bautismos 1853-1889
 1 AUTH Parish of Oropesa
 1 DATA
 2 EVEN BIRT, CHR
@@ -23191,7 +23191,7 @@
 3 MEDI electronic
 1 _UID 9BE6EBF3FE97562F84CB53A36BE3CAF7CD71
 0 @S56@ SOUR
-1 TITL PR Oropesa marriages 1805-1832
+1 TITL Parroquia de Oropesa, matrimonios 1805-1832
 1 AUTH Parish of Oropesa
 1 DATA
 2 EVEN MARR
@@ -23205,7 +23205,7 @@
 3 MEDI electronic
 1 _UID A9AAE7C840EE5448B09687C365E049BFA972
 0 @S57@ SOUR
-1 TITL PR Oropesa marriages 1833-1861
+1 TITL Parroquia de Oropesa, matrimonios 1833-1861
 1 AUTH Parish of Oropesa
 1 DATA
 2 EVEN MARR
@@ -23219,7 +23219,7 @@
 3 MEDI electronic
 1 _UID 2B539176628C593A9F06BCF497A33D623408
 0 @S58@ SOUR
-1 TITL PR Oropesa burials 1805-1830
+1 TITL Parroquia de Oropesa, defunciones 1805-1830
 1 AUTH Parish of Oropesa
 1 DATA
 2 EVEN DEAT, BURI
@@ -23233,7 +23233,7 @@
 3 MEDI electronic
 1 _UID AD8368FE372F5E1DA3B958DA829476A03126
 0 @S59@ SOUR
-1 TITL PR Oropesa burials 1831-1857
+1 TITL Parroquia de Oropesa, defunciones 1831-1857
 1 AUTH Parish of Oropesa
 1 DATA
 2 EVEN DEAT, BURI
@@ -23247,7 +23247,7 @@
 3 MEDI electronic
 1 _UID D2F104114F5F5BFA9397A8F83539831DB398
 0 @S60@ SOUR
-1 TITL PR Oropesa burials 1858-1894
+1 TITL Parroquia de Oropesa, defunciones 1858-1894
 1 AUTH Parish of Oropesa
 1 DATA
 2 EVEN DEAT, BURI
@@ -23261,7 +23261,7 @@
 3 MEDI electronic
 1 _UID 3BCA495B625A50DB949F465B3B6177B93086
 0 @S61@ SOUR
-1 TITL PR Olías del Rey baptisms 1806-1835
+1 TITL Parroquia de Olías del Rey, bautismos 1806-1835
 1 ABBR PR Olía Bap 1806-35
 1 AUTH Parish of Olías del Rey
 1 DATA
@@ -23273,7 +23273,7 @@
 3 MEDI book
 1 _UID 1CEC580616C856469DAFBB7800DFCC7B853F
 0 @S62@ SOUR
-1 TITL PR Olías del Rey baptisms 1858-1905
+1 TITL Parroquia de Olías del Rey, bautismos 1858-1905
 1 ABBR PR Olía Bap 1858-05
 1 AUTH Parish of Olías del Rey
 1 DATA
@@ -23285,7 +23285,7 @@
 3 MEDI book
 1 _UID F23AD11E968C5A56AD029DD30D814F4E37F6
 0 @S63@ SOUR
-1 TITL PR Olías del Rey marriages 1806-1836
+1 TITL Parroquia de Olías del Rey, matrimonios 1806-1836
 1 ABBR PR Olía Mar 1806-36
 1 AUTH Parish of Olías del Rey
 1 DATA
@@ -23297,7 +23297,7 @@
 3 MEDI book
 1 _UID 2E2BF591098253779CC28502CC9F72493F27
 0 @S64@ SOUR
-1 TITL PR Olías del Rey marriages 1837-1856
+1 TITL Parroquia de Olías del Rey, matrimonios 1837-1856
 1 ABBR PR Olía Mar 1837-56
 1 AUTH Parish of Olías del Rey
 1 DATA
@@ -23309,7 +23309,7 @@
 3 MEDI book
 1 _UID 3C8CB7D0DB805D368228CB4DAAAED988B829
 0 @S65@ SOUR
-1 TITL PR Olías del Rey burials 1859-1884
+1 TITL Parroquia de Olías del Rey, defunciones 1859-1884
 1 ABBR PR Olía Bur 1859-84
 1 AUTH Parish of Olías del Rey
 1 DATA
@@ -23321,7 +23321,7 @@
 3 MEDI book
 1 _UID A5D0E8F618CC51C6B67A86AACFAA22BA0366
 0 @S66@ SOUR
-1 TITL PR Mocejón marriages 1795-1816
+1 TITL Parroquia de Mocejón, matrimonios 1795-1816
 1 ABBR PR Moce Mar 1795-16
 1 AUTH Parish of Mocejón
 1 DATA
@@ -23333,7 +23333,7 @@
 3 MEDI book
 1 _UID 3F1DC19A8FB55563A1B9DC076042DEEB5B9A
 0 @S67@ SOUR
-1 TITL PR Mocejón marriages 1817-1836
+1 TITL Parroquia de Mocejón, matrimonios 1817-1836
 1 ABBR PR Moce Mar 1817-36
 1 AUTH Parish of Mocejón
 1 DATA
@@ -23345,7 +23345,7 @@
 3 MEDI book
 1 _UID 6293533354D75ADB8519170BF6B07F9E5E5E
 0 @S68@ SOUR
-1 TITL PR Mocejón burials 1823-1850
+1 TITL Parroquia de Mocejón, defunciones 1823-1850
 1 ABBR PR Moce Bur 1823-50
 1 AUTH Parish of Mocejón
 1 DATA
@@ -23357,7 +23357,7 @@
 3 MEDI book
 1 _UID B3E49AB7C2595401AA0DE8DEDECD910E1FFF
 0 @S69@ SOUR
-1 TITL PR Mocejón burials 1851-1894
+1 TITL Parroquia de Mocejón, defunciones 1851-1894
 1 ABBR PR Moce Bur 1851-94
 1 AUTH Parish of Mocejón
 1 DATA
@@ -23369,7 +23369,7 @@
 3 MEDI book
 1 _UID 583989F01EC65EB58994F49623A8CDA6E636
 0 @S70@ SOUR
-1 TITL PR El Puente del Arzobispo baptisms 1804-1828
+1 TITL Parroquia de El Puente del Arzobispo, bautismos 1804-1828
 1 AUTH Parish of El Puente del Arzobispo
 1 DATA
 2 EVEN BIRT, CHR
@@ -23383,7 +23383,7 @@
 3 MEDI electronic
 1 _UID 37586221439552DFA936614EB2A7B0E597C7
 0 @S71@ SOUR
-1 TITL PR El Puente del Arzobispo baptisms 1829-1852
+1 TITL Parroquia de El Puente del Arzobispo, bautismos 1829-1852
 1 AUTH Parish of El Puente del Arzobispo
 1 DATA
 2 EVEN BIRT, CHR
@@ -23397,7 +23397,7 @@
 3 MEDI electronic
 1 _UID E26AF15A0F6C54CB97192DB89F8FB28B31FE
 0 @S72@ SOUR
-1 TITL PR El Puente del Arzobispo baptisms 1853-1886
+1 TITL Parroquia de El Puente del Arzobispo, bautismos 1853-1886
 1 AUTH Parish of El Puente del Arzobispo
 1 DATA
 2 EVEN BIRT, CHR
@@ -23411,7 +23411,7 @@
 3 MEDI electronic
 1 _UID B4F9AAD401B95E81BCA2F75AF4BF8621CD2F
 0 @S73@ SOUR
-1 TITL PR El Puente del Arzobispo marriages 1804-1829
+1 TITL Parroquia de El Puente del Arzobispo, matrimonios 1804-1829
 1 AUTH Parish of El Puente del Arzobispo
 1 DATA
 2 EVEN MARR
@@ -23425,7 +23425,7 @@
 3 MEDI electronic
 1 _UID D911B676B8265A598BC7143B62313FF50F5E
 0 @S74@ SOUR
-1 TITL PR El Puente del Arzobispo marriages 1830-1856
+1 TITL Parroquia de El Puente del Arzobispo, matrimonios 1830-1856
 1 AUTH Parish of El Puente del Arzobispo
 1 DATA
 2 EVEN MARR
@@ -23439,7 +23439,7 @@
 3 MEDI electronic
 1 _UID A4A2C8191BD055388C4CC3E4E73073F39BF0
 0 @S75@ SOUR
-1 TITL PR El Puente del Arzobispo marriages 1857-1904
+1 TITL Parroquia de El Puente del Arzobispo, matrimonios 1857-1904
 1 AUTH Parish of El Puente del Arzobispo
 1 DATA
 2 EVEN MARR
@@ -23453,7 +23453,7 @@
 3 MEDI electronic
 1 _UID 186BACC5706454C2887D9CAC48E1D5537C43
 0 @S76@ SOUR
-1 TITL PR El Puente del Arzobispo burials 1804-1832
+1 TITL Parroquia de El Puente del Arzobispo, defunciones 1804-1832
 1 AUTH Parish of El Puente del Arzobispo
 1 DATA
 2 EVEN DEAT, BURI
@@ -23467,7 +23467,7 @@
 3 MEDI electronic
 1 _UID 6E51764B5D335534802611CA8AF8ADBF0820
 0 @S77@ SOUR
-1 TITL PR El Puente del Arzobispo burials 1833-1857
+1 TITL Parroquia de El Puente del Arzobispo, defunciones 1833-1857
 1 AUTH Parish of El Puente del Arzobispo
 1 DATA
 2 EVEN DEAT, BURI
@@ -23481,7 +23481,7 @@
 3 MEDI electronic
 1 _UID 7871321FD3C75D56A04CD5EF9F27437DBD38
 0 @S78@ SOUR
-1 TITL PR El Puente del Arzobispo burials 1858-1880
+1 TITL Parroquia de El Puente del Arzobispo, defunciones 1858-1880
 1 AUTH Parish of El Puente del Arzobispo
 1 DATA
 2 EVEN DEAT, BURI
@@ -23495,7 +23495,7 @@
 3 MEDI electronic
 1 _UID FEA5ABB4D2C25F9592E46BE9288D58187914
 0 @S79@ SOUR
-1 TITL PR Toledo baptisms 1803-1834
+1 TITL Parroquia de Toledo, bautismos 1803-1834
 1 ABBR PR Tole Bap 1803-34
 1 AUTH Parish of Toledo
 1 DATA
@@ -23507,7 +23507,7 @@
 3 MEDI book
 1 _UID 6BECA0A9ACC25227B09BBCC33DEE40BC78C0
 0 @S80@ SOUR
-1 TITL PR Toledo baptisms 1835-1862
+1 TITL Parroquia de Toledo, bautismos 1835-1862
 1 ABBR PR Tole Bap 1835-62
 1 AUTH Parish of Toledo
 1 DATA
@@ -23519,7 +23519,7 @@
 3 MEDI book
 1 _UID F5D2653A66E459E1917D7D7E0E589E8F866F
 0 @S81@ SOUR
-1 TITL PR Toledo baptisms 1863-1905
+1 TITL Parroquia de Toledo, bautismos 1863-1905
 1 ABBR PR Tole Bap 1863-05
 1 AUTH Parish of Toledo
 1 DATA
@@ -23531,7 +23531,7 @@
 3 MEDI book
 1 _UID 400D2C4F78A85175BDEA01C14CC6FA7A9D56
 0 @S82@ SOUR
-1 TITL PR Toledo marriages 1803-1831
+1 TITL Parroquia de Toledo, matrimonios 1803-1831
 1 ABBR PR Tole Mar 1803-31
 1 AUTH Parish of Toledo
 1 DATA
@@ -23543,7 +23543,7 @@
 3 MEDI book
 1 _UID AAF22741B27C52E5B1C6F953012E17168863
 0 @S83@ SOUR
-1 TITL PR Toledo marriages 1832-1854
+1 TITL Parroquia de Toledo, matrimonios 1832-1854
 1 ABBR PR Tole Mar 1832-54
 1 AUTH Parish of Toledo
 1 DATA
@@ -23555,7 +23555,7 @@
 3 MEDI book
 1 _UID 102A0121968A5E0595067640AEC10B4CF633
 0 @S84@ SOUR
-1 TITL PR Toledo marriages 1855-1934
+1 TITL Parroquia de Toledo, matrimonios 1855-1934
 1 ABBR PR Tole Mar 1855-34
 1 AUTH Parish of Toledo
 1 DATA
@@ -23567,7 +23567,7 @@
 3 MEDI book
 1 _UID 04D09F33296059ABA513299D8E254E2ADC63
 0 @S85@ SOUR
-1 TITL PR Toledo burials 1834-1863
+1 TITL Parroquia de Toledo, defunciones 1834-1863
 1 ABBR PR Tole Bur 1834-63
 1 AUTH Parish of Toledo
 1 DATA
@@ -23579,7 +23579,7 @@
 3 MEDI book
 1 _UID 82A3C6EB20175C108C6DF91F2CE7454B2D1B
 0 @S86@ SOUR
-1 TITL PR Toledo burials 1864-1895
+1 TITL Parroquia de Toledo, defunciones 1864-1895
 1 ABBR PR Tole Bur 1864-95
 1 AUTH Parish of Toledo
 1 DATA
@@ -23591,7 +23591,7 @@
 3 MEDI book
 1 _UID BDFF17939A9857F4A8E6E156879F56BBDF12
 0 @S87@ SOUR
-1 TITL PR Atienza baptisms 1812-1834
+1 TITL Parroquia de Atienza, bautismos 1812-1834
 1 AUTH Parish of Atienza
 1 DATA
 2 EVEN BIRT, CHR
@@ -23603,7 +23603,7 @@
 3 MEDI book
 1 _UID 49332218142C5C98B64B51DAADAA6406D7CA
 0 @S88@ SOUR
-1 TITL PR Atienza baptisms 1835-1854
+1 TITL Parroquia de Atienza, bautismos 1835-1854
 1 AUTH Parish of Atienza
 1 DATA
 2 EVEN BIRT, CHR
@@ -23615,7 +23615,7 @@
 3 MEDI book
 1 _UID BE471EFD88A25E05ADBEE914995A5DFD6252
 0 @S89@ SOUR
-1 TITL PR Atienza baptisms 1855-1885
+1 TITL Parroquia de Atienza, bautismos 1855-1885
 1 AUTH Parish of Atienza
 1 DATA
 2 EVEN BIRT, CHR
@@ -23627,7 +23627,7 @@
 3 MEDI book
 1 _UID B69BF7DDBF155005B5575E7159789FEE87C2
 0 @S90@ SOUR
-1 TITL PR Atienza marriages 1834-1855
+1 TITL Parroquia de Atienza, matrimonios 1834-1855
 1 AUTH Parish of Atienza
 1 DATA
 2 EVEN MARR
@@ -23639,7 +23639,7 @@
 3 MEDI book
 1 _UID 09CFEBBEF2395CBEAC96CA34B4615B4CC271
 0 @S91@ SOUR
-1 TITL PR Atienza burials 1812-1840
+1 TITL Parroquia de Atienza, defunciones 1812-1840
 1 AUTH Parish of Atienza
 1 DATA
 2 EVEN DEAT, BURI
@@ -23651,7 +23651,7 @@
 3 MEDI book
 1 _UID 056E887B30345197A7371FC8591C9440D0E1
 0 @S92@ SOUR
-1 TITL PR Atienza burials 1841-1862
+1 TITL Parroquia de Atienza, defunciones 1841-1862
 1 AUTH Parish of Atienza
 1 DATA
 2 EVEN DEAT, BURI
@@ -23663,7 +23663,7 @@
 3 MEDI book
 1 _UID 520C5B73F4085FA0863A7AF2DD9BC250DD38
 0 @S93@ SOUR
-1 TITL PR Huete RC baptisms 1793-1819
+1 TITL Parroquia de Huete, bautismos 1793-1819
 1 AUTH Roman Catholic mission of Huete
 1 DATA
 2 EVEN BIRT, CHR
@@ -23675,7 +23675,7 @@
 1 NOTE Original title: Liber baptizatorum; entries in Latin.
 1 _UID 07BA1F7E4FB458DCA98E22A0A1C1C203B56E
 0 @S94@ SOUR
-1 TITL PR Huete RC baptisms 1820-1840
+1 TITL Parroquia de Huete, bautismos 1820-1840
 1 AUTH Roman Catholic mission of Huete
 1 DATA
 2 EVEN BIRT, CHR
@@ -23687,7 +23687,7 @@
 1 NOTE Original title: Liber baptizatorum; entries in Latin.
 1 _UID 311F8CC793005D6DBA4EC11474A3AA63014B
 0 @S95@ SOUR
-1 TITL PR Huete RC marriages 1839-1890
+1 TITL Parroquia de Huete, matrimonios 1839-1890
 1 AUTH Roman Catholic mission of Huete
 1 DATA
 2 EVEN MARR
@@ -23699,7 +23699,7 @@
 1 NOTE Original title: Liber copulatorum; entries in Latin.
 1 _UID E477AB250A905CDE9C8CE11C56DC1775E297
 0 @S96@ SOUR
-1 TITL PR Huete RC burials 1846-1905
+1 TITL Parroquia de Huete, defunciones 1846-1905
 1 AUTH Roman Catholic mission of Huete
 1 DATA
 2 EVEN DEAT, BURI
@@ -23711,7 +23711,7 @@
 1 NOTE Original title: Liber defunctorum; entries in Latin.
 1 _UID 35B283D4DF4D5AF9AAF74B3D8A6D78A2F7B9
 0 @S97@ SOUR
-1 TITL PR Guadalupe baptisms 1796-1817
+1 TITL Parroquia de Guadalupe, bautismos 1796-1817
 1 AUTH Parish of Guadalupe
 1 DATA
 2 EVEN BIRT, CHR
@@ -23725,7 +23725,7 @@
 3 MEDI electronic
 1 _UID 56140A06169C51AA9DB00B3D7935AC4E649A
 0 @S98@ SOUR
-1 TITL PR Guadalupe baptisms 1818-1841
+1 TITL Parroquia de Guadalupe, bautismos 1818-1841
 1 AUTH Parish of Guadalupe
 1 DATA
 2 EVEN BIRT, CHR
@@ -23739,7 +23739,7 @@
 3 MEDI electronic
 1 _UID EB5AF01FC72A5378A7AA3830509776A1C7F1
 0 @S99@ SOUR
-1 TITL PR Guadalupe baptisms 1842-1900
+1 TITL Parroquia de Guadalupe, bautismos 1842-1900
 1 AUTH Parish of Guadalupe
 1 DATA
 2 EVEN BIRT, CHR
@@ -23753,7 +23753,7 @@
 3 MEDI electronic
 1 _UID 88DFDC5E4E0F5E4D8796A58FF6E45E1A4C62
 0 @S100@ SOUR
-1 TITL PR Guadalupe marriages 1796-1821
+1 TITL Parroquia de Guadalupe, matrimonios 1796-1821
 1 AUTH Parish of Guadalupe
 1 DATA
 2 EVEN MARR
@@ -23767,7 +23767,7 @@
 3 MEDI electronic
 1 _UID 31DB0101325E57C79007630F71954C576E87
 0 @S101@ SOUR
-1 TITL PR Guadalupe marriages 1822-1849
+1 TITL Parroquia de Guadalupe, matrimonios 1822-1849
 1 AUTH Parish of Guadalupe
 1 DATA
 2 EVEN MARR
@@ -23781,7 +23781,7 @@
 3 MEDI electronic
 1 _UID 52370C78905A5A1A880E8E7EDF2EC5674688
 0 @S102@ SOUR
-1 TITL PR Guadalupe marriages 1850-1897
+1 TITL Parroquia de Guadalupe, matrimonios 1850-1897
 1 AUTH Parish of Guadalupe
 1 DATA
 2 EVEN MARR
@@ -23795,7 +23795,7 @@
 3 MEDI electronic
 1 _UID 7ADB1A8388B75CF3A6C2F2320E059931E9B6
 0 @S103@ SOUR
-1 TITL PR Guadalupe burials 1820-1848
+1 TITL Parroquia de Guadalupe, defunciones 1820-1848
 1 AUTH Parish of Guadalupe
 1 DATA
 2 EVEN DEAT, BURI
@@ -23809,7 +23809,7 @@
 3 MEDI electronic
 1 _UID C95D05B39A4055CFA5FE3C89FC1B3650E11D
 0 @S104@ SOUR
-1 TITL PR Guadalupe burials 1849-1904
+1 TITL Parroquia de Guadalupe, defunciones 1849-1904
 1 AUTH Parish of Guadalupe
 1 DATA
 2 EVEN DEAT, BURI
@@ -23823,7 +23823,7 @@
 3 MEDI electronic
 1 _UID 40FBB36985B8508D8F4996150BEEE69265C5
 0 @S105@ SOUR
-1 TITL PR Bargas baptisms 1809-1837
+1 TITL Parroquia de Bargas, bautismos 1809-1837
 1 ABBR PR Barg Bap 1809-37
 1 AUTH Parish of Bargas
 1 DATA
@@ -23835,7 +23835,7 @@
 3 MEDI book
 1 _UID 00D6A163797159C1A784F504EA8B31CA7244
 0 @S106@ SOUR
-1 TITL PR Bargas baptisms 1838-1857
+1 TITL Parroquia de Bargas, bautismos 1838-1857
 1 ABBR PR Barg Bap 1838-57
 1 AUTH Parish of Bargas
 1 DATA
@@ -23847,7 +23847,7 @@
 3 MEDI book
 1 _UID 8FF19117FB1E51C8B5B6CD7E1D7919C68525
 0 @S107@ SOUR
-1 TITL PR Bargas baptisms 1858-1883
+1 TITL Parroquia de Bargas, bautismos 1858-1883
 1 ABBR PR Barg Bap 1858-83
 1 AUTH Parish of Bargas
 1 DATA
@@ -23859,7 +23859,7 @@
 3 MEDI book
 1 _UID 2E955AD5518D500FBF13F10966808BCE3A26
 0 @S108@ SOUR
-1 TITL PR Bargas marriages 1809-1839
+1 TITL Parroquia de Bargas, matrimonios 1809-1839
 1 ABBR PR Barg Mar 1809-39
 1 AUTH Parish of Bargas
 1 DATA
@@ -23871,7 +23871,7 @@
 3 MEDI book
 1 _UID DE28DC16AAB95F6B8DBB4B375503BCCBCEBC
 0 @S109@ SOUR
-1 TITL PR Bargas marriages 1840-1868
+1 TITL Parroquia de Bargas, matrimonios 1840-1868
 1 ABBR PR Barg Mar 1840-68
 1 AUTH Parish of Bargas
 1 DATA
@@ -23883,7 +23883,7 @@
 3 MEDI book
 1 _UID 9DB8EE9DB6A6561D9AE41C4C224470AB16AF
 0 @S110@ SOUR
-1 TITL PR Bargas burials 1809-1834
+1 TITL Parroquia de Bargas, defunciones 1809-1834
 1 ABBR PR Barg Bur 1809-34
 1 AUTH Parish of Bargas
 1 DATA
@@ -23895,7 +23895,7 @@
 3 MEDI book
 1 _UID B17B025CF1BB59AFB88BE146B71748B7759C
 0 @S111@ SOUR
-1 TITL PR Bargas burials 1835-1856
+1 TITL Parroquia de Bargas, defunciones 1835-1856
 1 ABBR PR Barg Bur 1835-56
 1 AUTH Parish of Bargas
 1 DATA
@@ -23907,7 +23907,7 @@
 3 MEDI book
 1 _UID D1399305BBB65D64B9B088F4C49BFD5B7030
 0 @S112@ SOUR
-1 TITL PR Bargas burials 1857-1900
+1 TITL Parroquia de Bargas, defunciones 1857-1900
 1 ABBR PR Barg Bur 1857-00
 1 AUTH Parish of Bargas
 1 DATA
@@ -23919,7 +23919,7 @@
 3 MEDI book
 1 _UID DB22EEF754925A2AA6D25BF56DCE0EA9062D
 0 @S113@ SOUR
-1 TITL PR Illescas marriages 1814-1834
+1 TITL Parroquia de Illescas, matrimonios 1814-1834
 1 AUTH Parish of Illescas
 1 DATA
 2 EVEN MARR
@@ -23933,7 +23933,7 @@
 3 MEDI electronic
 1 _UID A0BE7AD926D6516CB4A393CA39881D252117
 0 @S114@ SOUR
-1 TITL PR Illescas marriages 1835-1861
+1 TITL Parroquia de Illescas, matrimonios 1835-1861
 1 AUTH Parish of Illescas
 1 DATA
 2 EVEN MARR
@@ -23947,7 +23947,7 @@
 3 MEDI electronic
 1 _UID 4068ECBB6D415FC0B99C12E21C4AADB22A18
 0 @S115@ SOUR
-1 TITL PR Illescas burials 1814-1837
+1 TITL Parroquia de Illescas, defunciones 1814-1837
 1 AUTH Parish of Illescas
 1 DATA
 2 EVEN DEAT, BURI
@@ -23961,7 +23961,7 @@
 3 MEDI electronic
 1 _UID AB0B8F525FA559B1BA9A53B5FCDCFD542AE2
 0 @S116@ SOUR
-1 TITL PR Illescas burials 1838-1863
+1 TITL Parroquia de Illescas, defunciones 1838-1863
 1 AUTH Parish of Illescas
 1 DATA
 2 EVEN DEAT, BURI
@@ -23975,7 +23975,7 @@
 3 MEDI electronic
 1 _UID A3D98D7EFC6451DEB288EE59A9F4EC81A189
 0 @S117@ SOUR
-1 TITL PR Madrid baptisms 1845-1895
+1 TITL Parroquia de Madrid, bautismos 1845-1895
 1 AUTH Parish of Madrid
 1 DATA
 2 EVEN BIRT, CHR
@@ -23986,7 +23986,7 @@
 3 MEDI book
 1 _UID CA96898BE48753D087E0FF710B0501B49E7A
 0 @S118@ SOUR
-1 TITL PR Sonseca baptisms 1790-1817
+1 TITL Parroquia de Sonseca, bautismos 1790-1817
 1 ABBR PR Sons Bap 1790-17
 1 AUTH Parish of Sonseca
 1 DATA
@@ -23998,7 +23998,7 @@
 3 MEDI book
 1 _UID A8BBA6FBDBCA53AE9394C9C04D6EC1E0B690
 0 @S119@ SOUR
-1 TITL PR Sonseca baptisms 1818-1842
+1 TITL Parroquia de Sonseca, bautismos 1818-1842
 1 ABBR PR Sons Bap 1818-42
 1 AUTH Parish of Sonseca
 1 DATA
@@ -24010,7 +24010,7 @@
 3 MEDI book
 1 _UID 777B289E53855551BE8F5EC700FCECEC7C49
 0 @S120@ SOUR
-1 TITL PR Sonseca baptisms 1843-1882
+1 TITL Parroquia de Sonseca, bautismos 1843-1882
 1 ABBR PR Sons Bap 1843-82
 1 AUTH Parish of Sonseca
 1 DATA
@@ -24022,7 +24022,7 @@
 3 MEDI book
 1 _UID 2B4E57646F88525B8A59F89DB845F16FAD2B
 0 @S121@ SOUR
-1 TITL PR Sonseca marriages 1844-1882
+1 TITL Parroquia de Sonseca, matrimonios 1844-1882
 1 ABBR PR Sons Mar 1844-82
 1 AUTH Parish of Sonseca
 1 DATA
@@ -24034,7 +24034,7 @@
 3 MEDI book
 1 _UID AB38DCD2B0185B56A0BD8D7BEBA56979E14C
 0 @S122@ SOUR
-1 TITL PR Sonseca burials 1790-1819
+1 TITL Parroquia de Sonseca, defunciones 1790-1819
 1 ABBR PR Sons Bur 1790-19
 1 AUTH Parish of Sonseca
 1 DATA
@@ -24046,7 +24046,7 @@
 3 MEDI book
 1 _UID CE1C64B853415AE5B18D27E04F3C0906B849
 0 @S123@ SOUR
-1 TITL PR Sonseca burials 1820-1844
+1 TITL Parroquia de Sonseca, defunciones 1820-1844
 1 ABBR PR Sons Bur 1820-44
 1 AUTH Parish of Sonseca
 1 DATA
@@ -24058,7 +24058,7 @@
 3 MEDI book
 1 _UID EA7599FCC4265A738EA8092D49AD6B51C977
 0 @S124@ SOUR
-1 TITL PR Sonseca burials 1845-1889
+1 TITL Parroquia de Sonseca, defunciones 1845-1889
 1 ABBR PR Sons Bur 1845-89
 1 AUTH Parish of Sonseca
 1 DATA
@@ -24070,7 +24070,7 @@
 3 MEDI book
 1 _UID 4E1D0AA8C6E3565BA9A2C54BA47CAFA2430E
 0 @S125@ SOUR
-1 TITL PR Sigüenza baptisms 1805-1830
+1 TITL Parroquia de Sigüenza, bautismos 1805-1830
 1 AUTH Parish of Sigüenza
 1 DATA
 2 EVEN BIRT, CHR
@@ -24082,7 +24082,7 @@
 3 MEDI book
 1 _UID 707FD975119B5CB8A5C3E8444AB8883A55A0
 0 @S126@ SOUR
-1 TITL PR Sigüenza baptisms 1831-1854
+1 TITL Parroquia de Sigüenza, bautismos 1831-1854
 1 AUTH Parish of Sigüenza
 1 DATA
 2 EVEN BIRT, CHR
@@ -24094,7 +24094,7 @@
 3 MEDI book
 1 _UID 535B75889B3956E78CD0AF797EA1FA79D2D4
 0 @S127@ SOUR
-1 TITL PR Sigüenza baptisms 1855-1893
+1 TITL Parroquia de Sigüenza, bautismos 1855-1893
 1 AUTH Parish of Sigüenza
 1 DATA
 2 EVEN BIRT, CHR
@@ -24106,7 +24106,7 @@
 3 MEDI book
 1 _UID 8CE8CF27D6B95C5085B41DBA2671BA41470C
 0 @S128@ SOUR
-1 TITL PR Sigüenza marriages 1805-1827
+1 TITL Parroquia de Sigüenza, matrimonios 1805-1827
 1 AUTH Parish of Sigüenza
 1 DATA
 2 EVEN MARR
@@ -24118,7 +24118,7 @@
 3 MEDI book
 1 _UID AABA60DD455950F7A97D8B01A769F2629CF4
 0 @S129@ SOUR
-1 TITL PR Sigüenza marriages 1828-1850
+1 TITL Parroquia de Sigüenza, matrimonios 1828-1850
 1 AUTH Parish of Sigüenza
 1 DATA
 2 EVEN MARR
@@ -24130,7 +24130,7 @@
 3 MEDI book
 1 _UID AAF5B17692A85B9E843B9A78B57A46EE2D40
 0 @S130@ SOUR
-1 TITL PR Sigüenza marriages 1851-1936
+1 TITL Parroquia de Sigüenza, matrimonios 1851-1936
 1 AUTH Parish of Sigüenza
 1 DATA
 2 EVEN MARR
@@ -24142,7 +24142,7 @@
 3 MEDI book
 1 _UID 063A0265AC035CB687637646F6C3176240F2
 0 @S131@ SOUR
-1 TITL PR Sigüenza burials 1805-1826
+1 TITL Parroquia de Sigüenza, defunciones 1805-1826
 1 AUTH Parish of Sigüenza
 1 DATA
 2 EVEN DEAT, BURI
@@ -24154,7 +24154,7 @@
 3 MEDI book
 1 _UID FC1A545BAFF65DF18C573B3FEB96CF5EC326
 0 @S132@ SOUR
-1 TITL PR Sigüenza burials 1827-1851
+1 TITL Parroquia de Sigüenza, defunciones 1827-1851
 1 AUTH Parish of Sigüenza
 1 DATA
 2 EVEN DEAT, BURI
@@ -24166,7 +24166,7 @@
 3 MEDI book
 1 _UID F5A9905744EF54FFA3E8B2079790177401A3
 0 @S133@ SOUR
-1 TITL PR Sigüenza burials 1852-1885
+1 TITL Parroquia de Sigüenza, defunciones 1852-1885
 1 AUTH Parish of Sigüenza
 1 DATA
 2 EVEN DEAT, BURI
@@ -24178,7 +24178,7 @@
 3 MEDI book
 1 _UID 803986F9BDBA5833918FE9F277CDBDD20895
 0 @S134@ SOUR
-1 TITL PR Cuenca RC baptisms 1808-1827
+1 TITL Parroquia de Cuenca, bautismos 1808-1827
 1 AUTH Roman Catholic mission of Cuenca
 1 DATA
 2 EVEN BIRT, CHR
@@ -24190,7 +24190,7 @@
 1 NOTE Original title: Liber baptizatorum; entries in Latin.
 1 _UID DF6176B001D653188D680D33BCE49999AF4B
 0 @S135@ SOUR
-1 TITL PR Cuenca RC baptisms 1828-1853
+1 TITL Parroquia de Cuenca, bautismos 1828-1853
 1 AUTH Roman Catholic mission of Cuenca
 1 DATA
 2 EVEN BIRT, CHR
@@ -24202,7 +24202,7 @@
 1 NOTE Original title: Liber baptizatorum; entries in Latin.
 1 _UID FDDB23FD8B415ACBB93C375AEDD1A4EFC034
 0 @S136@ SOUR
-1 TITL PR Cuenca RC marriages 1833-1854
+1 TITL Parroquia de Cuenca, matrimonios 1833-1854
 1 AUTH Roman Catholic mission of Cuenca
 1 DATA
 2 EVEN MARR
@@ -24214,7 +24214,7 @@
 1 NOTE Original title: Liber copulatorum; entries in Latin.
 1 _UID 70935137C2E25950B840DEF5594517FB53C7
 0 @S137@ SOUR
-1 TITL PR Cuenca RC marriages 1855-1886
+1 TITL Parroquia de Cuenca, matrimonios 1855-1886
 1 AUTH Roman Catholic mission of Cuenca
 1 DATA
 2 EVEN MARR
@@ -24226,7 +24226,7 @@
 1 NOTE Original title: Liber copulatorum; entries in Latin.
 1 _UID 578B49AD818C5F3A9C692690254AB099F10A
 0 @S138@ SOUR
-1 TITL PR Cuenca RC burials 1836-1864
+1 TITL Parroquia de Cuenca, defunciones 1836-1864
 1 AUTH Roman Catholic mission of Cuenca
 1 DATA
 2 EVEN DEAT, BURI
@@ -24238,7 +24238,7 @@
 1 NOTE Original title: Liber defunctorum; entries in Latin.
 1 _UID FD522EAAE48A590CBE17694EDBA396019B57
 0 @S139@ SOUR
-1 TITL PR Cuenca RC burials 1865-1900
+1 TITL Parroquia de Cuenca, defunciones 1865-1900
 1 AUTH Roman Catholic mission of Cuenca
 1 DATA
 2 EVEN DEAT, BURI
@@ -24250,7 +24250,7 @@
 1 NOTE Original title: Liber defunctorum; entries in Latin.
 1 _UID 79EAF59290045C058F86728CF3E68FD12BBE
 0 @S140@ SOUR
-1 TITL PR Ávila marriages 1792-1811
+1 TITL Parroquia de Ávila, matrimonios 1792-1811
 1 ABBR PR Ávil Mar 1792-11
 1 AUTH Parish of Ávila
 1 DATA
@@ -24262,7 +24262,7 @@
 3 MEDI book
 1 _UID 9DE3DC0F1F3850A59603592F7FE4695BFF4C
 0 @S141@ SOUR
-1 TITL PR Calera y Chozas baptisms 1794-1820
+1 TITL Parroquia de Calera y Chozas, bautismos 1794-1820
 1 AUTH Parish of Calera y Chozas
 1 DATA
 2 EVEN BIRT, CHR
@@ -24276,7 +24276,7 @@
 3 MEDI electronic
 1 _UID 7D5DE8CF41D6580B90DD94A289ED1CD313AA
 0 @S142@ SOUR
-1 TITL PR Calera y Chozas baptisms 1821-1842
+1 TITL Parroquia de Calera y Chozas, bautismos 1821-1842
 1 AUTH Parish of Calera y Chozas
 1 DATA
 2 EVEN BIRT, CHR
@@ -24290,7 +24290,7 @@
 3 MEDI electronic
 1 _UID 620849F945DE5A229BA5C08DDC44CD36FB5F
 0 @S143@ SOUR
-1 TITL PR Calera y Chozas baptisms 1843-1883
+1 TITL Parroquia de Calera y Chozas, bautismos 1843-1883
 1 AUTH Parish of Calera y Chozas
 1 DATA
 2 EVEN BIRT, CHR
@@ -24304,7 +24304,7 @@
 3 MEDI electronic
 1 _UID 0DCAE70220165218BC7B95CDCD1F42E80F99
 0 @S144@ SOUR
-1 TITL PR Calera y Chozas marriages 1794-1825
+1 TITL Parroquia de Calera y Chozas, matrimonios 1794-1825
 1 AUTH Parish of Calera y Chozas
 1 DATA
 2 EVEN MARR
@@ -24318,7 +24318,7 @@
 3 MEDI electronic
 1 _UID BDC467B87FB658CFB32B7B862C1B6A25B102
 0 @S145@ SOUR
-1 TITL PR Calera y Chozas marriages 1826-1846
+1 TITL Parroquia de Calera y Chozas, matrimonios 1826-1846
 1 AUTH Parish of Calera y Chozas
 1 DATA
 2 EVEN MARR
@@ -24332,7 +24332,7 @@
 3 MEDI electronic
 1 _UID 6AC28A20AC075F65BD7865E6EDA3770FE370
 0 @S146@ SOUR
-1 TITL PR Calera y Chozas burials 1794-1821
+1 TITL Parroquia de Calera y Chozas, defunciones 1794-1821
 1 AUTH Parish of Calera y Chozas
 1 DATA
 2 EVEN DEAT, BURI
@@ -24346,7 +24346,7 @@
 3 MEDI electronic
 1 _UID BA43DE2DAD3C5753B96BD3AFA516A02CC84F
 0 @S147@ SOUR
-1 TITL PR Calera y Chozas burials 1822-1844
+1 TITL Parroquia de Calera y Chozas, defunciones 1822-1844
 1 AUTH Parish of Calera y Chozas
 1 DATA
 2 EVEN DEAT, BURI
@@ -24360,7 +24360,7 @@
 3 MEDI electronic
 1 _UID 18B597A187FE5244AB7DC8CA71DF100E4854
 0 @S148@ SOUR
-1 TITL PR Calera y Chozas burials 1845-1900
+1 TITL Parroquia de Calera y Chozas, defunciones 1845-1900
 1 AUTH Parish of Calera y Chozas
 1 DATA
 2 EVEN DEAT, BURI
@@ -24374,7 +24374,7 @@
 3 MEDI electronic
 1 _UID BBE5A493CC7E5AE7BA8EB3CEC88C3C813CCE
 0 @S149@ SOUR
-1 TITL PR Talavera de la Reina baptisms 1794-1820
+1 TITL Parroquia de Talavera de la Reina, bautismos 1794-1820
 1 AUTH Parish of Talavera de la Reina
 1 DATA
 2 EVEN BIRT, CHR
@@ -24388,7 +24388,7 @@
 3 MEDI electronic
 1 _UID 555F70252883563C8F3DA1B3D01D0817B201
 0 @S150@ SOUR
-1 TITL PR Talavera de la Reina baptisms 1821-1844
+1 TITL Parroquia de Talavera de la Reina, bautismos 1821-1844
 1 AUTH Parish of Talavera de la Reina
 1 DATA
 2 EVEN BIRT, CHR
@@ -24402,7 +24402,7 @@
 3 MEDI electronic
 1 _UID 7DFE34442D6D53D988CD7B79768895F1864D
 0 @S151@ SOUR
-1 TITL PR Talavera de la Reina baptisms 1845-1887
+1 TITL Parroquia de Talavera de la Reina, bautismos 1845-1887
 1 AUTH Parish of Talavera de la Reina
 1 DATA
 2 EVEN BIRT, CHR
@@ -24416,7 +24416,7 @@
 3 MEDI electronic
 1 _UID EBA931E6B10D5025BB94D28BC3C79611BB60
 0 @S152@ SOUR
-1 TITL PR Talavera de la Reina marriages 1794-1823
+1 TITL Parroquia de Talavera de la Reina, matrimonios 1794-1823
 1 AUTH Parish of Talavera de la Reina
 1 DATA
 2 EVEN MARR
@@ -24430,7 +24430,7 @@
 3 MEDI electronic
 1 _UID 2B84F1DCE3465564B123EA33AFB0B7D03544
 0 @S153@ SOUR
-1 TITL PR Talavera de la Reina marriages 1824-1848
+1 TITL Parroquia de Talavera de la Reina, matrimonios 1824-1848
 1 AUTH Parish of Talavera de la Reina
 1 DATA
 2 EVEN MARR
@@ -24444,7 +24444,7 @@
 3 MEDI electronic
 1 _UID 3CBA4339E74058489AF58500523B282D2FD8
 0 @S154@ SOUR
-1 TITL PR Talavera de la Reina marriages 1849-1936
+1 TITL Parroquia de Talavera de la Reina, matrimonios 1849-1936
 1 AUTH Parish of Talavera de la Reina
 1 DATA
 2 EVEN MARR
@@ -24458,7 +24458,7 @@
 3 MEDI electronic
 1 _UID E5FB32A4C43D52EA9DCBF5AEB04A799D0E18
 0 @S155@ SOUR
-1 TITL PR Talavera de la Reina burials 1821-1840
+1 TITL Parroquia de Talavera de la Reina, defunciones 1821-1840
 1 AUTH Parish of Talavera de la Reina
 1 DATA
 2 EVEN DEAT, BURI
@@ -24472,7 +24472,7 @@
 3 MEDI electronic
 1 _UID 460E91D9C2745F35BA667C223617706F7264
 0 @S156@ SOUR
-1 TITL PR Talavera de la Reina burials 1841-1881
+1 TITL Parroquia de Talavera de la Reina, defunciones 1841-1881
 1 AUTH Parish of Talavera de la Reina
 1 DATA
 2 EVEN DEAT, BURI
@@ -24486,7 +24486,7 @@
 3 MEDI electronic
 1 _UID 2213F99B86EB50C8B1630F81382840871DBE
 0 @S157@ SOUR
-1 TITL PR Burguillos de Toledo marriages 1793-1814
+1 TITL Parroquia de Burguillos de Toledo, matrimonios 1793-1814
 1 ABBR PR Burg Mar 1793-14
 1 AUTH Parish of Burguillos de Toledo
 1 DATA
@@ -24498,7 +24498,7 @@
 3 MEDI book
 1 _UID 757238C727645A1295A597851BA03A093186
 0 @S158@ SOUR
-1 TITL PR Nambroca baptisms 1807-1826
+1 TITL Parroquia de Nambroca, bautismos 1807-1826
 1 ABBR PR Namb Bap 1807-26
 1 AUTH Parish of Nambroca
 1 DATA
@@ -24510,7 +24510,7 @@
 3 MEDI book
 1 _UID 5C3695DEF7CB55B9B5FB9F1A96B85A462CB1
 0 @S159@ SOUR
-1 TITL PR Nambroca burials 1807-1834
+1 TITL Parroquia de Nambroca, defunciones 1807-1834
 1 ABBR PR Namb Bur 1807-34
 1 AUTH Parish of Nambroca
 1 DATA
@@ -24522,7 +24522,7 @@
 3 MEDI book
 1 _UID 9FE67FCAFD7E573486D133F8DD0C6FEE9C73
 0 @S160@ SOUR
-1 TITL PR Nambroca burials 1835-1863
+1 TITL Parroquia de Nambroca, defunciones 1835-1863
 1 ABBR PR Namb Bur 1835-63
 1 AUTH Parish of Nambroca
 1 DATA
@@ -24534,7 +24534,7 @@
 3 MEDI book
 1 _UID 176A1B2DE4B251A6B6223FB0FD115BAC32D0
 0 @S161@ SOUR
-1 TITL PR Nambroca burials 1864-1899
+1 TITL Parroquia de Nambroca, defunciones 1864-1899
 1 ABBR PR Namb Bur 1864-99
 1 AUTH Parish of Nambroca
 1 DATA
@@ -24546,7 +24546,7 @@
 3 MEDI book
 1 _UID A90B4D8768A65FB3BFD7DA1160A41F9BE7D8
 0 @S162@ SOUR
-1 TITL CR Imón births 1917-
+1 TITL Registro Civil de Imón, nacimientos 1917-
 1 AUTH Register Office Imón
 1 DATA
 2 EVEN BIRT
@@ -24556,7 +24556,7 @@
 1 NOTE Register still held by the register office; entries are issued as certified copies only.
 1 _UID 8B90949A19F15FA6913BEC482B5EBBBB5729
 0 @S163@ SOUR
-1 TITL CR Oropesa births 1874-1916
+1 TITL Registro Civil de Oropesa, nacimientos 1874-1916
 1 AUTH Register Office Oropesa
 1 DATA
 2 EVEN BIRT
@@ -24566,7 +24566,7 @@
 2 CALN Register Office Oropesa, B 1874–1916
 1 _UID 176B34258D79594F86AE8952C3B0CF09E303
 0 @S164@ SOUR
-1 TITL CR Olías del Rey births 1874-1916
+1 TITL Registro Civil de Olías del Rey, nacimientos 1874-1916
 1 AUTH Register Office Olías del Rey
 1 DATA
 2 EVEN BIRT
@@ -24576,7 +24576,7 @@
 2 CALN Register Office Olías del Rey, B 1874–1916
 1 _UID 0E5E0EE739535A0FBA7D6C69A9103B4AA08D
 0 @S165@ SOUR
-1 TITL CR Olías del Rey births 1917-
+1 TITL Registro Civil de Olías del Rey, nacimientos 1917-
 1 AUTH Register Office Olías del Rey
 1 DATA
 2 EVEN BIRT
@@ -24586,7 +24586,7 @@
 1 NOTE Register still held by the register office; entries are issued as certified copies only.
 1 _UID 6A5D3838C6BF50A6A51FEAE3601364415B1C
 0 @S166@ SOUR
-1 TITL CR Olías del Rey marriages 1874-1946
+1 TITL Registro Civil de Olías del Rey, matrimonios 1874-1946
 1 AUTH Register Office Olías del Rey
 1 DATA
 2 EVEN MARR
@@ -24596,7 +24596,7 @@
 2 CALN Register Office Olías del Rey, M 1874–1946
 1 _UID 46A069B4FF8559368F29A0FC9B4B42D06291
 0 @S167@ SOUR
-1 TITL CR El Puente del Arzobispo births 1874-1916
+1 TITL Registro Civil de El Puente del Arzobispo, nacimientos 1874-1916
 1 AUTH Register Office El Puente del Arzobispo
 1 DATA
 2 EVEN BIRT
@@ -24606,7 +24606,7 @@
 2 CALN Register Office El Puente del Arzobispo, B 1874–1916
 1 _UID F34DAEA3C67157398BE2CCD7CE308C5648BF
 0 @S168@ SOUR
-1 TITL CR El Puente del Arzobispo births 1917-
+1 TITL Registro Civil de El Puente del Arzobispo, nacimientos 1917-
 1 AUTH Register Office El Puente del Arzobispo
 1 DATA
 2 EVEN BIRT
@@ -24616,7 +24616,7 @@
 1 NOTE Register still held by the register office; entries are issued as certified copies only.
 1 _UID EF9BF6B83FCA5508A71D405F61B24CCD2D6A
 0 @S169@ SOUR
-1 TITL CR El Puente del Arzobispo marriages 1874-1946
+1 TITL Registro Civil de El Puente del Arzobispo, matrimonios 1874-1946
 1 AUTH Register Office El Puente del Arzobispo
 1 DATA
 2 EVEN MARR
@@ -24626,7 +24626,7 @@
 2 CALN Register Office El Puente del Arzobispo, M 1874–1946
 1 _UID 48177B39AC7E5B468D7A4C5537E319D38CAF
 0 @S170@ SOUR
-1 TITL CR El Puente del Arzobispo marriages 1947-
+1 TITL Registro Civil de El Puente del Arzobispo, matrimonios 1947-
 1 AUTH Register Office El Puente del Arzobispo
 1 DATA
 2 EVEN MARR
@@ -24636,7 +24636,7 @@
 1 NOTE Register still held by the register office; entries are issued as certified copies only.
 1 _UID D8A90F60CD935F4DB2157A9D752F987A908C
 0 @S171@ SOUR
-1 TITL CR Valladolid marriages 1947-
+1 TITL Registro Civil de Valladolid, matrimonios 1947-
 1 AUTH Register Office Valladolid
 1 DATA
 2 EVEN MARR
@@ -24646,7 +24646,7 @@
 1 NOTE Register still held by the register office; entries are issued as certified copies only.
 1 _UID 79973F7CBD975384BAAEABF4BA456E38A285
 0 @S172@ SOUR
-1 TITL CR Valladolid deaths 1876-1996
+1 TITL Registro Civil de Valladolid, defunciones 1876-1996
 1 AUTH Register Office Valladolid
 1 DATA
 2 EVEN DEAT
@@ -24656,7 +24656,7 @@
 2 CALN Register Office Valladolid, D 1876–1996
 1 _UID 87160947BBE05082AFC19B2C384467F36793
 0 @S173@ SOUR
-1 TITL CR Valladolid deaths 1997-
+1 TITL Registro Civil de Valladolid, defunciones 1997-
 1 AUTH Register Office Valladolid
 1 DATA
 2 EVEN DEAT
@@ -24666,7 +24666,7 @@
 1 NOTE Register still held by the register office; entries are issued as certified copies only.
 1 _UID 94B59F8CA93D5C0DB9C3C2EF08BDBDB7291D
 0 @S174@ SOUR
-1 TITL CR Toledo births 1874-1916
+1 TITL Registro Civil de Toledo, nacimientos 1874-1916
 1 AUTH Register Office Toledo
 1 DATA
 2 EVEN BIRT
@@ -24676,7 +24676,7 @@
 2 CALN Register Office Toledo, B 1874–1916
 1 _UID 419758A87D245734B8133B48EC5001EF7E83
 0 @S175@ SOUR
-1 TITL CR Toledo births 1917-
+1 TITL Registro Civil de Toledo, nacimientos 1917-
 1 AUTH Register Office Toledo
 1 DATA
 2 EVEN BIRT
@@ -24686,7 +24686,7 @@
 1 NOTE Register still held by the register office; entries are issued as certified copies only.
 1 _UID 379EE4269E56542F8BFB431216D7AC18E28F
 0 @S176@ SOUR
-1 TITL CR Atienza births 1917-
+1 TITL Registro Civil de Atienza, nacimientos 1917-
 1 AUTH Register Office Atienza
 1 DATA
 2 EVEN BIRT
@@ -24696,7 +24696,7 @@
 1 NOTE Register still held by the register office; entries are issued as certified copies only.
 1 _UID BBFC84A7E8FF59FD9D9CED21BC21C83D48DA
 0 @S177@ SOUR
-1 TITL CR Guadalupe births 1917-
+1 TITL Registro Civil de Guadalupe, nacimientos 1917-
 1 AUTH Register Office Guadalupe
 1 DATA
 2 EVEN BIRT
@@ -24706,7 +24706,7 @@
 1 NOTE Register still held by the register office; entries are issued as certified copies only.
 1 _UID 18316730F28E53E095AE8C7D7569628FAE86
 0 @S178@ SOUR
-1 TITL CR Bargas births 1874-1916
+1 TITL Registro Civil de Bargas, nacimientos 1874-1916
 1 AUTH Register Office Bargas
 1 DATA
 2 EVEN BIRT
@@ -24716,7 +24716,7 @@
 2 CALN Register Office Bargas, B 1874–1916
 1 _UID 9F23AED7E157572CAC398D22DA7EE0AB79DB
 0 @S179@ SOUR
-1 TITL CR Bargas births 1917-
+1 TITL Registro Civil de Bargas, nacimientos 1917-
 1 AUTH Register Office Bargas
 1 DATA
 2 EVEN BIRT
@@ -24726,7 +24726,7 @@
 1 NOTE Register still held by the register office; entries are issued as certified copies only.
 1 _UID B395F855F05F55DAA523881C4AC06B574B8B
 0 @S180@ SOUR
-1 TITL CR Bargas marriages 1874-1946
+1 TITL Registro Civil de Bargas, matrimonios 1874-1946
 1 AUTH Register Office Bargas
 1 DATA
 2 EVEN MARR
@@ -24736,7 +24736,7 @@
 2 CALN Register Office Bargas, M 1874–1946
 1 _UID 44559D577D77538C9D27CCFDCE736E993517
 0 @S181@ SOUR
-1 TITL CR Bargas marriages 1947-
+1 TITL Registro Civil de Bargas, matrimonios 1947-
 1 AUTH Register Office Bargas
 1 DATA
 2 EVEN MARR
@@ -24746,7 +24746,7 @@
 1 NOTE Register still held by the register office; entries are issued as certified copies only.
 1 _UID B4626A7A79ED585EADD45A3C2EE5C81C2424
 0 @S182@ SOUR
-1 TITL CR Bargas deaths 1997-
+1 TITL Registro Civil de Bargas, defunciones 1997-
 1 AUTH Register Office Bargas
 1 DATA
 2 EVEN DEAT
@@ -24756,7 +24756,7 @@
 1 NOTE Register still held by the register office; entries are issued as certified copies only.
 1 _UID 26129248711A5B32A2E3173904C46F306622
 0 @S183@ SOUR
-1 TITL CR Barcelona marriages 1947-
+1 TITL Registro Civil de Barcelona, matrimonios 1947-
 1 AUTH Register Office Barcelona
 1 DATA
 2 EVEN MARR
@@ -24766,7 +24766,7 @@
 1 NOTE Register still held by the register office; entries are issued as certified copies only.
 1 _UID 21BBEBB850E55247A403EBD4BB9F64C435B1
 0 @S184@ SOUR
-1 TITL CR Barcelona deaths 1866-1996
+1 TITL Registro Civil de Barcelona, defunciones 1866-1996
 1 AUTH Register Office Barcelona
 1 DATA
 2 EVEN DEAT
@@ -24776,7 +24776,7 @@
 2 CALN Register Office Barcelona, D 1866–1996
 1 _UID 386993C900595187A508D95736A075BE142B
 0 @S185@ SOUR
-1 TITL CR Barcelona deaths 1997-
+1 TITL Registro Civil de Barcelona, defunciones 1997-
 1 AUTH Register Office Barcelona
 1 DATA
 2 EVEN DEAT
@@ -24786,7 +24786,7 @@
 1 NOTE Register still held by the register office; entries are issued as certified copies only.
 1 _UID C0E0B2F4D18D59839F747E4AFDED7F490DBC
 0 @S186@ SOUR
-1 TITL CR Madrid marriages 1947-
+1 TITL Registro Civil de Madrid, matrimonios 1947-
 1 AUTH Register Office Madrid
 1 DATA
 2 EVEN MARR
@@ -24796,7 +24796,7 @@
 1 NOTE Register still held by the register office; entries are issued as certified copies only.
 1 _UID 09909E0FE860596AA1BF8C9CE61D114A378B
 0 @S187@ SOUR
-1 TITL CR Madrid deaths 1874-1996
+1 TITL Registro Civil de Madrid, defunciones 1874-1996
 1 AUTH Register Office Madrid
 1 DATA
 2 EVEN DEAT
@@ -24806,7 +24806,7 @@
 2 CALN Register Office Madrid, D 1874–1996
 1 _UID 3B9D722BBA51515884CC9021993BB09A488B
 0 @S188@ SOUR
-1 TITL CR Madrid deaths 1997-
+1 TITL Registro Civil de Madrid, defunciones 1997-
 1 AUTH Register Office Madrid
 1 DATA
 2 EVEN DEAT
@@ -24816,7 +24816,7 @@
 1 NOTE Register still held by the register office; entries are issued as certified copies only.
 1 _UID B610D1276DBF5BC6B97384936CD73037F83E
 0 @S189@ SOUR
-1 TITL CR Sonseca births 1874-1916
+1 TITL Registro Civil de Sonseca, nacimientos 1874-1916
 1 AUTH Register Office Sonseca
 1 DATA
 2 EVEN BIRT
@@ -24826,7 +24826,7 @@
 2 CALN Register Office Sonseca, B 1874–1916
 1 _UID 9F38DAD715AC5E5AADC4DECFBC84978E8480
 0 @S190@ SOUR
-1 TITL CR Sonseca births 1917-
+1 TITL Registro Civil de Sonseca, nacimientos 1917-
 1 AUTH Register Office Sonseca
 1 DATA
 2 EVEN BIRT
@@ -24836,7 +24836,7 @@
 1 NOTE Register still held by the register office; entries are issued as certified copies only.
 1 _UID 708DA4055C2E5B72973A5AA9A09B3C337B09
 0 @S191@ SOUR
-1 TITL CR Sonseca marriages 1874-1946
+1 TITL Registro Civil de Sonseca, matrimonios 1874-1946
 1 AUTH Register Office Sonseca
 1 DATA
 2 EVEN MARR
@@ -24846,7 +24846,7 @@
 2 CALN Register Office Sonseca, M 1874–1946
 1 _UID 41064F3831A252598129D0218230008B24FA
 0 @S192@ SOUR
-1 TITL CR Sigüenza births 1874-1916
+1 TITL Registro Civil de Sigüenza, nacimientos 1874-1916
 1 AUTH Register Office Sigüenza
 1 DATA
 2 EVEN BIRT
@@ -24856,7 +24856,7 @@
 2 CALN Register Office Sigüenza, B 1874–1916
 1 _UID E27C3C16F44F5175B499ECB6C3CB9C2F019F
 0 @S193@ SOUR
-1 TITL CR Sigüenza births 1917-
+1 TITL Registro Civil de Sigüenza, nacimientos 1917-
 1 AUTH Register Office Sigüenza
 1 DATA
 2 EVEN BIRT
@@ -24866,7 +24866,7 @@
 1 NOTE Register still held by the register office; entries are issued as certified copies only.
 1 _UID F9C003A248E05B7BBE391600A50803415A0B
 0 @S194@ SOUR
-1 TITL CR Sigüenza marriages 1874-1946
+1 TITL Registro Civil de Sigüenza, matrimonios 1874-1946
 1 AUTH Register Office Sigüenza
 1 DATA
 2 EVEN MARR
@@ -24876,7 +24876,7 @@
 2 CALN Register Office Sigüenza, M 1874–1946
 1 _UID 4A84C8FBA686555DBFAF3EF50ED415858C8D
 0 @S195@ SOUR
-1 TITL CR Sigüenza marriages 1947-
+1 TITL Registro Civil de Sigüenza, matrimonios 1947-
 1 AUTH Register Office Sigüenza
 1 DATA
 2 EVEN MARR
@@ -24886,7 +24886,7 @@
 1 NOTE Register still held by the register office; entries are issued as certified copies only.
 1 _UID 953041D107155289BCDF2C9982C1315BFD91
 0 @S196@ SOUR
-1 TITL CR Sigüenza deaths 1997-
+1 TITL Registro Civil de Sigüenza, defunciones 1997-
 1 AUTH Register Office Sigüenza
 1 DATA
 2 EVEN DEAT
@@ -24896,7 +24896,7 @@
 1 NOTE Register still held by the register office; entries are issued as certified copies only.
 1 _UID BCB3E35C00DB5095B80999D9C28B843DAFD9
 0 @S197@ SOUR
-1 TITL CR Talavera de la Reina births 1874-1916
+1 TITL Registro Civil de Talavera de la Reina, nacimientos 1874-1916
 1 AUTH Register Office Talavera de la Reina
 1 DATA
 2 EVEN BIRT
@@ -24906,7 +24906,7 @@
 2 CALN Register Office Talavera de la Reina, B 1874–1916
 1 _UID F611D64F6C5852F3941CD86A513AFF4AFB6D
 0 @S198@ SOUR
-1 TITL CR Talavera de la Reina births 1917-
+1 TITL Registro Civil de Talavera de la Reina, nacimientos 1917-
 1 AUTH Register Office Talavera de la Reina
 1 DATA
 2 EVEN BIRT
@@ -24916,7 +24916,7 @@
 1 NOTE Register still held by the register office; entries are issued as certified copies only.
 1 _UID 0BBB35223A5956EFADA355FF6E670F17948B
 0 @S199@ SOUR
-1 TITL CR Talavera de la Reina marriages 1874-1946
+1 TITL Registro Civil de Talavera de la Reina, matrimonios 1874-1946
 1 AUTH Register Office Talavera de la Reina
 1 DATA
 2 EVEN MARR
@@ -24926,7 +24926,7 @@
 2 CALN Register Office Talavera de la Reina, M 1874–1946
 1 _UID 96F8FE1E8E0D50A29D88A32ABAA74CA076B4
 0 @S200@ SOUR
-1 TITL CR Talavera de la Reina marriages 1947-
+1 TITL Registro Civil de Talavera de la Reina, matrimonios 1947-
 1 AUTH Register Office Talavera de la Reina
 1 DATA
 2 EVEN MARR
@@ -24936,7 +24936,7 @@
 1 NOTE Register still held by the register office; entries are issued as certified copies only.
 1 _UID 41BCC2469A745C2D8214DD85C98A681665AA
 0 @S201@ SOUR
-1 TITL CR Talavera de la Reina deaths 1997-
+1 TITL Registro Civil de Talavera de la Reina, defunciones 1997-
 1 AUTH Register Office Talavera de la Reina
 1 DATA
 2 EVEN DEAT
@@ -24946,7 +24946,7 @@
 1 NOTE Register still held by the register office; entries are issued as certified copies only.
 1 _UID 752C65BDA88153A8BFE74BAAC7E3006B9721
 0 @S202@ SOUR
-1 TITL CR Burguillos de Toledo births 1917-
+1 TITL Registro Civil de Burguillos de Toledo, nacimientos 1917-
 1 AUTH Register Office Burguillos de Toledo
 1 DATA
 2 EVEN BIRT
@@ -24956,8 +24956,8 @@
 1 NOTE Register still held by the register office; entries are issued as certified copies only.
 1 _UID 27CCCCF0A6C6578AAE572CB6B90D4F463E9C
 0 @S203@ SOUR
-1 TITL Navarro family collection of certificates
-1 AUTH various register offices and parishes
+1 TITL Documentos de la familia Navarro
+1 AUTH Varios registros civiles y parroquias
 1 DATA
 2 EVEN BIRT, MARR, DEAT
 3 DATE FROM 1924 TO 2021
@@ -24965,7 +24965,7 @@
 1 NOTE Original certificates and family record books in the family's possession.
 1 _UID 32A8C75210B5556E8C05D604F2141CA0A832
 0 @S204@ SOUR
-1 TITL PR Bargas confirmations 1830-1900
+1 TITL Parroquia de Bargas, confirmaciones 1830-1900
 1 AUTH Parish of Bargas
 1 REPO @R10@
 2 CALN PR Bargas No. 11
@@ -24973,7 +24973,7 @@
 1 NOTE Not yet evaluated (test case "source without citation").
 1 _UID 67CAED5FD37259BE88022593D1270FA4C687
 0 @R1@ REPO
-1 NAME Navarro family papers
+1 NAME Archivo de la familia Navarro
 1 ADDR Madrid
 2 CITY Madrid
 2 CTRY England
@@ -25977,7 +25977,7 @@
 1 FILE hochzeit-1924.jpg
 2 FORM jpg
 3 TYPE photo
-2 TITL Wedding of Enrique and Ana, 1924
+2 TITL Boda de Enrique y Ana, 1924
 1 NOTE Positions from left to right
 2 CONT back: unknown, Luis Robles, Asunción Reyes, Jorge Ortega, Felisa Benítez, Carmelo Bermejo, Fermín López, Marta Cortés
 2 CONT middle: Dorotea López, Isidro Bartolomé, Guillermina Durán, Juan Ortega, Guillermo Nieves (witness), Vicente Robles, Guillermo Robles, Octavio Benítez

@@ -1,4 +1,4 @@
-"""Tabellen für die niederländische Fassung des Demo-Stammbaums: Familie Verbeek aus Deventer (Stufe 1, nicht veröffentlicht).
+"""Tabellen für die niederländische Fassung des Demo-Stammbaums: Familie Verbeek aus Deventer (Stufe 2, nicht veröffentlicht).
 
 Namen, Orte, Berufe, Konfession und Todesursachen sind übersetzt. Texte, Quellenmuster und die amerikanischen
 Zusätze kommen aus der englischen Fassung (BASIS = 'en'). Hendrik Verbeek, Anna Roskam, Willem, Karel Verbeek,
@@ -29,7 +29,7 @@ NACHNAMEN = {
     "Harms": "Harmsen", "Garbers": "Gerritsen", "Ohlhoff": "Olthof", "Lüders": "Lubbers", "Kleine": "Klein Gunnewiek",
     "Voss": "Vos", "Rathmann": "Rademaker", "Wittkopf": "Witteveen", "Behnke": "Beumer", "Marquardt": "Markvoort",
     "Winkelmann": "Winkels", "Wulf": "Wolters", "Hinrichs": "Hendriks", "Pohlmann": "Pol", "Plate": "Plas",
-    "Hartmann": "Hartgers", "Müller": "Molenaar", "Jürgens": "Jurriëns", "Drewes": "Dreijer", "Meinecke": "Meinders",
+    "Hartmann": "Hartgers", "Müller": "Molenaar", "Jürgens": "Jurriens", "Drewes": "Dreijer", "Meinecke": "Meinders",
     "Bruns": "Bruins", "Ebeling": "Ebbekink", "Marwede": "Marsman", "Behrens": "Berends", "Brandes": "Brand",
     "Gerdau": "Gerding", "Rüther": "Ruiter", "Burmester": "Boerman", "Wiebe": "Wiegman", "Ahlers": "Albers",
     "Timmermann": "Timmerman", "Reese": "Reesink", "Rabe": "Raven", "Dammann": "Dam", "Wöhler": "Weulen",
@@ -117,7 +117,7 @@ ORTE = {
     # nur I21: Mobilisatie 1916–1918
     "Langemark, Westflandern, Belgien": ("Amersfoort, Utrecht, Nederland", 52.1638, 5.4089),
     # nur I24: 12.7.1943 an Bord von Hr.Ms. Soemba bei der Landung auf Sizilien
-    "Orjol, Russland": ("Syracuse, Sicilië, Italië", 37.0316, 15.2124),
+    "Orjol, Russland": ("Siracusa, Sicilia, Italia", 37.0316, 15.2124),
     "Milwaukee, Wisconsin, USA": ("Milwaukee, Wisconsin, Verenigde Staten", 43.0389, -87.9065),
     "Suzhou, Jiangsu, China": ("Suzhou, Jiangsu, China", 31.2989, 120.5853),
 }
@@ -189,9 +189,70 @@ FEST = {
     "(Pate)": "(peter)", "(Patin)": "(meter)",
 }
 # Ereignisse, deren englischer Text nicht zu den Niederlanden passt
+# Quellentitel wie in den niederländischen Archiven: DTB (doop-, trouw- en begraafboeken), BS (burgerlijke stand)
+KIRCHENBUCH = "DTB {ort} {rc}{art} {zeit}"
+STANDESAMT = "BS {ort} {art} {zeit}"
+BUCHART = {"Taufen": "dopen", "Trauungen": "trouwen", "Begräbnisse": "begraven", "Mischbuch": "dopen, trouwen, begraven",
+           "Konfirmationen": "lidmaten", "Geburten": "geboorten", "Heiraten": "huwelijken", "Tode": "overlijden"}
+KONFESSION = {"ev.": "", "kath.": "RK "}
+
 TEXTE = {
     "Kriegsdienst im Infanterie-Regiment 77": "Dienstplicht tijdens de mobilisatie",
     "Reserve-Infanterie-Regiment 78": "Dienstplicht tijdens de mobilisatie",
     "Mit der „Fulda“ des Norddeutschen Lloyd": "Met de Holland-Amerika Lijn",
     "Ankunft mit der MS „Gripsholm“": "Aankomst via New York",
+    # Stufe 2: Texte, die im Film 2 lesbar sind (wtvideo/uebergabe/film2-baumtexte.md), und Notizen der Personen
+    'Familienbibel Falkenrath': 'Familiebijbel {f:Falkenrath}',
+    'Familie Falkenrath': 'Familie {f:Falkenrath}',
+    'Familienbesitz Falkenrath': 'Familiearchief {f:Falkenrath}',
+    'Bibel, Hannover: Privilegierte Bibelanstalt, 1861 (Druck); Einträge handschriftlich': 'Bijbel, Amsterdam, 1861 (druk); aantekeningen met de hand',
+    'Handschriftliche Einträge auf den Vorsatzblättern, begonnen 1862.': 'Aantekeningen met de hand op de schutbladen, begonnen in 1862.',
+    'Einträge wurden teils Jahre später nachgetragen; Daten mit Kirchenbuch/Standesamt abgleichen.': 'Sommige aantekeningen zijn jaren later toegevoegd; data vergelijken met het kerkboek en de burgerlijke stand.',
+    'Pate in Abwesenheit (lebt seit 1888 in Milwaukee); bei der Taufe vertreten.': 'Peter bij afwezigheid (woont sinds 1888 in Milwaukee); bij de doop vertegenwoordigd.',
+    'Schwester des Vaters': 'Zus van de vader',
+    'Die Mutter der Kinder ist unbekannt, eine Heirat ist nicht belegt.': 'De moeder van de kinderen is onbekend; een huwelijk is niet aangetoond.',
+    'Leibniz Universität Hannover, Diplom 2010': 'TU Delft, MSc civiele techniek 2010',
+    'Hochzeit von Heinrich und Anna, 1924': 'Bruiloft van {v:Heinrich} en {v:Anna}, 1924',
+    'Clara reiste 1891 allein über Bremerhaven nach; getraut wurde in der deutschen Gemeinde St. Johannes.': '{v:Clara} reisde in 1891 alleen via {o:Bremerhaven} na; het huwelijk werd in Milwaukee gesloten.',
+    'Erste Ehe von Wilhelm Falkenrath.': 'Eerste huwelijk van {n:Wilhelm Falkenrath}.',
+    'Kriegstrauung während eines Fronturlaubs.': 'Huwelijk in oorlogstijd.',
+    'Als Kind und Lehrling in der Mühle der Eltern.': 'Als kind en leerjongen in de molen van zijn ouders.',
+    'Geselle in der Schmiede des Schwagers.': 'Gezel in de smederij van zijn zwager.',
+    'Holzhauer, zur Miete.': 'Houthakker, huurder.',
+    'Häusling, zur Miete.': 'Landarbeider, huurder.',
+    'Witwe, führte die Mühle mit einem Mühlenknecht fort.': 'Weduwe; zette de molen voort met een molenaarsknecht.',
+    'Hof 1861 gekauft.': 'Boerderij gekocht in 1861.',
+    'Mühle 1865 gekauft.': 'Molen gekocht in 1865.',
+    'Müller; Mühle 1790 übernommen.': 'Molenaar; nam de molen in 1790 over.',
+    'Nahm die Schmiede des Großvaters wieder in Betrieb.': 'Nam de smederij van zijn grootvader weer in bedrijf.',
+    'Schmiede zur Heirat erworben.': 'Smederij bij het huwelijk verworven.',
+    'Übernahm den Hof nach dem Tod des Vaters.': 'Nam de boerderij over na de dood van zijn vader.',
+    'Schmiede mit Wohnhaus': 'Smederij met woonhuis',
+    'Wassermühle mit Wohnhaus': 'Watermolen met woonhuis',
+    'Vollhof': 'Boerderij',
+    'Vollhof mit 48 Morgen Acker und Wiesen': 'Boerderij met 12 hectare bouw- en weiland',
+    'Werkstatt und Wohnhaus Am Heiligen Kreuz': 'Werkplaats en woonhuis aan de Brink',
+    'Zog als Geselle von Eschede in die Stadt': 'Trok als gezel van {o:Eschede} naar de stad',
+    'Blieb als jüngster Sohn in Eschede und übernahm die Anbauerstelle seines Vaters.': 'Bleef als jongste zoon in {o:Eschede} en nam het keuterbedrijf van zijn vader over.',
+    'Blieb unverheiratet und lebte bis zuletzt im Elternhaus an der Ilmenau.': 'Bleef ongehuwd en woonde tot het laatst in het ouderlijk huis aan de IJssel.',
+    'Bruder von Catharine Rosskamp geb. Behnke: Jonas stammt über zwei Linien von ihren Eltern ab (Ahnenschwund).': 'Broer van {n:Catharine Rosskamp} geb. {f:Behnke}: {v:Jonas} stamt via twee lijnen van haar ouders af (kwartierverlies).',
+    'Ertrank beim Flößen auf der Aller. Unverheiratet.': 'Verdronken in de IJssel. Ongehuwd.',
+    'Führte die Bäckerei Krümmel nach dem Tod des Schwiegervaters unter eigenem Namen weiter.': 'Zette na de dood van zijn schoonvader bakkerij {f:Krümmel} onder eigen naam voort.',
+    'Gefallen bei Orjol. Die Ehe blieb kinderlos.': 'Gesneuveld bij Siracusa. Het huwelijk bleef kinderloos.',
+    'Gefallen zwei Wochen vor dem Waffenstillstand. Sein Bruder Heinrich hat die Nachricht nie verwunden.': 'Overleden aan de Spaanse griep, twee weken voor de wapenstilstand. Zijn broer {v:Heinrich} is er nooit overheen gekomen.',
+    'Ging als Neunzehnjähriger nach Amerika und holte 1891 seine Verlobte nach.\nSein Bauunternehmen in Milwaukee bestand bis 1938.': 'Vertrok op zijn negentiende naar Amerika en liet in 1891 zijn verloofde overkomen.\nZijn bouwbedrijf in Milwaukee bestond tot 1938.',
+    'In der Familie „Ernie“. Blieb unverheiratet.': 'In de familie "Ernie" genoemd. Bleef ongehuwd.',
+    'Kam als junges Mädchen aus dem Paderborner Land als Dienstmagd nach Lüneburg; katholisch getauft, evangelisch getraut.': 'Kwam als jong meisje uit de omgeving van {o:Paderborn} als dienstmeid naar {o:Lüneburg}; rooms-katholiek gedoopt, hervormd getrouwd.',
+    'Kam bei einem Luftangriff in den letzten Kriegstagen ums Leben.': 'Kwam om bij een ongeval in de laatste weken van de oorlog.',
+    'Mit ihm beginnen die Einträge in der Familienbibel.': 'Met hem beginnen de aantekeningen in de familiebijbel.',
+    'Starb wenige Stunden nach der Geburt ihres Sohnes Dieter.': 'Stierf enkele uren na de geboorte van haar zoon {v:Dieter}.',
+    'Unverheiratet. Führte über Jahrzehnte die Familienchronik, aus der viele Angaben dieses Stammbaums stammen.': 'Ongehuwd. Hield tientallen jaren de familiekroniek bij, waaruit veel gegevens van deze stamboom komen.',
+    'Unverheiratet. Holte, so die Familienchronik, „halb Celle auf die Welt“.': 'Ongehuwd. Volgens de familiekroniek hielp zij "half {o:Celle} ter wereld".',
+    'Wanderte 1952 nach Amerika aus und kam zunächst bei Walter Falkenrath unter, dem Vetter seines Vaters,\ndessen Familie seit 1888 in Milwaukee lebte.': 'Emigreerde in 1952 naar Amerika en vond eerst onderdak bij {n:Walter Falkenrath}, de neef van zijn vader,\nwiens familie sinds 1888 in Milwaukee woonde.',
+    'Ältester bekannter Träger des Namens. Seine Frau wird in den Taufeinträgen der Kinder nicht genannt.': 'Oudst bekende drager van de naam. Zijn vrouw wordt in de doopinschrijvingen van de kinderen niet genoemd.',
+    'Übernahm 1931 das Gasthaus „Zum Allerkrug“ seines Vaters.': 'Nam in 1931 de herberg van zijn vader over.',
+    'Übernahm 1956 die Tischlerei seines Vaters.\nIn der Familie erzählt man, er habe jede Schublade im Haus selbst gebaut.': 'Nam in 1956 de timmerwerkplaats van zijn vader over.\nIn de familie vertelt men dat hij elke la in huis zelf heeft gemaakt.',
+    'Urkundensammlung Familie Falkenrath': 'Akten van de familie {f:Falkenrath}',
+    'verschiedene Standesämter und Pfarrämter': 'Diverse burgerlijke standen en parochies',
+    'Stammbuch mit Eintragungen von Heirat, Geburten der Kinder und kirchlicher Trauung.': 'Trouwboekje met het huwelijk en de geboorten van de kinderen.',
 }

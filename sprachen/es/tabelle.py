@@ -1,4 +1,4 @@
-"""Tabellen für die spanische Fassung des Demo-Stammbaums: Familie Navarro aus Toledo (Stufe 1, nicht veröffentlicht).
+"""Tabellen für die spanische Fassung des Demo-Stammbaums: Familie Navarro aus Toledo (Stufe 2, nicht veröffentlicht).
 
 Namen, Orte, Berufe, Konfession und Todesursachen sind übersetzt. Texte, Quellenmuster und die amerikanischen
 Zusätze kommen aus der englischen Fassung (BASIS = 'en'). Enrique Navarro, Ana Robles, Guillermo, Carlos Navarro,
@@ -183,9 +183,70 @@ FEST = {
     "Militär": "Militar", "(Pate)": "(padrino)", "(Patin)": "(madrina)",
 }
 # Ereignisse, deren englischer Text nicht zu Spanien passt
+# Quellentitel: Pfarrbücher (libros sacramentales) und Registro Civil (seit 1871)
+KIRCHENBUCH = "Parroquia de {ort}, {rc}{art} {zeit}"
+STANDESAMT = "Registro Civil de {ort}, {art} {zeit}"
+BUCHART = {"Taufen": "bautismos", "Trauungen": "matrimonios", "Begräbnisse": "defunciones", "Mischbuch": "libro mixto",
+           "Konfirmationen": "confirmaciones", "Geburten": "nacimientos", "Heiraten": "matrimonios", "Tode": "defunciones"}
+KONFESSION = {"ev.": "", "kath.": ""}
+
 TEXTE = {
     "Kriegsdienst im Infanterie-Regiment 77": "Servicio militar en Melilla",
     "Reserve-Infanterie-Regiment 78": "Servicio militar en Melilla",
     "Mit der „Fulda“ des Norddeutschen Lloyd": "Desde A Coruña",
     "Ankunft mit der MS „Gripsholm“": "Llegada por Nueva York",
+    # Stufe 2: Texte, die im Film 2 lesbar sind (wtvideo/uebergabe/film2-baumtexte.md), und Notizen der Personen
+    'Familienbibel Falkenrath': 'Biblia de la familia {f:Falkenrath}',
+    'Familie Falkenrath': 'Familia {f:Falkenrath}',
+    'Familienbesitz Falkenrath': 'Archivo de la familia {f:Falkenrath}',
+    'Bibel, Hannover: Privilegierte Bibelanstalt, 1861 (Druck); Einträge handschriftlich': 'Biblia, Madrid, 1861 (impresa); anotaciones manuscritas',
+    'Handschriftliche Einträge auf den Vorsatzblättern, begonnen 1862.': 'Anotaciones manuscritas en las guardas, comenzadas en 1862.',
+    'Einträge wurden teils Jahre später nachgetragen; Daten mit Kirchenbuch/Standesamt abgleichen.': 'Algunas anotaciones se añadieron años después; cotejar las fechas con el libro parroquial y el Registro Civil.',
+    'Pate in Abwesenheit (lebt seit 1888 in Milwaukee); bei der Taufe vertreten.': 'Padrino ausente (vive en Milwaukee desde 1888); representado en el bautismo.',
+    'Schwester des Vaters': 'Hermana del padre',
+    'Die Mutter der Kinder ist unbekannt, eine Heirat ist nicht belegt.': 'La madre de los hijos es desconocida; no consta ningún matrimonio.',
+    'Leibniz Universität Hannover, Diplom 2010': 'Universidad Politécnica de Madrid, ingeniero de caminos 2010',
+    'Hochzeit von Heinrich und Anna, 1924': 'Boda de {v:Heinrich} y {v:Anna}, 1924',
+    'Clara reiste 1891 allein über Bremerhaven nach; getraut wurde in der deutschen Gemeinde St. Johannes.': '{v:Clara} lo siguió sola en 1891 por {o:Bremerhaven}; se casaron en Milwaukee.',
+    'Erste Ehe von Wilhelm Falkenrath.': 'Primer matrimonio de {n:Wilhelm Falkenrath}.',
+    'Kriegstrauung während eines Fronturlaubs.': 'Boda durante un permiso del servicio militar.',
+    'Als Kind und Lehrling in der Mühle der Eltern.': 'De niño y de aprendiz en el molino de sus padres.',
+    'Geselle in der Schmiede des Schwagers.': 'Oficial en la herrería de su cuñado.',
+    'Holzhauer, zur Miete.': 'Leñador, de alquiler.',
+    'Häusling, zur Miete.': 'Jornalero, de alquiler.',
+    'Witwe, führte die Mühle mit einem Mühlenknecht fort.': 'Viuda; siguió con el molino con un mozo de molino.',
+    'Hof 1861 gekauft.': 'Labranza comprada en 1861.',
+    'Mühle 1865 gekauft.': 'Molino comprado en 1865.',
+    'Müller; Mühle 1790 übernommen.': 'Molinero; se hizo cargo del molino en 1790.',
+    'Nahm die Schmiede des Großvaters wieder in Betrieb.': 'Volvió a poner en marcha la herrería de su abuelo.',
+    'Schmiede zur Heirat erworben.': 'Herrería adquirida al casarse.',
+    'Übernahm den Hof nach dem Tod des Vaters.': 'Se hizo cargo de la labranza tras la muerte de su padre.',
+    'Schmiede mit Wohnhaus': 'Herrería con vivienda',
+    'Wassermühle mit Wohnhaus': 'Molino de agua con vivienda',
+    'Vollhof': 'Labranza',
+    'Vollhof mit 48 Morgen Acker und Wiesen': 'Labranza con 12 hectáreas de cultivo y prado',
+    'Werkstatt und Wohnhaus Am Heiligen Kreuz': 'Taller y vivienda junto a la catedral',
+    'Zog als Geselle von Eschede in die Stadt': 'Se trasladó como oficial de {o:Eschede} a la ciudad',
+    'Blieb als jüngster Sohn in Eschede und übernahm die Anbauerstelle seines Vaters.': 'Se quedó en {o:Eschede} como hijo menor y se hizo cargo de la pequeña labranza de su padre.',
+    'Blieb unverheiratet und lebte bis zuletzt im Elternhaus an der Ilmenau.': 'Permaneció soltero y vivió hasta el final en la casa paterna junto al Tajo.',
+    'Bruder von Catharine Rosskamp geb. Behnke: Jonas stammt über zwei Linien von ihren Eltern ab (Ahnenschwund).': 'Hermano de {n:Catharine Rosskamp}, de soltera {f:Behnke}: {v:Jonas} desciende de sus padres por dos líneas (implexo).',
+    'Ertrank beim Flößen auf der Aller. Unverheiratet.': 'Se ahogó en el Tajo. Soltero.',
+    'Führte die Bäckerei Krümmel nach dem Tod des Schwiegervaters unter eigenem Namen weiter.': 'Tras la muerte de su suegro siguió con la panadería {f:Krümmel} con su propio nombre.',
+    'Gefallen bei Orjol. Die Ehe blieb kinderlos.': 'Murió en un accidente en Toledo. El matrimonio no tuvo hijos.',
+    'Gefallen zwei Wochen vor dem Waffenstillstand. Sein Bruder Heinrich hat die Nachricht nie verwunden.': 'Murió de gripe dos semanas antes del armisticio. Su hermano {v:Heinrich} nunca superó la noticia.',
+    'Ging als Neunzehnjähriger nach Amerika und holte 1891 seine Verlobte nach.\nSein Bauunternehmen in Milwaukee bestand bis 1938.': 'Se fue a América a los diecinueve años y en 1891 hizo venir a su prometida.\nSu empresa constructora en Milwaukee existió hasta 1938.',
+    'In der Familie „Ernie“. Blieb unverheiratet.': 'En la familia lo llamaban "Ernie". Permaneció soltero.',
+    'Kam als junges Mädchen aus dem Paderborner Land als Dienstmagd nach Lüneburg; katholisch getauft, evangelisch getraut.': 'Llegó de joven desde la comarca de {o:Paderborn} a {o:Lüneburg} para servir como criada.',
+    'Kam bei einem Luftangriff in den letzten Kriegstagen ums Leben.': 'Murió en un accidente en abril de 1945.',
+    'Mit ihm beginnen die Einträge in der Familienbibel.': 'Con él comienzan las anotaciones de la Biblia familiar.',
+    'Starb wenige Stunden nach der Geburt ihres Sohnes Dieter.': 'Murió pocas horas después del nacimiento de su hijo {v:Dieter}.',
+    'Unverheiratet. Führte über Jahrzehnte die Familienchronik, aus der viele Angaben dieses Stammbaums stammen.': 'Soltera. Llevó durante décadas la crónica familiar, de la que proceden muchos datos de este árbol.',
+    'Unverheiratet. Holte, so die Familienchronik, „halb Celle auf die Welt“.': 'Soltera. Según la crónica familiar, "trajo al mundo a medio {o:Celle}".',
+    'Wanderte 1952 nach Amerika aus und kam zunächst bei Walter Falkenrath unter, dem Vetter seines Vaters,\ndessen Familie seit 1888 in Milwaukee lebte.': 'Emigró a América en 1952 y se alojó primero en casa de {n:Walter Falkenrath}, primo de su padre,\ncuya familia vivía en Milwaukee desde 1888.',
+    'Ältester bekannter Träger des Namens. Seine Frau wird in den Taufeinträgen der Kinder nicht genannt.': 'El portador más antiguo conocido del apellido. Su mujer no se nombra en las partidas de bautismo de los hijos.',
+    'Übernahm 1931 das Gasthaus „Zum Allerkrug“ seines Vaters.': 'En 1931 se hizo cargo de la posada de su padre.',
+    'Übernahm 1956 die Tischlerei seines Vaters.\nIn der Familie erzählt man, er habe jede Schublade im Haus selbst gebaut.': 'En 1956 se hizo cargo de la carpintería de su padre.\nEn la familia cuentan que hizo él mismo cada cajón de la casa.',
+    'Urkundensammlung Familie Falkenrath': 'Documentos de la familia {f:Falkenrath}',
+    'verschiedene Standesämter und Pfarrämter': 'Varios registros civiles y parroquias',
+    'Stammbuch mit Eintragungen von Heirat, Geburten der Kinder und kirchlicher Trauung.': 'Libro de familia con el matrimonio y los nacimientos de los hijos.',
 }
