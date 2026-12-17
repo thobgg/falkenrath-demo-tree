@@ -276,7 +276,7 @@ def fehlerblock(sieben):
     F('EF226B', 'E226A', 'E226B', heirat='1 MAY 1875')
     b.fall('226', ['EF226B'], 'Dasselbe Paar zweimal als Familie')
     P('E228A', 'Friedrich /Mustermann/', 'M', [ev('BIRT', '1 JAN 1850')])
-    P('E228B', 'Friedrich /Mustermann/', 'M', [ev('BIRT', '1 JUN 1851')])
+    P('E228B', 'Friedrich /Mustermann/', 'M', [ev('BIRT', '1851')])
     b.fall('228', ['E228A', 'E228B'], 'Gleicher Name, Geburt 1850 und 1851')
     P('E319A', 'Hinrich /Dirks/', 'M', [ev('BIRT', '1 JAN 1850')], fams=['EF319'])
     P('E319B', 'Friedel /Eilers/', 'U', [ev('BIRT', '1 JAN 1852')], fams=['EF319'])
